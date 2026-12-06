@@ -7,7 +7,7 @@
 //         --title "..." --model "..." [--via "..."] [--url "..."]
 //         [--publisher "..."] [--product "..."] [--kind "Press release"]
 //         [--published YYYY-MM-DD] [--captured YYYY-MM-DD]
-//         [--fictional] [--include-text]
+//         [--fictional] [--reference] [--include-text]
 //       Verifies the reply against the text and writes library/<id>.json.
 //
 // --include-text stores the full announcement in the library file. Use it
@@ -62,6 +62,7 @@ if (command === "prompt") {
   if (!result.ok) fail(`Reply rejected:\n- ${result.errors.join("\n- ")}`);
   const entry = toLibraryEntry(result.receipt, result.replyJson, {
     fictional: has("fictional"),
+    reference: has("reference"),
     ...(has("include-text") ? { text } : {}),
   });
   const out = join(root, "library", `${entry.id}.json`);

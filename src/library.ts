@@ -17,6 +17,8 @@ export interface LibraryGroup {
   publishedAt: string;
   paragraphCount: number;
   fictional: boolean;
+  /** A made-up announcement written to show what a pass looks like. */
+  reference: boolean;
   url: string;
   capturedAt: string;
   /** Full text, when a run in the group includes it. */
@@ -44,6 +46,7 @@ export function libraryGroups(entries: LibraryEntry[] = libraryEntries): Library
         publishedAt: e.receipt.source.publishedAt,
         paragraphCount: e.receipt.source.paragraphCount,
         fictional: e.fictional,
+        reference: e.reference === true,
         url: e.receipt.source.url,
         capturedAt: e.receipt.source.capturedAt,
         runs: [],

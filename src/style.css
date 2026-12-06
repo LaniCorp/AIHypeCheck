@@ -732,3 +732,71 @@ body > footer {
     grid-template-columns: 1fr auto;
   }
 }
+
+/* The worked example near the top of the page. */
+.example {
+  margin: 1.2rem 0 1.4rem;
+  padding: 0.9rem 1rem 0.6rem;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+
+.example h2 {
+  margin: 0 0 0.3rem;
+}
+
+.example-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 0.8rem 0 0.6rem;
+}
+
+.example-side {
+  min-width: 0;
+}
+
+.example-side .label {
+  margin: 0;
+}
+
+.example-quote {
+  margin: 0.3rem 0 0.7rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.example-side .test-head {
+  margin-top: 0.3rem;
+}
+
+@media (max-width: 40rem) {
+  .example-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Reference row and the question under each chart row. */
+.glance-label {
+  margin: 0.9rem 0 0.35rem;
+  font: 600 0.7rem var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.glance-row.reference {
+  border-style: dashed;
+}
+
+.glance-ask {
+  grid-column: 1 / -1;
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.glance-ask .label {
+  font-weight: 600;
+  color: var(--ink);
+}

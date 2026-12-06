@@ -8,6 +8,7 @@ import { fillPrompt, rewordPrompt } from "./prompt.ts";
 import { rubric } from "./rubric.ts";
 import { SOURCE_KINDS } from "./types.ts";
 import type { LibraryEntry, Receipt, Tone } from "./types.ts";
+import { openScore, topClaims } from "./rank.ts";
 import { rate, ratingLine } from "./rating.ts";
 import { renderCard } from "./ui/card.ts";
 import { copyText, download, h } from "./ui/dom.ts";
@@ -389,7 +390,11 @@ function buildLibrary(onRerun: (g: LibraryGroup) => void): HTMLElement {
         "h2",
         null,
         g.title,
-        g.fictional ? h("span", { class: "badge" }, "fictional example") : null,
+        g.reference
+          ? h("span", { class: "badge" }, "model example, written by us")
+          : g.fictional
+            ? h("span", { class: "badge" }, "fictional example")
+            : null,
       ),
     );
     block.append(
@@ -491,12 +496,20 @@ const GLANCE_TONES: { tone: Tone; label: string }[] = [
  * One row per real announcement: how its checked numbers split. Sorted with
  * the smallest "not defined" share first.
  */
+/** The first question a reader could put to the company about an AI claim. */
+function firstQuestion(receipt: Receipt): string {
+  for (const { claim } of topClaims(receipt, receipt.claims.length)) {
+    if (claim.aboutAi && openScore(claim) > 0 && claim.questions[0]) return claim.questions[0];
+  }
+  return "";
+}
+
 function buildGlance(
   root: HTMLElement,
   items: { g: LibraryGroup; open: () => void }[],
 ): void {
-  const rows = items
-    .filter((it) => !it.g.fictional && it.g.runs[0])
+  const rated = items
+    .filter((it) => (!it.g.fictional || it.g.reference) && it.g.runs[0])
     .map((it) => {
       const rating = rate(it.g.runs[0]!.receipt, rubric);
       return { it, rating, counts: rating.counts };
@@ -506,6 +519,8 @@ function buildGlance(
         (b.rating.score ?? -1) - (a.rating.score ?? -1) ||
         a.it.g.title.localeCompare(b.it.g.title),
     );
+  const rows = rated.filter((r) => !r.it.g.reference);
+  const refs = rated.filter((r) => r.it.g.reference);
   if (rows.length === 0) {
     root.hidden = true;
     return;
@@ -526,8 +541,7 @@ function buildGlance(
       ),
     ),
   );
-  const list = h("ol", { class: "glance-rows" });
-  for (const r of rows) {
+  const makeRow = (r: (typeof rated)[number]): HTMLElement => {
     const g = r.it.g;
     const score = r.rating.score;
     const bar = h("span", { class: "tone-bar" });
@@ -538,18 +552,19 @@ function buildGlance(
       seg.style.flexGrow = String(n);
       bar.append(seg);
     }
+    const ask = g.reference ? "" : firstQuestion(g.runs[0]!.receipt);
     const row = h(
       "button",
       {
         type: "button",
-        class: "glance-row",
-        "aria-label": `${g.publisher}, ${g.product || g.title}: ${ratingLine(r.rating)}. ${GLANCE_TONES.map((t) => `${r.counts[t.tone]} ${t.label}`).join(", ")}.`,
+        class: g.reference ? "glance-row reference" : "glance-row",
+        "aria-label": `${g.publisher}, ${g.product || g.title}: ${ratingLine(r.rating)}. ${GLANCE_TONES.map((t) => `${r.counts[t.tone]} ${t.label}`).join(", ")}.${ask ? ` A question to ask: ${ask}` : ""}`,
       },
       h(
         "span",
         { class: "glance-name" },
-        h("strong", null, g.publisher),
-        h("span", { class: "glance-what" }, g.product || g.title),
+        h("strong", null, g.reference ? "Our model example" : g.publisher),
+        h("span", { class: "glance-what" }, g.reference ? "Made up, written to pass" : g.product || g.title),
       ),
       bar,
       h(
@@ -558,16 +573,108 @@ function buildGlance(
         h("strong", null, score === null ? "–" : String(score)),
         h("span", { class: `chip tone-${r.rating.bandTone}` }, r.rating.band),
       ),
+      ask ? h("span", { class: "glance-ask" }, h("span", { class: "label" }, "Ask: "), ask) : null,
     );
     row.addEventListener("click", r.it.open);
-    list.append(h("li", null, row));
+    return h("li", null, row);
+  };
+  if (refs.length > 0) {
+    root.append(
+      h("p", { class: "glance-label" }, "What a pass looks like"),
+      h("ol", { class: "glance-rows" }, ...refs.map(makeRow)),
+      h(
+        "p",
+        { class: "hint" },
+        "This announcement is from a company that does not exist. We wrote it so that every number comes with its definition, then ran it through the same prompt and checks as the rest. It is here to show the top of the scale is reachable.",
+      ),
+      h("p", { class: "glance-label" }, "Recent announcements"),
+    );
   }
   root.append(
-    list,
+    h("ol", { class: "glance-rows" }, ...rows.map(makeRow)),
     h(
       "p",
       { class: "hint" },
-      `How it is scored: only claims about AI count. Each test on a claim earns 1 point if the answer is defined in the text, half if partly, none if not; tests the text gives no way to answer are left out. A claim's score is the average of its tests, and the rating is the average of the claims. Each row is one document as read by ${models.join(" and ")}, not a verdict on the company, and says nothing about whether the numbers are true. Another model may score the same text a few points differently.`,
+      `How it is scored: only claims about AI count. Each test on a claim earns 1 point if the answer is defined in the text, half if partly, none if not; tests the text gives no way to answer are left out. A claim's score is the average of its tests, and the rating is the average of the claims. Each row is one document as read by ${models.join(" and ")}, not a verdict on the company, and says nothing about whether the numbers are true. Another model may score the same text a few points differently. The question under each row is one a reader could put to the company; it comes from the claim with the most left undefined.`,
+    ),
+  );
+}
+
+// ---------- the worked example ----------
+
+const FILING_URL =
+  "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm";
+
+/** One invented claim, shown as announced and as it would read if defined. */
+function buildExample(): HTMLElement {
+  const name = (i: number): string => rubric.tests[i]?.name ?? "";
+  const side = (
+    title: string,
+    quote: string,
+    verdicts: [string, string, "stated" | "absent" | "unverified"][],
+  ): HTMLElement =>
+    h(
+      "div",
+      { class: "example-side" },
+      h("p", { class: "label" }, title),
+      h("p", { class: "example-quote" }, `"${quote}"`),
+      ...verdicts.map(([test, verdict, tone]) =>
+        h(
+          "div",
+          { class: "test-head" },
+          h("span", { class: "test-name" }, test),
+          h("span", { class: `chip tone-${tone}` }, verdict),
+        ),
+      ),
+    );
+  return h(
+    "section",
+    { class: "example" },
+    h("h2", null, "What a defined number looks like"),
+    h(
+      "p",
+      { class: "hint" },
+      "A big number can come from a feature nobody chose. If an assistant runs on every incoming email whether or not the account holder wants it, \"uses per day\" counts the email, not the interest. Here is one claim written both ways. The company and the numbers are invented.",
+    ),
+    h(
+      "div",
+      { class: "example-grid" },
+      side("As announced", "2.4 billion AI uses per day", [
+        [name(0), "Unclear", "absent"],
+        [name(2), "Undefined", "absent"],
+        [name(3), rubric.cannotVerify, "unverified"],
+      ]),
+      side(
+        "With its definitions",
+        "310 million people chose to use the assistant at least once in the week of March 3. It is off unless the account holder turns it on. Automatic runs on incoming email are not counted. Same definition as last quarter, when it was 240 million.",
+        [
+          [name(0), "Chosen", "stated"],
+          [name(2), "Defined", "stated"],
+          [name(3), "Same", "stated"],
+        ],
+      ),
+    ),
+    h(
+      "p",
+      { class: "hint" },
+      "The second version is not a smaller claim. It is one a reader can check, compare with last quarter and hold the company to.",
+    ),
+    h(
+      "p",
+      { class: "hint" },
+      "Companies already write numbers this way where a regulator requires it. A real example, from Meta's annual report for 2025, of a user count for its apps (not an AI figure):",
+    ),
+    h(
+      "blockquote",
+      { class: "evidence" },
+      "\"We define a daily active person as a registered and logged-in user of Facebook, Instagram, Messenger, and/or WhatsApp (collectively, our \"Family\" of products) who visited at least one of these Family products through a mobile device application or using a web or mobile browser on a given day.\"",
+    ),
+    h(
+      "p",
+      { class: "hint" },
+      "The same report says how far off the count may be: \"we estimate that such margin generally will be approximately 3% of our worldwide DAP.\" ",
+      h("a", { href: FILING_URL, target: "_blank", rel: "noopener noreferrer" }, "Source: Meta's 10-K on sec.gov"),
+      ".",
     ),
   );
 }
@@ -581,7 +688,8 @@ function start(root: HTMLElement): void {
   const tabCheck = h("button", { type: "button", class: "tab" }, "Run your own");
 
   const real = groups.filter((g) => !g.fictional).length;
-  const made = groups.length - real;
+  const made = groups.filter((g) => g.fictional && !g.reference).length;
+  const refCount = groups.filter((g) => g.reference).length;
   const models = [...new Set(libraryEntries.map((e) => e.receipt.stamp.model.replace(/^Claude\s+/, "")))];
   const intro =
     groups.length === 0
@@ -589,7 +697,9 @@ function start(root: HTMLElement): void {
       : `We ran ${real} recent AI ${real === 1 ? "announcement" : "announcements"}` +
         (made > 0 ? ` and ${made} made-up ${made === 1 ? "example" : "examples"}` : "") +
         ` through ${models.join(" and ")}, using the prompt this page generates. ` +
-        "We look only at AI claims: the numbers and comparisons about AI products, usage, performance and money. Below you can see each result, along with the prompt tool so you can run your own. " +
+        "We look only at AI claims: the numbers and comparisons about AI products, usage, performance and money. " +
+        (refCount > 0 ? "We also wrote one announcement ourselves to show what a pass looks like. " : "") +
+        "Below you can see each result, along with the prompt tool so you can run your own. " +
         "We encourage you to do that and share what you get: ";
   const invite =
     groups.length === 0
@@ -624,6 +734,7 @@ function start(root: HTMLElement): void {
       "Which numbers in an AI announcement are defined, which aren't, and which can't be checked. Yes, an AI writes these reviews. That is why code in this page checks every quote against the announcement's text before anything is shown.",
     ),
     h("p", { class: "intro" }, intro, ...invite),
+    buildExample(),
     h(
       "details",
       { class: "tests" },

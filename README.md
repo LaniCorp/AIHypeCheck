@@ -19,6 +19,45 @@ number means, and it shows the exact words it relied on.
 It is a companion to [InversionGap](https://github.com/LaniCorp/InversionGap)
 and follows the same idea: anyone can rerun it.
 
+## What a defined number looks like
+
+A big number can come from a feature nobody chose. If an assistant runs on
+every incoming email whether or not the account holder wants it, "uses per day"
+counts the email, not the interest. One claim, written both ways (the company
+and the numbers are invented):
+
+| | As announced | With its definitions |
+|---|---|---|
+| Claim | "2.4 billion AI uses per day" | "310 million people chose to use the assistant at least once in the week of March 3. It is off unless the account holder turns it on. Automatic runs on incoming email are not counted. Same definition as last quarter, when it was 240 million." |
+| Chosen or default? | Unclear | Chosen |
+| What's counted? | Undefined | Defined |
+| Same definition as before? | Can't verify | Same |
+
+The second version is not a smaller claim. It is one a reader can check,
+compare with last quarter and hold the company to.
+
+Companies already write numbers this way where a regulator requires it. A real
+example, from [Meta's annual report for 2025](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm),
+of a user count for its apps (not an AI figure):
+
+> "We define a daily active person as a registered and logged-in user of
+> Facebook, Instagram, Messenger, and/or WhatsApp (collectively, our "Family" of
+> products) who visited at least one of these Family products through a mobile
+> device application or using a web or mobile browser on a given day."
+
+The same report says how far off the count may be: "we estimate that such
+margin generally will be approximately 3% of our worldwide DAP."
+
+The library includes one announcement we wrote ourselves so that every number
+comes with its definition
+([`examples/fictional/quillon-assist-defined-figures.txt`](examples/fictional/quillon-assist-defined-figures.txt)).
+It went through the same prompt and checks as the real ones and sits at the top
+of the chart as a reference row, labelled as made up. It is there to show that
+the top of the scale is reachable.
+
+Each chart row also carries one question a reader could put to the company. It
+comes from the AI claim with the most left undefined, picked by code.
+
 ## How it works
 
 1. **Paste the announcement** into the page.

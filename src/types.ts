@@ -194,6 +194,11 @@ export interface LibraryEntry {
   /** True when the announcement is made up for demonstration. */
   fictional: boolean;
   /**
+   * True for a made-up announcement written to show what a pass looks like.
+   * The chart shows it as a reference row, apart from the real ones.
+   */
+  reference?: boolean;
+  /**
    * The full announcement. Present only for fictional or self-written texts.
    * Real announcements are stored as link + hash, never as full text.
    */

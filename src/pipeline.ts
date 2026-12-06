@@ -76,7 +76,7 @@ export function slugify(s: string): string {
 export function toLibraryEntry(
   receipt: Receipt,
   replyJson: unknown,
-  options: { fictional: boolean; text?: string },
+  options: { fictional: boolean; reference?: boolean; text?: string },
 ): LibraryEntry {
   const entry: LibraryEntry = {
     format: "ai-hype-check-library/1",
@@ -85,6 +85,7 @@ export function toLibraryEntry(
     reply: replyJson,
     receipt,
   };
+  if (options.reference) entry.reference = true;
   if (options.text !== undefined) entry.text = options.text;
   return entry;
 }

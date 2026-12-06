@@ -64,6 +64,13 @@ describe("library", () => {
       expect(hasLink || entry.fictional || entry.text !== undefined).toBe(true);
     });
 
+    it("is made up and carries its text if it is a reference example", () => {
+      if (entry.reference) {
+        expect(entry.fictional).toBe(true);
+        expect(entry.text).toBeDefined();
+      }
+    });
+
     it("says who published it, and links to it unless it is fictional", () => {
       expect(receipt.source.publisher.length).toBeGreaterThan(0);
       if (receipt.source.kind) expect(SOURCE_KINDS).toContain(receipt.source.kind);

@@ -1,0 +1,17 @@
+Quillon Assist: first-quarter figures, with definitions
+
+Quillon Labs today published first-quarter figures for Quillon Assist, its AI assistant. Every figure below comes with its definition, the period it covers and the earlier figure it is compared with.
+
+In the week of March 23 to March 29, 2026, 3.1 million people used Quillon Assist. A person is counted once if, while signed in, they sent at least one request to the assistant during that week. Quillon Assist is off by default in every Quillon product: an account holder has to switch it on in settings, and can switch it off again at any time. Requests that Quillon products start automatically, such as background summaries, are not counted. People on free trials are counted and reported separately: they are 0.4 million of the 3.1 million.
+
+That is 24% more than the 2.5 million people counted in the week of December 22 to December 28, 2025. The definition is the same as in every earlier report: it has not changed since Quillon first published the figure in 2024, and no other product's users have been merged into it.
+
+Of the 3.1 million people, 1.2 million were on a paid plan on March 29, 2026. A paid plan means the account was billed for Quillon Assist in March 2026. Seats bought by an employer but never signed in to are not counted.
+
+Revenue from Quillon Assist subscriptions was $41 million in the quarter ended March 31, 2026, compared with $33 million in the quarter ended December 31, 2025. This is revenue recognised in the quarter, not annualised and not a run rate, and it excludes revenue from other Quillon products sold in the same contract. The way it is measured has not changed between the two quarters.
+
+Quillon Assist was launched in 2024 as a new product. It is not an earlier Quillon product under a new name, and it does not include any earlier product.
+
+On the public Harbor-200 coding benchmark, Quillon Assist version 4.2 solved 131 of 200 tasks (65.5%), compared with 118 of 200 tasks (59.0%) for version 4.1 run the same way. Each task was attempted once, with no retries, a limit of 30 minutes per task and no access to the internet. The full configuration, the code used to run the benchmark and the log of every task, including the 69 tasks that version 4.2 failed, are published at quillonlabs.example/harbor-200.
+
+On the Tidewater reasoning benchmark, version 4.2 scored lower than version 4.1: 71.2% against 72.0%, on the same 500 questions and with the same settings. The configuration, code and per-question results are published at quillonlabs.example/tidewater.

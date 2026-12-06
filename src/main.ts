@@ -303,7 +303,10 @@ function buildChecker(): Checker {
 
 // ---------- the library ----------
 
-function buildLibrary(onRerun: (g: LibraryGroup) => void): HTMLElement {
+function buildLibrary(
+  onRerun: (g: LibraryGroup) => void,
+  underChart: HTMLElement[] = [],
+): HTMLElement {
   const root = h("div", { class: "view" });
   if (groups.length === 0) {
     root.append(h("p", { class: "hint" }, "The library is empty."));
@@ -339,6 +342,8 @@ function buildLibrary(onRerun: (g: LibraryGroup) => void): HTMLElement {
   for (const c of [search, company, model, kind]) c.addEventListener("input", apply);
   root.append(
     glance,
+    ...underChart,
+    h("h2", { class: "reviews-head" }, "Every review"),
     h(
       "div",
       { class: "filters" },
@@ -531,7 +536,7 @@ function buildGlance(
     h(
       "p",
       { class: "hint" },
-      "A score from 0 to 100 for how well each announcement defines its own AI numbers: what is counted, over what period, against what, and whether it can be rerun. Higher means a reader has more to check with. Click a row for the detail.",
+      "0 to 100: how well each announcement defines its own AI numbers. Click a row for the detail.",
     ),
     h(
       "div",
@@ -585,30 +590,7 @@ function buildGlance(
       h(
         "p",
         { class: "hint" },
-        "This announcement is from a company that does not exist. We wrote it so that every number comes with its definition, then ran it through the same prompt and checks as the rest.",
-      ),
-      h(
-        "div",
-        { class: "easy" },
-        h(
-          "p",
-          null,
-          h("strong", null, "Scoring high is easy. "),
-          `Our example reached ${refs[0]!.rating.score ?? "a high score"} by adding a sentence or two to each number. Companies already write definitions like these where a regulator requires it, as the Meta example above shows. So why not in the announcement? We can't see anyone's reasons, but the incentives are not hard to list:`,
-        ),
-        h(
-          "ul",
-          null,
-          h("li", null, "A bigger, looser number makes a better headline."),
-          h("li", null, "A defined number can be compared with last quarter and with competitors."),
-          h("li", null, "A defined number is a commitment that can later be checked."),
-          h("li", null, "No rule requires definitions in a press release, and few others provide them."),
-        ),
-        h(
-          "p",
-          null,
-          "One fair caveat: writing the definition is easy, measuring is not always. A company may not have a clean count of who chose a feature. Saying so would also be a definition.",
-        ),
+        "Made up: a company that does not exist, with every number defined. Same prompt and checks as the rest.",
       ),
       h("p", { class: "glance-label" }, "Recent announcements"),
     );
@@ -703,6 +685,33 @@ function buildExample(): HTMLElement {
   );
 }
 
+/** Under the chart: a high score costs a sentence or two per number. */
+function buildEasy(refScore: number | null): HTMLElement {
+  return h(
+    "div",
+    { class: "easy" },
+    h(
+      "p",
+      null,
+      h("strong", null, "Scoring high is easy. "),
+      `Our example reached ${refScore ?? "a high score"} by adding a sentence or two to each number. Companies already write definitions like these where a regulator requires it, as the Meta example above shows. So why not in the announcement? We can't see anyone's reasons, but the incentives are not hard to list:`,
+    ),
+    h(
+      "ul",
+      null,
+      h("li", null, "A bigger, looser number makes a better headline."),
+      h("li", null, "A defined number can be compared with last quarter and with competitors."),
+      h("li", null, "A defined number is a commitment that can later be checked."),
+      h("li", null, "No rule requires definitions in a press release, and few others provide them."),
+    ),
+    h(
+      "p",
+      null,
+      "One fair caveat: writing the definition is easy, measuring is not always. A company may not have a clean count of who chose a feature. Saying so would also be a definition.",
+    ),
+  );
+}
+
 // ---------- page ----------
 
 const REPO_URL = "https://github.com/LaniCorp/AIHypeCheck";
@@ -723,7 +732,8 @@ function start(root: HTMLElement): void {
         ` through ${models.join(" and ")}, using the prompt this page generates. ` +
         "We look only at AI claims: the numbers and comparisons about AI products, usage, performance and money. " +
         (refCount > 0 ? "We also wrote one announcement ourselves to show what a pass looks like. " : "") +
-        "Below you can see each result, along with the prompt tool so you can run your own. " +
+        "Yes, an AI writes these reviews. That is why code in this page checks every quote against the announcement's text before anything is shown. " +
+        "You can run your own with the prompt tool in the other tab. " +
         "We encourage you to do that and share what you get: ";
   const invite =
     groups.length === 0
@@ -740,11 +750,54 @@ function start(root: HTMLElement): void {
     checker.root.hidden = which !== "check";
     library.hidden = which !== "library";
   };
-  const library = buildLibrary((g) => {
-    checker.load(g);
-    select("check");
-    window.scrollTo({ top: 0 });
-  });
+  const scores = (ref: boolean): number[] =>
+    groups
+      .filter((g) => (ref ? g.reference : !g.fictional) && g.runs[0])
+      .map((g) => rate(g.runs[0]!.receipt, rubric).score)
+      .filter((n): n is number => n !== null);
+  const topReal = Math.max(-1, ...scores(false));
+  const topRef = Math.max(-1, ...scores(true));
+  const tease =
+    topReal < 0
+      ? "Which numbers in an AI announcement are defined, which aren't, and which can't be checked."
+      : `Can a reader check the numbers in an AI announcement? We scored ${real} recent ones on how well they define their own. The best reached ${topReal} of 100.` +
+        (topRef >= 0 ? ` An example we wrote ourselves reached ${topRef}.` : "");
+  const tests = h(
+    "details",
+    { class: "tests" },
+    h("summary", null, `The five tests (rubric v${rubric.version})`),
+    h(
+      "ol",
+      null,
+      ...rubric.tests.map((t) =>
+        h(
+          "li",
+          null,
+          h("strong", null, t.name),
+          ` ${t.question} `,
+          h(
+            "span",
+            { class: "verdicts" },
+            [...t.verdicts.map((v) => v.label), rubric.cannotVerify].join(" · "),
+          ),
+        ),
+      ),
+    ),
+  );
+  const library = buildLibrary(
+    (g) => {
+      checker.load(g);
+      select("check");
+      window.scrollTo({ top: 0 });
+    },
+    [
+      buildExample(),
+      ...(topRef >= 0 ? [buildEasy(topRef)] : []),
+      h("h2", { class: "reviews-head" }, "How this was made"),
+      h("p", { class: "intro" }, intro, ...invite),
+      tests,
+    ],
+  );
   checker.root.hidden = true;
 
   tabCheck.addEventListener("click", () => select("check"));
@@ -752,35 +805,7 @@ function start(root: HTMLElement): void {
 
   root.append(
     h("h1", null, "AI Hype Check"),
-    h(
-      "p",
-      { class: "lede" },
-      "Which numbers in an AI announcement are defined, which aren't, and which can't be checked. Yes, an AI writes these reviews. That is why code in this page checks every quote against the announcement's text before anything is shown.",
-    ),
-    h("p", { class: "intro" }, intro, ...invite),
-    buildExample(),
-    h(
-      "details",
-      { class: "tests" },
-      h("summary", null, `The five tests (rubric v${rubric.version})`),
-      h(
-        "ol",
-        null,
-        ...rubric.tests.map((t) =>
-          h(
-            "li",
-            null,
-            h("strong", null, t.name),
-            ` ${t.question} `,
-            h(
-              "span",
-              { class: "verdicts" },
-              [...t.verdicts.map((v) => v.label), rubric.cannotVerify].join(" · "),
-            ),
-          ),
-        ),
-      ),
-    ),
+    h("p", { class: "lede" }, tease),
     h("nav", { class: "tabs" }, tabLib, tabCheck),
     library,
     checker.root,

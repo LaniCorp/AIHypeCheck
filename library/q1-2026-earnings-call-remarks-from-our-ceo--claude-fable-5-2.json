@@ -1,0 +1,3272 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "q1-2026-earnings-call-remarks-from-our-ceo--claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "In Search & Other Advertising, revenue grew 19%",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Search & Other Advertising",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In Search & Other Advertising, revenue grew 19%"
+            ],
+            "missing": [
+              "comparison period for the 19% figure",
+              "base revenue amount",
+              "which products fall under Other Advertising"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the segment's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 19% growth measured year over year, and from what revenue base?"
+        ]
+      },
+      {
+        "quote": "Revenue grew 63%, exceeding $20 billion for the first time",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Revenue grew 63%, exceeding $20 billion for the first time",
+              "Cloud accelerated again this quarter"
+            ],
+            "missing": [
+              "comparison period for the 63% figure",
+              "exact revenue amount",
+              "which products are included in Cloud revenue"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of what Cloud revenue includes"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 63% growth year over year, and does Cloud revenue this quarter include any business that was not in the prior-period figure?"
+        ]
+      },
+      {
+        "quote": "our backlog nearly doubled quarter-on-quarter to over $460 billion",
+        "type": "financial",
+        "unit": "$",
+        "subject": "backlog",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "our backlog nearly doubled quarter-on-quarter to over $460 billion"
+            ],
+            "missing": [
+              "definition of backlog",
+              "prior-quarter backlog amount",
+              "period over which the backlog converts to revenue"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of how backlog is defined"
+            ]
+          }
+        ],
+        "questions": [
+          "What contracts count toward backlog, and over how many years is the $460 billion expected to be recognized?"
+        ]
+      },
+      {
+        "quote": "40% growth quarter-over-quarter in paid monthly active users",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Gemini Enterprise",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "40% growth quarter-over-quarter in paid monthly active users"
+            ],
+            "missing": [
+              "whether each user chose the product or was assigned a seat by an employer",
+              "whether it is bundled with other products"
+            ]
+          },
+          {
+            "test": 2,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether Gemini Enterprise is a new product or a new name for an earlier one"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "40% growth quarter-over-quarter in paid monthly active users",
+              "In Q1, Gemini Enterprise paid monthly active users grew 40% quarter-over-quarter"
+            ],
+            "missing": [
+              "base number of users",
+              "what activity counts as active",
+              "whether paid means a paid seat or a paying person"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of the metric"
+            ]
+          }
+        ],
+        "questions": [
+          "How many paid monthly active users did Gemini Enterprise have at the start and end of the quarter?",
+          "What action makes a user count as active in a month?"
+        ]
+      },
+      {
+        "quote": "this was our strongest quarter ever for our consumer AI plans",
+        "type": "adoption",
+        "unit": "",
+        "subject": "consumer AI plans",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "this was our strongest quarter ever for our consumer AI plans, primarily driven by adoption of the Gemini app"
+            ],
+            "missing": [
+              "the metric that makes the quarter the strongest",
+              "any figure",
+              "which plans count as consumer AI plans"
+            ]
+          }
+        ],
+        "questions": [
+          "By what measure was this the strongest quarter for consumer AI plans, and what was the number?"
+        ]
+      },
+      {
+        "quote": "the number of paid subscriptions has now reached 350 million",
+        "type": "adoption",
+        "unit": "paid subscriptions",
+        "subject": "paid subscriptions",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Overall the number of paid subscriptions has now reached 350 million, with YouTube and Google One being the key drivers"
+            ],
+            "missing": [
+              "full list of products counted",
+              "whether trials are included",
+              "whether one person with several subscriptions is counted more than once",
+              "how many are consumer AI plans"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of paid subscriptions"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products are counted in the 350 million, and how many of those subscriptions are consumer AI plans?"
+        ]
+      },
+      {
+        "quote": "more than 16 billion tokens per minute via direct API use by our customers, up from 10 billion last quarter",
+        "type": "adoption",
+        "unit": "tokens per minute",
+        "subject": "first-party models",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Chosen",
+            "evidence": [
+              "via direct API use by our customers"
+            ],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Our first-party models now process more than 16 billion tokens per minute via direct API use by our customers, up from 10 billion last quarter"
+            ],
+            "missing": [
+              "whether the figure is an average or a peak",
+              "the period it was measured over",
+              "whether input and output tokens are both counted",
+              "which models are included"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "how the 10 billion figure was defined last quarter"
+            ]
+          }
+        ],
+        "questions": [
+          "Is 16 billion tokens per minute an average over the quarter or a peak, and does it count input and output tokens?"
+        ]
+      },
+      {
+        "quote": "the industry’s widest variety of compute options",
+        "type": "performance",
+        "unit": "",
+        "subject": "custom TPUs, Axion CPUs and the latest NVIDIA GPUs",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Our custom TPUs, Axion CPUs and the latest NVIDIA GPUs continue to form the industry’s widest variety of compute options"
+            ],
+            "missing": [
+              "how variety is counted",
+              "which providers were compared",
+              "a source for the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "How is variety of compute options counted, and against which providers?"
+        ]
+      },
+      {
+        "quote": "three times the processing power of Ironwood and two times the performance",
+        "type": "performance",
+        "unit": "times",
+        "subject": "TPU 8t",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "At Cloud Next, we introduced our eighth-generation TPUs, individually specialized for training and serving"
+            ],
+            "missing": []
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "TPU 8t provides high-performance model training with three times the processing power of Ironwood and two times the performance"
+            ],
+            "missing": [
+              "benchmark or workload used",
+              "how processing power differs from performance",
+              "test configuration",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "On what workload and configuration were the three-times and two-times figures measured?",
+          "What is the difference between processing power and performance in this comparison?"
+        ]
+      },
+      {
+        "quote": "80% better performance per dollar than the prior generation",
+        "type": "performance",
+        "unit": "%",
+        "subject": "TPU 8i",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "At Cloud Next, we introduced our eighth-generation TPUs, individually specialized for training and serving"
+            ],
+            "missing": []
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "TPU 8i delivers cost-effective, low-latency inference, with 80% better performance per dollar than the prior generation"
+            ],
+            "missing": [
+              "benchmark or workload used",
+              "which price is used for the dollar figure",
+              "test configuration",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "Which workload and which prices produce the 80% performance-per-dollar figure?"
+        ]
+      },
+      {
+        "quote": "Gemini 3.1 Pro continues to push the frontier in reasoning, multimodal understanding and cost",
+        "type": "performance",
+        "unit": "",
+        "subject": "Gemini 3.1 Pro",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Gemini 3.1 Pro continues to push the frontier in reasoning, multimodal understanding and cost"
+            ],
+            "missing": [
+              "benchmarks used",
+              "scores",
+              "models compared",
+              "test configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Which benchmarks and which competing models is the frontier statement based on?"
+        ]
+      },
+      {
+        "quote": "Speech-to-text is now available in 70 languages",
+        "type": "other",
+        "unit": "languages",
+        "subject": "Speech-to-text",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "how many languages were available before",
+              "which product the 70 languages apply to"
+            ]
+          }
+        ],
+        "questions": [
+          "In which product is speech-to-text available in 70 languages, and how many were supported before?"
+        ]
+      },
+      {
+        "quote": "Lyria 3 has generated over 150 million songs since launching on the Gemini app",
+        "type": "adoption",
+        "unit": "songs",
+        "subject": "Lyria 3",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "how song generation is triggered in the Gemini app"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Lyria 3 has generated over 150 million songs since launching on the Gemini app"
+            ],
+            "missing": [
+              "launch date",
+              "number of people who generated songs",
+              "what counts as a song"
+            ]
+          }
+        ],
+        "questions": [
+          "When did Lyria 3 launch on the Gemini app, and how many people generated the 150 million songs?"
+        ]
+      },
+      {
+        "quote": "Nano Banana 2 reached one billion images in nearly half the time of Nano Banana 1",
+        "type": "adoption",
+        "unit": "images",
+        "subject": "Nano Banana 2",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the model is the default image generator in the products where it runs"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Nano Banana 2 reached one billion images in nearly half the time of Nano Banana 1"
+            ],
+            "missing": [
+              "the two time periods",
+              "which products the images were generated in",
+              "whether the two models were available in the same products"
+            ]
+          }
+        ],
+        "questions": [
+          "How many days did each model take to reach one billion images, and were both available in the same set of products?"
+        ]
+      },
+      {
+        "quote": "Veo 3.1 Lite is our most cost-efficient video model to date",
+        "type": "performance",
+        "unit": "",
+        "subject": "Veo 3.1 Lite",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "And Veo 3.1 Lite is our most cost-efficient video model to date"
+            ],
+            "missing": [
+              "cost measure used",
+              "prices",
+              "quality level at which costs are compared"
+            ]
+          }
+        ],
+        "questions": [
+          "What cost measure makes Veo 3.1 Lite the most cost-efficient, and at what output quality?"
+        ]
+      },
+      {
+        "quote": "Gemma 4, our most intelligent open model",
+        "type": "performance",
+        "unit": "",
+        "subject": "Gemma 4",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "On top of this, we launched Gemma 4, our most intelligent open model"
+            ],
+            "missing": []
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "On top of this, we launched Gemma 4, our most intelligent open model"
+            ],
+            "missing": [
+              "benchmarks used",
+              "scores",
+              "test configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Which benchmark results support calling Gemma 4 the most intelligent open model the company has released?"
+        ]
+      },
+      {
+        "quote": "It’s been downloaded over 50 million times in just a few weeks",
+        "type": "adoption",
+        "unit": "times",
+        "subject": "Gemma 4",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "It’s been downloaded over 50 million times in just a few weeks"
+            ],
+            "missing": [
+              "whether downloads are started by people or by automated systems"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "It’s been downloaded over 50 million times in just a few weeks"
+            ],
+            "missing": [
+              "exact time window",
+              "where downloads are counted",
+              "whether repeat and automated downloads are included"
+            ]
+          }
+        ],
+        "questions": [
+          "Over how many days and on which platforms were the 50 million downloads counted, and are repeat downloads included?"
+        ]
+      },
+      {
+        "quote": "our open models have now been downloaded over 500 million times",
+        "type": "adoption",
+        "unit": "times",
+        "subject": "open models",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In fact, our open models have now been downloaded over 500 million times"
+            ],
+            "missing": [
+              "which models are included",
+              "start date of the count",
+              "where downloads are counted",
+              "whether repeat and automated downloads are included"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the download count"
+            ]
+          }
+        ],
+        "questions": [
+          "Which models and which time span does the 500 million total cover?"
+        ]
+      },
+      {
+        "quote": "bringing helpful AI into the hands of billions of people every day",
+        "type": "adoption",
+        "unit": "people",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "we are bringing helpful AI into the hands of billions of people every day through our products and platforms"
+            ],
+            "missing": [
+              "whether the AI features are on by default in those products",
+              "whether they can be turned off"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "we are bringing helpful AI into the hands of billions of people every day through our products and platforms"
+            ],
+            "missing": [
+              "which products are counted",
+              "what counts as a person using AI",
+              "the exact number"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products make up the billions of people, and does a person count if an AI feature appears without being requested?"
+        ]
+      },
+      {
+        "quote": "Maps recently got its most significant upgrade in over a decade with Gemini",
+        "type": "other",
+        "unit": "",
+        "subject": "Maps",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "Maps recently got its most significant upgrade in over a decade with Gemini",
+              "Users can now have a conversation with Maps"
+            ],
+            "missing": [
+              "what significant is measured by",
+              "which capabilities did not exist before"
+            ]
+          }
+        ],
+        "questions": [
+          "By what measure is this the most significant Maps upgrade in over a decade?"
+        ]
+      },
+      {
+        "quote": "queries are at an all-time high",
+        "type": "adoption",
+        "unit": "",
+        "subject": "Search",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "AI continues to drive search usage and queries are at an all-time high"
+            ],
+            "missing": [
+              "the number of queries",
+              "time window",
+              "whether AI Mode prompts and follow-up questions count as queries"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of a query"
+            ]
+          }
+        ],
+        "questions": [
+          "Do AI Mode conversations and follow-ups count as queries, and did they count the same way in earlier periods?"
+        ]
+      },
+      {
+        "quote": "strong growth in both users and usage of AI Mode globally",
+        "type": "adoption",
+        "unit": "",
+        "subject": "AI Mode",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether people enter AI Mode by choice or are routed to it"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "we are also seeing strong growth in both users and usage of AI Mode globally"
+            ],
+            "missing": [
+              "number of users",
+              "growth rate",
+              "time window",
+              "what counts as usage"
+            ]
+          }
+        ],
+        "questions": [
+          "How many people used AI Mode this quarter and last, and what counts as a use?"
+        ]
+      },
+      {
+        "quote": "we’ve reduced Search latency by more than 35% over the past five years",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Search",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "we’ve reduced Search latency by more than 35% over the past five years"
+            ],
+            "missing": [
+              "latency measure used",
+              "whether AI responses are included in the measurement",
+              "measurement method",
+              "published data"
+            ]
+          }
+        ],
+        "questions": [
+          "Which latency measure fell 35%, and does it include the time for AI Overviews to appear?"
+        ]
+      },
+      {
+        "quote": "we’ve reduced the cost of core AI responses by more than 30%",
+        "type": "financial",
+        "unit": "%",
+        "subject": "AI Overviews and AI Mode",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "since upgrading AI Overviews and AI Mode to Gemini 3, we’ve reduced the cost of core AI responses by more than 30%"
+            ],
+            "missing": [
+              "date of the upgrade",
+              "cost unit, such as per response",
+              "what core AI responses includes",
+              "which costs are counted"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 30% reduction per response, and which costs and which responses does it cover?"
+        ]
+      },
+      {
+        "quote": "the only provider to offer first-party solutions across the entire enterprise AI stack",
+        "type": "other",
+        "unit": "",
+        "subject": "Google Cloud",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "we are the only provider to offer first-party solutions across the entire enterprise AI stack"
+            ],
+            "missing": [
+              "what layers make up the stack",
+              "which providers were compared",
+              "a source for the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "Which layers define the entire enterprise AI stack, and which providers were assessed against them?"
+        ]
+      },
+      {
+        "quote": "Our enterprise AI solutions have become our primary growth driver for Cloud for the first time",
+        "type": "financial",
+        "unit": "",
+        "subject": "enterprise AI solutions",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "Our enterprise AI solutions have become our primary growth driver for Cloud for the first time"
+            ],
+            "missing": [
+              "which products count as enterprise AI solutions",
+              "their share of Cloud growth",
+              "how primary growth driver is measured"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of what counted as enterprise AI solutions"
+            ]
+          }
+        ],
+        "questions": [
+          "What share of Cloud revenue growth came from enterprise AI solutions, and which products are in that group?"
+        ]
+      },
+      {
+        "quote": "revenue from products built on our gen AI models grew nearly 800% year-over-year",
+        "type": "financial",
+        "unit": "%",
+        "subject": "products built on our gen AI models",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "In Q1, revenue from products built on our gen AI models grew nearly 800% year-over-year"
+            ],
+            "missing": [
+              "whether existing products that later added the models are counted",
+              "list of products included"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In Q1, revenue from products built on our gen AI models grew nearly 800% year-over-year"
+            ],
+            "missing": [
+              "base revenue for the 800% figure",
+              "which products count as built on the models",
+              "whether the product set is the same in both periods"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of this revenue category"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the dollar revenue from these products in Q1 this year and last?",
+          "Does the category include existing products that added the models during the year?"
+        ]
+      },
+      {
+        "quote": "new customer acquisition doubling compared to the same period last year",
+        "type": "adoption",
+        "unit": "",
+        "subject": "Google Cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Winning new customers faster, with new customer acquisition doubling compared to the same period last year"
+            ],
+            "missing": [
+              "number of new customers",
+              "what counts as a new customer",
+              "whether paying is required to count"
+            ]
+          }
+        ],
+        "questions": [
+          "How many new customers were added in each period, and what qualifies an account as a new customer?"
+        ]
+      },
+      {
+        "quote": "doubling the number of $100 million to $1 billion deals year-on-year",
+        "type": "financial",
+        "unit": "deals",
+        "subject": "Google Cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "doubling the number of $100 million to $1 billion deals year-on-year, and signing multiple billion-dollar-plus deals"
+            ],
+            "missing": [
+              "number of deals in each period",
+              "whether deal size is total contract value",
+              "contract length",
+              "how many billion-dollar-plus deals"
+            ]
+          }
+        ],
+        "questions": [
+          "How many deals in the $100 million to $1 billion range were signed in each period, and over what contract terms?"
+        ]
+      },
+      {
+        "quote": "customers outpaced their initial commitments by 45%",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Google Cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "with customers outpaced their initial commitments by 45%, accelerating over last quarter"
+            ],
+            "missing": [
+              "which customers are included",
+              "time window",
+              "whether the figure is spending or usage",
+              "last quarter's figure"
+            ]
+          }
+        ],
+        "questions": [
+          "Which customers and what period does the 45% cover, and is it spending above committed amounts?"
+        ]
+      },
+      {
+        "quote": "9x year-over-year growth both in seats sold with partners, and in the number of partners adopting it for internal use",
+        "type": "adoption",
+        "unit": "x",
+        "subject": "Gemini Enterprise",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "seats sold with partners"
+            ],
+            "missing": [
+              "whether the people assigned seats chose to use the product",
+              "whether seats are bundled with other purchases"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "We saw 9x year-over-year growth both in seats sold with partners, and in the number of partners adopting it for internal use"
+            ],
+            "missing": [
+              "base numbers for the 9x figures",
+              "how many sold seats are in use",
+              "whether partner internal seats count toward paid monthly active users"
+            ]
+          }
+        ],
+        "questions": [
+          "How many seats were sold with partners in each period, and how many of them are active?",
+          "Are partners' internal-use seats counted in the paid monthly active user figure?"
+        ]
+      },
+      {
+        "quote": "330 Google Cloud customers each processed over 1 trillion tokens",
+        "type": "adoption",
+        "unit": "tokens",
+        "subject": "Google Cloud",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Over the past twelve months, 330 Google Cloud customers each processed over 1 trillion tokens",
+              "Thirty-five reached the 10-trillion-token milestone"
+            ],
+            "missing": [
+              "which models and products the tokens ran through",
+              "whether input and output tokens are both counted",
+              "whether the 35 are part of the 330"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of this count"
+            ]
+          }
+        ],
+        "questions": [
+          "Do the token totals count input and output, and across which models and products?"
+        ]
+      },
+      {
+        "quote": "Gemini-powered workflows in BigQuery to grow over 30X year-over-year",
+        "type": "adoption",
+        "unit": "X",
+        "subject": "Gemini-powered workflows in BigQuery",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether Gemini features in BigQuery are on by default"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Our strength with BigQuery and Gemini Enterprise has led Gemini-powered workflows in BigQuery to grow over 30X year-over-year"
+            ],
+            "missing": [
+              "base for the 30X figure",
+              "what counts as a Gemini-powered workflow",
+              "whether growth is in count, customers or volume"
+            ]
+          }
+        ],
+        "questions": [
+          "What is a Gemini-powered workflow, and how many ran in each period?"
+        ]
+      },
+      {
+        "quote": "The performance of Wiz so far has exceeded our expectations",
+        "type": "financial",
+        "unit": "",
+        "subject": "Wiz",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "The performance of Wiz so far has exceeded our expectations",
+              "In March, we closed the acquisition of Wiz"
+            ],
+            "missing": [
+              "the measure of performance",
+              "the expectation it is compared with",
+              "any figure"
+            ]
+          }
+        ],
+        "questions": [
+          "Which measure of Wiz's performance exceeded expectations, and by how much?"
+        ]
+      },
+      {
+        "quote": "Our TPUs continue our leadership in performance, cost and power efficiency",
+        "type": "performance",
+        "unit": "",
+        "subject": "TPUs",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Our TPUs continue our leadership in performance, cost and power efficiency for customers like Thinking Machines Lab, Hudson River Trading and Boston Dynamics"
+            ],
+            "missing": [
+              "benchmarks used",
+              "hardware compared against",
+              "figures for performance, cost and power",
+              "test configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Against which hardware and on which benchmarks do TPUs lead in performance, cost and power efficiency?"
+        ]
+      },
+      {
+        "quote": "U.S. viewers are watching over 200 million hours of YouTube content daily",
+        "type": "adoption",
+        "unit": "hours",
+        "subject": "YouTube",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In the living room, U.S. viewers are watching over 200 million hours of YouTube content daily"
+            ],
+            "missing": [
+              "whether the figure is a daily average or a peak",
+              "period measured",
+              "which devices count as the living room"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of living room viewing"
+            ]
+          }
+        ],
+        "questions": [
+          "Is 200 million hours a daily average, over what period, and on which devices?"
+        ]
+      },
+      {
+        "quote": "over 10 million channels now publishing Shorts each day",
+        "type": "adoption",
+        "unit": "channels",
+        "subject": "Shorts",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "And as of March, we’ve reached a new milestone with over 10 million channels now publishing Shorts each day"
+            ],
+            "missing": [
+              "whether the figure is a daily average or a single-day peak",
+              "whether automated uploads are included"
+            ]
+          }
+        ],
+        "questions": [
+          "Is 10 million channels a daily average for March or a single-day figure?"
+        ]
+      },
+      {
+        "quote": "its largest quarterly increase in the total number of non-trial subscribers",
+        "type": "adoption",
+        "unit": "non-trial subscribers",
+        "subject": "YouTube Music and Premium",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "its largest quarterly increase in the total number of non-trial subscribers, both globally and in the U.S., since YouTube Premium launched in June 2018"
+            ],
+            "missing": [
+              "size of the increase",
+              "total number of subscribers",
+              "whether bundled subscriptions are counted"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of a non-trial subscriber"
+            ]
+          }
+        ],
+        "questions": [
+          "How many non-trial subscribers were added in Q1, and what is the total?"
+        ]
+      },
+      {
+        "quote": "six new cities so far in 2026, and operations in 11 major U.S. cities in total",
+        "type": "other",
+        "unit": "cities",
+        "subject": "Waymo",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "That makes six new cities so far in 2026, and operations in 11 major U.S. cities in total"
+            ],
+            "missing": [
+              "what counts as operations in a city",
+              "whether service is open to the public in each city"
+            ]
+          }
+        ],
+        "questions": [
+          "In how many of the 11 cities can any member of the public book a ride today?"
+        ]
+      },
+      {
+        "quote": "Waymo also surpassed 500,000 fully autonomous rides per week, doubling in less than a year",
+        "type": "adoption",
+        "unit": "rides per week",
+        "subject": "Waymo",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Waymo also surpassed 500,000 fully autonomous rides per week, doubling in less than a year"
+            ],
+            "missing": [
+              "whether rides are paid",
+              "the week or period measured",
+              "the date of the earlier figure used for the doubling"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of a fully autonomous ride"
+            ]
+          }
+        ],
+        "questions": [
+          "Are all 500,000 weekly rides paid, and on what date was the figure half that?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "Alphabet",
+      "product": "Alphabet Q1 2026 results",
+      "kind": "Earnings call remarks",
+      "publishedAt": "2026-04-29",
+      "paragraphCount": 81,
+      "title": "Q1 2026 earnings call: Remarks from our CEO",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q1-2026/",
+      "capturedAt": "2026-12-05",
+      "sha256": "d51f834f654fdbce622176e8df82deb102915ae7f3599811df46df5c6c405862",
+      "chars": 11255
+    },
+    "claims": [
+      {
+        "quote": "In Search & Other Advertising, revenue grew 19%",
+        "paragraphs": [
+          9,
+          9
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Search & Other Advertising",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Search & Other Advertising, revenue grew 19%",
+                "found": true,
+                "paragraphs": [
+                  9,
+                  9
+                ]
+              }
+            ],
+            "missing": [
+              "comparison period for the 19% figure",
+              "base revenue amount",
+              "which products fall under Other Advertising"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the segment's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 19% growth measured year over year, and from what revenue base?"
+        ]
+      },
+      {
+        "quote": "Revenue grew 63%, exceeding $20 billion for the first time",
+        "paragraphs": [
+          11,
+          11
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Revenue grew 63%, exceeding $20 billion for the first time",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              },
+              {
+                "quote": "Cloud accelerated again this quarter",
+                "found": true,
+                "paragraphs": [
+                  10,
+                  10
+                ]
+              }
+            ],
+            "missing": [
+              "comparison period for the 63% figure",
+              "exact revenue amount",
+              "which products are included in Cloud revenue"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of what Cloud revenue includes"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 63% growth year over year, and does Cloud revenue this quarter include any business that was not in the prior-period figure?"
+        ]
+      },
+      {
+        "quote": "our backlog nearly doubled quarter-on-quarter to over $460 billion",
+        "paragraphs": [
+          11,
+          11
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "backlog",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "our backlog nearly doubled quarter-on-quarter to over $460 billion",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              }
+            ],
+            "missing": [
+              "definition of backlog",
+              "prior-quarter backlog amount",
+              "period over which the backlog converts to revenue"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of how backlog is defined"
+            ]
+          }
+        ],
+        "questions": [
+          "What contracts count toward backlog, and over how many years is the $460 billion expected to be recognized?"
+        ]
+      },
+      {
+        "quote": "40% growth quarter-over-quarter in paid monthly active users",
+        "paragraphs": [
+          12,
+          12
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Gemini Enterprise",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "40% growth quarter-over-quarter in paid monthly active users",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              }
+            ],
+            "missing": [
+              "whether each user chose the product or was assigned a seat by an employer",
+              "whether it is bundled with other products"
+            ]
+          },
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether Gemini Enterprise is a new product or a new name for an earlier one"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "40% growth quarter-over-quarter in paid monthly active users",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              },
+              {
+                "quote": "In Q1, Gemini Enterprise paid monthly active users grew 40% quarter-over-quarter",
+                "found": true,
+                "paragraphs": [
+                  58,
+                  58
+                ]
+              }
+            ],
+            "missing": [
+              "base number of users",
+              "what activity counts as active",
+              "whether paid means a paid seat or a paying person"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of the metric"
+            ]
+          }
+        ],
+        "questions": [
+          "How many paid monthly active users did Gemini Enterprise have at the start and end of the quarter?",
+          "What action makes a user count as active in a month?"
+        ]
+      },
+      {
+        "quote": "this was our strongest quarter ever for our consumer AI plans",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "consumer AI plans",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "this was our strongest quarter ever for our consumer AI plans, primarily driven by adoption of the Gemini app",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "the metric that makes the quarter the strongest",
+              "any figure",
+              "which plans count as consumer AI plans"
+            ]
+          }
+        ],
+        "questions": [
+          "By what measure was this the strongest quarter for consumer AI plans, and what was the number?"
+        ]
+      },
+      {
+        "quote": "the number of paid subscriptions has now reached 350 million",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "adoption",
+        "unit": "paid subscriptions",
+        "subject": "paid subscriptions",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Overall the number of paid subscriptions has now reached 350 million, with YouTube and Google One being the key drivers",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "full list of products counted",
+              "whether trials are included",
+              "whether one person with several subscriptions is counted more than once",
+              "how many are consumer AI plans"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of paid subscriptions"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products are counted in the 350 million, and how many of those subscriptions are consumer AI plans?"
+        ]
+      },
+      {
+        "quote": "more than 16 billion tokens per minute via direct API use by our customers, up from 10 billion last quarter",
+        "paragraphs": [
+          14,
+          14
+        ],
+        "type": "adoption",
+        "unit": "tokens per minute",
+        "subject": "first-party models",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Chosen",
+            "tone": "stated",
+            "modelVerdict": "Chosen",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "via direct API use by our customers",
+                "found": true,
+                "paragraphs": [
+                  14,
+                  14
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Our first-party models now process more than 16 billion tokens per minute via direct API use by our customers, up from 10 billion last quarter",
+                "found": true,
+                "paragraphs": [
+                  14,
+                  14
+                ]
+              }
+            ],
+            "missing": [
+              "whether the figure is an average or a peak",
+              "the period it was measured over",
+              "whether input and output tokens are both counted",
+              "which models are included"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "how the 10 billion figure was defined last quarter"
+            ]
+          }
+        ],
+        "questions": [
+          "Is 16 billion tokens per minute an average over the quarter or a peak, and does it count input and output tokens?"
+        ]
+      },
+      {
+        "quote": "the industry’s widest variety of compute options",
+        "paragraphs": [
+          18,
+          18
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "custom TPUs, Axion CPUs and the latest NVIDIA GPUs",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Our custom TPUs, Axion CPUs and the latest NVIDIA GPUs continue to form the industry’s widest variety of compute options",
+                "found": true,
+                "paragraphs": [
+                  18,
+                  18
+                ]
+              }
+            ],
+            "missing": [
+              "how variety is counted",
+              "which providers were compared",
+              "a source for the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "How is variety of compute options counted, and against which providers?"
+        ]
+      },
+      {
+        "quote": "three times the processing power of Ironwood and two times the performance",
+        "paragraphs": [
+          21,
+          21
+        ],
+        "type": "performance",
+        "unit": "times",
+        "subject": "TPU 8t",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "At Cloud Next, we introduced our eighth-generation TPUs, individually specialized for training and serving",
+                "found": true,
+                "paragraphs": [
+                  20,
+                  20
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "TPU 8t provides high-performance model training with three times the processing power of Ironwood and two times the performance",
+                "found": true,
+                "paragraphs": [
+                  21,
+                  21
+                ]
+              }
+            ],
+            "missing": [
+              "benchmark or workload used",
+              "how processing power differs from performance",
+              "test configuration",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "On what workload and configuration were the three-times and two-times figures measured?",
+          "What is the difference between processing power and performance in this comparison?"
+        ]
+      },
+      {
+        "quote": "80% better performance per dollar than the prior generation",
+        "paragraphs": [
+          22,
+          22
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "TPU 8i",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "At Cloud Next, we introduced our eighth-generation TPUs, individually specialized for training and serving",
+                "found": true,
+                "paragraphs": [
+                  20,
+                  20
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "TPU 8i delivers cost-effective, low-latency inference, with 80% better performance per dollar than the prior generation",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "benchmark or workload used",
+              "which price is used for the dollar figure",
+              "test configuration",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "Which workload and which prices produce the 80% performance-per-dollar figure?"
+        ]
+      },
+      {
+        "quote": "Gemini 3.1 Pro continues to push the frontier in reasoning, multimodal understanding and cost",
+        "paragraphs": [
+          25,
+          25
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Gemini 3.1 Pro",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Gemini 3.1 Pro continues to push the frontier in reasoning, multimodal understanding and cost",
+                "found": true,
+                "paragraphs": [
+                  25,
+                  25
+                ]
+              }
+            ],
+            "missing": [
+              "benchmarks used",
+              "scores",
+              "models compared",
+              "test configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Which benchmarks and which competing models is the frontier statement based on?"
+        ]
+      },
+      {
+        "quote": "Speech-to-text is now available in 70 languages",
+        "paragraphs": [
+          27,
+          27
+        ],
+        "type": "other",
+        "unit": "languages",
+        "subject": "Speech-to-text",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "how many languages were available before",
+              "which product the 70 languages apply to"
+            ]
+          }
+        ],
+        "questions": [
+          "In which product is speech-to-text available in 70 languages, and how many were supported before?"
+        ]
+      },
+      {
+        "quote": "Lyria 3 has generated over 150 million songs since launching on the Gemini app",
+        "paragraphs": [
+          30,
+          30
+        ],
+        "type": "adoption",
+        "unit": "songs",
+        "subject": "Lyria 3",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "how song generation is triggered in the Gemini app"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Lyria 3 has generated over 150 million songs since launching on the Gemini app",
+                "found": true,
+                "paragraphs": [
+                  30,
+                  30
+                ]
+              }
+            ],
+            "missing": [
+              "launch date",
+              "number of people who generated songs",
+              "what counts as a song"
+            ]
+          }
+        ],
+        "questions": [
+          "When did Lyria 3 launch on the Gemini app, and how many people generated the 150 million songs?"
+        ]
+      },
+      {
+        "quote": "Nano Banana 2 reached one billion images in nearly half the time of Nano Banana 1",
+        "paragraphs": [
+          31,
+          31
+        ],
+        "type": "adoption",
+        "unit": "images",
+        "subject": "Nano Banana 2",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the model is the default image generator in the products where it runs"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Nano Banana 2 reached one billion images in nearly half the time of Nano Banana 1",
+                "found": true,
+                "paragraphs": [
+                  31,
+                  31
+                ]
+              }
+            ],
+            "missing": [
+              "the two time periods",
+              "which products the images were generated in",
+              "whether the two models were available in the same products"
+            ]
+          }
+        ],
+        "questions": [
+          "How many days did each model take to reach one billion images, and were both available in the same set of products?"
+        ]
+      },
+      {
+        "quote": "Veo 3.1 Lite is our most cost-efficient video model to date",
+        "paragraphs": [
+          32,
+          32
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Veo 3.1 Lite",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "And Veo 3.1 Lite is our most cost-efficient video model to date",
+                "found": true,
+                "paragraphs": [
+                  32,
+                  32
+                ]
+              }
+            ],
+            "missing": [
+              "cost measure used",
+              "prices",
+              "quality level at which costs are compared"
+            ]
+          }
+        ],
+        "questions": [
+          "What cost measure makes Veo 3.1 Lite the most cost-efficient, and at what output quality?"
+        ]
+      },
+      {
+        "quote": "Gemma 4, our most intelligent open model",
+        "paragraphs": [
+          33,
+          33
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Gemma 4",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On top of this, we launched Gemma 4, our most intelligent open model",
+                "found": true,
+                "paragraphs": [
+                  33,
+                  33
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On top of this, we launched Gemma 4, our most intelligent open model",
+                "found": true,
+                "paragraphs": [
+                  33,
+                  33
+                ]
+              }
+            ],
+            "missing": [
+              "benchmarks used",
+              "scores",
+              "test configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Which benchmark results support calling Gemma 4 the most intelligent open model the company has released?"
+        ]
+      },
+      {
+        "quote": "It’s been downloaded over 50 million times in just a few weeks",
+        "paragraphs": [
+          33,
+          33
+        ],
+        "type": "adoption",
+        "unit": "times",
+        "subject": "Gemma 4",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "It’s been downloaded over 50 million times in just a few weeks",
+                "found": true,
+                "paragraphs": [
+                  33,
+                  33
+                ]
+              }
+            ],
+            "missing": [
+              "whether downloads are started by people or by automated systems"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "It’s been downloaded over 50 million times in just a few weeks",
+                "found": true,
+                "paragraphs": [
+                  33,
+                  33
+                ]
+              }
+            ],
+            "missing": [
+              "exact time window",
+              "where downloads are counted",
+              "whether repeat and automated downloads are included"
+            ]
+          }
+        ],
+        "questions": [
+          "Over how many days and on which platforms were the 50 million downloads counted, and are repeat downloads included?"
+        ]
+      },
+      {
+        "quote": "our open models have now been downloaded over 500 million times",
+        "paragraphs": [
+          33,
+          33
+        ],
+        "type": "adoption",
+        "unit": "times",
+        "subject": "open models",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In fact, our open models have now been downloaded over 500 million times",
+                "found": true,
+                "paragraphs": [
+                  33,
+                  33
+                ]
+              }
+            ],
+            "missing": [
+              "which models are included",
+              "start date of the count",
+              "where downloads are counted",
+              "whether repeat and automated downloads are included"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the download count"
+            ]
+          }
+        ],
+        "questions": [
+          "Which models and which time span does the 500 million total cover?"
+        ]
+      },
+      {
+        "quote": "bringing helpful AI into the hands of billions of people every day",
+        "paragraphs": [
+          37,
+          37
+        ],
+        "type": "adoption",
+        "unit": "people",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we are bringing helpful AI into the hands of billions of people every day through our products and platforms",
+                "found": true,
+                "paragraphs": [
+                  37,
+                  37
+                ]
+              }
+            ],
+            "missing": [
+              "whether the AI features are on by default in those products",
+              "whether they can be turned off"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we are bringing helpful AI into the hands of billions of people every day through our products and platforms",
+                "found": true,
+                "paragraphs": [
+                  37,
+                  37
+                ]
+              }
+            ],
+            "missing": [
+              "which products are counted",
+              "what counts as a person using AI",
+              "the exact number"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products make up the billions of people, and does a person count if an AI feature appears without being requested?"
+        ]
+      },
+      {
+        "quote": "Maps recently got its most significant upgrade in over a decade with Gemini",
+        "paragraphs": [
+          39,
+          39
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Maps",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Maps recently got its most significant upgrade in over a decade with Gemini",
+                "found": true,
+                "paragraphs": [
+                  39,
+                  39
+                ]
+              },
+              {
+                "quote": "Users can now have a conversation with Maps",
+                "found": true,
+                "paragraphs": [
+                  39,
+                  39
+                ]
+              }
+            ],
+            "missing": [
+              "what significant is measured by",
+              "which capabilities did not exist before"
+            ]
+          }
+        ],
+        "questions": [
+          "By what measure is this the most significant Maps upgrade in over a decade?"
+        ]
+      },
+      {
+        "quote": "queries are at an all-time high",
+        "paragraphs": [
+          42,
+          42
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "Search",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "AI continues to drive search usage and queries are at an all-time high",
+                "found": true,
+                "paragraphs": [
+                  42,
+                  42
+                ]
+              }
+            ],
+            "missing": [
+              "the number of queries",
+              "time window",
+              "whether AI Mode prompts and follow-up questions count as queries"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of a query"
+            ]
+          }
+        ],
+        "questions": [
+          "Do AI Mode conversations and follow-ups count as queries, and did they count the same way in earlier periods?"
+        ]
+      },
+      {
+        "quote": "strong growth in both users and usage of AI Mode globally",
+        "paragraphs": [
+          43,
+          43
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "AI Mode",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether people enter AI Mode by choice or are routed to it"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we are also seeing strong growth in both users and usage of AI Mode globally",
+                "found": true,
+                "paragraphs": [
+                  43,
+                  43
+                ]
+              }
+            ],
+            "missing": [
+              "number of users",
+              "growth rate",
+              "time window",
+              "what counts as usage"
+            ]
+          }
+        ],
+        "questions": [
+          "How many people used AI Mode this quarter and last, and what counts as a use?"
+        ]
+      },
+      {
+        "quote": "we’ve reduced Search latency by more than 35% over the past five years",
+        "paragraphs": [
+          47,
+          47
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Search",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we’ve reduced Search latency by more than 35% over the past five years",
+                "found": true,
+                "paragraphs": [
+                  47,
+                  47
+                ]
+              }
+            ],
+            "missing": [
+              "latency measure used",
+              "whether AI responses are included in the measurement",
+              "measurement method",
+              "published data"
+            ]
+          }
+        ],
+        "questions": [
+          "Which latency measure fell 35%, and does it include the time for AI Overviews to appear?"
+        ]
+      },
+      {
+        "quote": "we’ve reduced the cost of core AI responses by more than 30%",
+        "paragraphs": [
+          48,
+          48
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "AI Overviews and AI Mode",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "since upgrading AI Overviews and AI Mode to Gemini 3, we’ve reduced the cost of core AI responses by more than 30%",
+                "found": true,
+                "paragraphs": [
+                  48,
+                  48
+                ]
+              }
+            ],
+            "missing": [
+              "date of the upgrade",
+              "cost unit, such as per response",
+              "what core AI responses includes",
+              "which costs are counted"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 30% reduction per response, and which costs and which responses does it cover?"
+        ]
+      },
+      {
+        "quote": "the only provider to offer first-party solutions across the entire enterprise AI stack",
+        "paragraphs": [
+          51,
+          51
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Google Cloud",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we are the only provider to offer first-party solutions across the entire enterprise AI stack",
+                "found": true,
+                "paragraphs": [
+                  51,
+                  51
+                ]
+              }
+            ],
+            "missing": [
+              "what layers make up the stack",
+              "which providers were compared",
+              "a source for the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "Which layers define the entire enterprise AI stack, and which providers were assessed against them?"
+        ]
+      },
+      {
+        "quote": "Our enterprise AI solutions have become our primary growth driver for Cloud for the first time",
+        "paragraphs": [
+          51,
+          51
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "enterprise AI solutions",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Our enterprise AI solutions have become our primary growth driver for Cloud for the first time",
+                "found": true,
+                "paragraphs": [
+                  51,
+                  51
+                ]
+              }
+            ],
+            "missing": [
+              "which products count as enterprise AI solutions",
+              "their share of Cloud growth",
+              "how primary growth driver is measured"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of what counted as enterprise AI solutions"
+            ]
+          }
+        ],
+        "questions": [
+          "What share of Cloud revenue growth came from enterprise AI solutions, and which products are in that group?"
+        ]
+      },
+      {
+        "quote": "revenue from products built on our gen AI models grew nearly 800% year-over-year",
+        "paragraphs": [
+          51,
+          51
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "products built on our gen AI models",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Q1, revenue from products built on our gen AI models grew nearly 800% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  51,
+                  51
+                ]
+              }
+            ],
+            "missing": [
+              "whether existing products that later added the models are counted",
+              "list of products included"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Q1, revenue from products built on our gen AI models grew nearly 800% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  51,
+                  51
+                ]
+              }
+            ],
+            "missing": [
+              "base revenue for the 800% figure",
+              "which products count as built on the models",
+              "whether the product set is the same in both periods"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of this revenue category"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the dollar revenue from these products in Q1 this year and last?",
+          "Does the category include existing products that added the models during the year?"
+        ]
+      },
+      {
+        "quote": "new customer acquisition doubling compared to the same period last year",
+        "paragraphs": [
+          52,
+          52
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "Google Cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Winning new customers faster, with new customer acquisition doubling compared to the same period last year",
+                "found": true,
+                "paragraphs": [
+                  52,
+                  52
+                ]
+              }
+            ],
+            "missing": [
+              "number of new customers",
+              "what counts as a new customer",
+              "whether paying is required to count"
+            ]
+          }
+        ],
+        "questions": [
+          "How many new customers were added in each period, and what qualifies an account as a new customer?"
+        ]
+      },
+      {
+        "quote": "doubling the number of $100 million to $1 billion deals year-on-year",
+        "paragraphs": [
+          53,
+          53
+        ],
+        "type": "financial",
+        "unit": "deals",
+        "subject": "Google Cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "doubling the number of $100 million to $1 billion deals year-on-year, and signing multiple billion-dollar-plus deals",
+                "found": true,
+                "paragraphs": [
+                  53,
+                  53
+                ]
+              }
+            ],
+            "missing": [
+              "number of deals in each period",
+              "whether deal size is total contract value",
+              "contract length",
+              "how many billion-dollar-plus deals"
+            ]
+          }
+        ],
+        "questions": [
+          "How many deals in the $100 million to $1 billion range were signed in each period, and over what contract terms?"
+        ]
+      },
+      {
+        "quote": "customers outpaced their initial commitments by 45%",
+        "paragraphs": [
+          54,
+          54
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Google Cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "with customers outpaced their initial commitments by 45%, accelerating over last quarter",
+                "found": true,
+                "paragraphs": [
+                  54,
+                  54
+                ]
+              }
+            ],
+            "missing": [
+              "which customers are included",
+              "time window",
+              "whether the figure is spending or usage",
+              "last quarter's figure"
+            ]
+          }
+        ],
+        "questions": [
+          "Which customers and what period does the 45% cover, and is it spending above committed amounts?"
+        ]
+      },
+      {
+        "quote": "9x year-over-year growth both in seats sold with partners, and in the number of partners adopting it for internal use",
+        "paragraphs": [
+          59,
+          59
+        ],
+        "type": "adoption",
+        "unit": "x",
+        "subject": "Gemini Enterprise",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "seats sold with partners",
+                "found": true,
+                "paragraphs": [
+                  59,
+                  59
+                ]
+              }
+            ],
+            "missing": [
+              "whether the people assigned seats chose to use the product",
+              "whether seats are bundled with other purchases"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We saw 9x year-over-year growth both in seats sold with partners, and in the number of partners adopting it for internal use",
+                "found": true,
+                "paragraphs": [
+                  59,
+                  59
+                ]
+              }
+            ],
+            "missing": [
+              "base numbers for the 9x figures",
+              "how many sold seats are in use",
+              "whether partner internal seats count toward paid monthly active users"
+            ]
+          }
+        ],
+        "questions": [
+          "How many seats were sold with partners in each period, and how many of them are active?",
+          "Are partners' internal-use seats counted in the paid monthly active user figure?"
+        ]
+      },
+      {
+        "quote": "330 Google Cloud customers each processed over 1 trillion tokens",
+        "paragraphs": [
+          60,
+          60
+        ],
+        "type": "adoption",
+        "unit": "tokens",
+        "subject": "Google Cloud",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Over the past twelve months, 330 Google Cloud customers each processed over 1 trillion tokens",
+                "found": true,
+                "paragraphs": [
+                  60,
+                  60
+                ]
+              },
+              {
+                "quote": "Thirty-five reached the 10-trillion-token milestone",
+                "found": true,
+                "paragraphs": [
+                  60,
+                  60
+                ]
+              }
+            ],
+            "missing": [
+              "which models and products the tokens ran through",
+              "whether input and output tokens are both counted",
+              "whether the 35 are part of the 330"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of this count"
+            ]
+          }
+        ],
+        "questions": [
+          "Do the token totals count input and output, and across which models and products?"
+        ]
+      },
+      {
+        "quote": "Gemini-powered workflows in BigQuery to grow over 30X year-over-year",
+        "paragraphs": [
+          63,
+          63
+        ],
+        "type": "adoption",
+        "unit": "X",
+        "subject": "Gemini-powered workflows in BigQuery",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether Gemini features in BigQuery are on by default"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Our strength with BigQuery and Gemini Enterprise has led Gemini-powered workflows in BigQuery to grow over 30X year-over-year",
+                "found": true,
+                "paragraphs": [
+                  63,
+                  63
+                ]
+              }
+            ],
+            "missing": [
+              "base for the 30X figure",
+              "what counts as a Gemini-powered workflow",
+              "whether growth is in count, customers or volume"
+            ]
+          }
+        ],
+        "questions": [
+          "What is a Gemini-powered workflow, and how many ran in each period?"
+        ]
+      },
+      {
+        "quote": "The performance of Wiz so far has exceeded our expectations",
+        "paragraphs": [
+          64,
+          64
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "Wiz",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The performance of Wiz so far has exceeded our expectations",
+                "found": true,
+                "paragraphs": [
+                  64,
+                  64
+                ]
+              },
+              {
+                "quote": "In March, we closed the acquisition of Wiz",
+                "found": true,
+                "paragraphs": [
+                  64,
+                  64
+                ]
+              }
+            ],
+            "missing": [
+              "the measure of performance",
+              "the expectation it is compared with",
+              "any figure"
+            ]
+          }
+        ],
+        "questions": [
+          "Which measure of Wiz's performance exceeded expectations, and by how much?"
+        ]
+      },
+      {
+        "quote": "Our TPUs continue our leadership in performance, cost and power efficiency",
+        "paragraphs": [
+          68,
+          68
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "TPUs",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Our TPUs continue our leadership in performance, cost and power efficiency for customers like Thinking Machines Lab, Hudson River Trading and Boston Dynamics",
+                "found": true,
+                "paragraphs": [
+                  68,
+                  68
+                ]
+              }
+            ],
+            "missing": [
+              "benchmarks used",
+              "hardware compared against",
+              "figures for performance, cost and power",
+              "test configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Against which hardware and on which benchmarks do TPUs lead in performance, cost and power efficiency?"
+        ]
+      },
+      {
+        "quote": "U.S. viewers are watching over 200 million hours of YouTube content daily",
+        "paragraphs": [
+          72,
+          72
+        ],
+        "type": "adoption",
+        "unit": "hours",
+        "subject": "YouTube",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In the living room, U.S. viewers are watching over 200 million hours of YouTube content daily",
+                "found": true,
+                "paragraphs": [
+                  72,
+                  72
+                ]
+              }
+            ],
+            "missing": [
+              "whether the figure is a daily average or a peak",
+              "period measured",
+              "which devices count as the living room"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of living room viewing"
+            ]
+          }
+        ],
+        "questions": [
+          "Is 200 million hours a daily average, over what period, and on which devices?"
+        ]
+      },
+      {
+        "quote": "over 10 million channels now publishing Shorts each day",
+        "paragraphs": [
+          73,
+          73
+        ],
+        "type": "adoption",
+        "unit": "channels",
+        "subject": "Shorts",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "And as of March, we’ve reached a new milestone with over 10 million channels now publishing Shorts each day",
+                "found": true,
+                "paragraphs": [
+                  73,
+                  73
+                ]
+              }
+            ],
+            "missing": [
+              "whether the figure is a daily average or a single-day peak",
+              "whether automated uploads are included"
+            ]
+          }
+        ],
+        "questions": [
+          "Is 10 million channels a daily average for March or a single-day figure?"
+        ]
+      },
+      {
+        "quote": "its largest quarterly increase in the total number of non-trial subscribers",
+        "paragraphs": [
+          74,
+          74
+        ],
+        "type": "adoption",
+        "unit": "non-trial subscribers",
+        "subject": "YouTube Music and Premium",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "its largest quarterly increase in the total number of non-trial subscribers, both globally and in the U.S., since YouTube Premium launched in June 2018",
+                "found": true,
+                "paragraphs": [
+                  74,
+                  74
+                ]
+              }
+            ],
+            "missing": [
+              "size of the increase",
+              "total number of subscribers",
+              "whether bundled subscriptions are counted"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of a non-trial subscriber"
+            ]
+          }
+        ],
+        "questions": [
+          "How many non-trial subscribers were added in Q1, and what is the total?"
+        ]
+      },
+      {
+        "quote": "six new cities so far in 2026, and operations in 11 major U.S. cities in total",
+        "paragraphs": [
+          78,
+          78
+        ],
+        "type": "other",
+        "unit": "cities",
+        "subject": "Waymo",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "That makes six new cities so far in 2026, and operations in 11 major U.S. cities in total",
+                "found": true,
+                "paragraphs": [
+                  78,
+                  78
+                ]
+              }
+            ],
+            "missing": [
+              "what counts as operations in a city",
+              "whether service is open to the public in each city"
+            ]
+          }
+        ],
+        "questions": [
+          "In how many of the 11 cities can any member of the public book a ride today?"
+        ]
+      },
+      {
+        "quote": "Waymo also surpassed 500,000 fully autonomous rides per week, doubling in less than a year",
+        "paragraphs": [
+          78,
+          78
+        ],
+        "type": "adoption",
+        "unit": "rides per week",
+        "subject": "Waymo",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Waymo also surpassed 500,000 fully autonomous rides per week, doubling in less than a year",
+                "found": true,
+                "paragraphs": [
+                  78,
+                  78
+                ]
+              }
+            ],
+            "missing": [
+              "whether rides are paid",
+              "the week or period measured",
+              "the date of the earlier figure used for the doubling"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of a fully autonomous ride"
+            ]
+          }
+        ],
+        "questions": [
+          "Are all 500,000 weekly rides paid, and on what date was the figure half that?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 93,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:12.993Z",
+      "inputSha256": "d51f834f654fdbce622176e8df82deb102915ae7f3599811df46df5c6c405862",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

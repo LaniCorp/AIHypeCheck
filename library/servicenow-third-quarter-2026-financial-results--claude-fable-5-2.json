@@ -1,0 +1,2592 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "servicenow-third-quarter-2026-financial-results--claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "beats high end of guidance across all Q3 2026 topline growth and profitability metrics",
+        "type": "financial",
+        "unit": "",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "beats high end of guidance across all Q3 2026 topline growth and profitability metrics"
+            ],
+            "missing": [
+              "the guidance figures",
+              "which metrics are included in \"all\""
+            ]
+          }
+        ],
+        "questions": [
+          "What were the guidance ranges for each metric, and which metrics does \"all\" cover?"
+        ]
+      },
+      {
+        "quote": "Subscription revenues of $3,988 million in Q3 2026, representing 21% year-over-year growth, 20.5% in constant currency",
+        "type": "financial",
+        "unit": "million",
+        "subject": "Subscription revenues",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Subscription revenues of $3,988 million in Q3 2026, representing 21% year-over-year growth, 20.5% in constant currency",
+              "third quarter ended September 30, 2026"
+            ],
+            "missing": [
+              "prior-year base figure",
+              "how constant currency is calculated",
+              "which products are included in subscription revenues"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "What was subscription revenue in Q3 2025, and how is the constant currency figure calculated?"
+        ]
+      },
+      {
+        "quote": "Total revenues of $4,106 million in Q3 2026, representing 20.5% year-over-year growth, 20% in constant currency",
+        "type": "financial",
+        "unit": "million",
+        "subject": "Total revenues",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Total revenues of $4,106 million in Q3 2026, representing 20.5% year-over-year growth, 20% in constant currency"
+            ],
+            "missing": [
+              "prior-year base figure",
+              "how constant currency is calculated"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "What was total revenue in Q3 2025?"
+        ]
+      },
+      {
+        "quote": "was $13.65 billion, representing 20.5% year-over-year growth and 21% in constant currency",
+        "type": "financial",
+        "unit": "billion",
+        "subject": "cRPO",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "As of September 30, 2026, current remaining performance obligations (“cRPO”), contract revenue that will be recognized as revenue in the next 12 months, was $13.65 billion",
+              "representing 20.5% year-over-year growth and 21% in constant currency"
+            ],
+            "missing": [
+              "prior-year base figure"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "What was cRPO as of September 30, 2025?"
+        ]
+      },
+      {
+        "quote": "Remaining performance obligations of $29.7 billion as of Q3 2026, representing 22% year-over-year growth, 22.5% in constant currency",
+        "type": "financial",
+        "unit": "billion",
+        "subject": "Remaining performance obligations",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Remaining performance obligations of $29.7 billion as of Q3 2026, representing 22% year-over-year growth, 22.5% in constant currency"
+            ],
+            "missing": [
+              "definition of remaining performance obligations",
+              "period over which the revenue will be recognized",
+              "prior-year base figure"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "Over what period will the $29.7 billion be recognized as revenue, and what was the figure a year earlier?"
+        ]
+      },
+      {
+        "quote": "$30 billion in RPO, growing 23 percent",
+        "type": "financial",
+        "unit": "billion",
+        "subject": "RPO",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "surging our hybrid business model to $30 billion in RPO, growing 23 percent",
+              "Remaining performance obligations of $29.7 billion as of Q3 2026, representing 22% year-over-year growth, 22.5% in constant currency"
+            ],
+            "missing": [
+              "why this figure reads 23 percent when the reported growth is 22% and 22.5% in constant currency",
+              "how much of RPO is attributable to AI",
+              "meaning of \"hybrid business model\""
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 23 percent figure a rounding of the 22.5% constant currency growth, or a different measure?",
+          "How much of the RPO comes from AI products?"
+        ]
+      },
+      {
+        "quote": "rule of 571 growth company",
+        "type": "financial",
+        "unit": "",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "rule of 571 growth company",
+              "The Rule of 57 reflects a combined subscription revenue growth rate on a constant currency basis and free cash flow margin."
+            ],
+            "missing": [
+              "the period each component covers",
+              "the two component values used",
+              "the non-GAAP explanation section the footnote refers to"
+            ]
+          }
+        ],
+        "questions": [
+          "Which period's subscription revenue growth and which free cash flow margin were added to reach 57?"
+        ]
+      },
+      {
+        "quote": "19 transactions over $5 million in net new annual contract value (“ACV”) in Q3 2026, representing over 135% year-over-year growth",
+        "type": "financial",
+        "unit": "transactions",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "The company had 19 transactions over $5 million in net new annual contract value (“ACV”) in Q3 2026, representing over 135% year-over-year growth"
+            ],
+            "missing": [
+              "how annual contract value is calculated",
+              "prior-year count",
+              "what counts as one transaction"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "How many such transactions were there in Q3 2025, and how is net new ACV calculated?"
+        ]
+      },
+      {
+        "quote": "680 customers with more than $5 million in ACV, representing approximately 23% year-over-year growth",
+        "type": "adoption",
+        "unit": "customers",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "ended the quarter with 680 customers with more than $5 million in ACV, representing approximately 23% year-over-year growth"
+            ],
+            "missing": [
+              "how a customer is counted (parent company or separate entities)",
+              "how ACV is calculated",
+              "prior-year count"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "How is a customer counted for this figure, and what was the count a year earlier?"
+        ]
+      },
+      {
+        "quote": "ServiceNow raises AI annual contract value target again for 2026 to $1.7 billion, up 70% from the beginning of the year",
+        "type": "financial",
+        "unit": "billion",
+        "subject": "AI annual contract value",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "which products count toward AI annual contract value",
+              "whether any counted products existed before under another name"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "ServiceNow raises AI annual contract value target again for 2026 to $1.7 billion, up 70% from the beginning of the year",
+              "AI net new ACV exceeding expectations and enabling us to raise our year-end target for the second time this year, from $1 billion at the start of the year to $1.7 billion now"
+            ],
+            "missing": [
+              "which products or contracts count as AI",
+              "whether the target is total AI ACV or net new AI ACV",
+              "actual AI ACV to date",
+              "how ACV is split when AI is sold with other products"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of what the AI ACV target included"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products and contracts count toward the $1.7 billion AI ACV target, and how is ACV allocated when AI is sold in a bundle?",
+          "Is the target a total AI ACV figure or net new AI ACV for 2026, and what is the actual figure so far?",
+          "Has the set of products counted as AI changed since the $1 billion target was set?"
+        ]
+      },
+      {
+        "quote": "AI net new ACV exceeding expectations",
+        "type": "financial",
+        "unit": "",
+        "subject": "AI net new ACV",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "AI net new ACV exceeding expectations"
+            ],
+            "missing": [
+              "the AI net new ACV amount",
+              "the expectation it is compared with",
+              "time window",
+              "which products count as AI"
+            ]
+          }
+        ],
+        "questions": [
+          "What was AI net new ACV in the quarter, and what expectation was it measured against?"
+        ]
+      },
+      {
+        "quote": "year-to-date consumption in production up more than 13x year-over-year",
+        "type": "adoption",
+        "unit": "x",
+        "subject": "agentic AI",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether agentic AI is turned on by customers or included by default"
+            ]
+          },
+          {
+            "test": 2,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "which products are counted as agentic AI"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Customers are also rapidly increasing their use of agentic AI, with year-to-date consumption in production up more than 13x year-over-year"
+            ],
+            "missing": [
+              "unit of consumption",
+              "base for the 13x figure",
+              "which products count as agentic AI",
+              "number of customers behind the consumption",
+              "whether consumption is paid"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of how consumption was measured"
+            ]
+          }
+        ],
+        "questions": [
+          "What unit is consumption measured in, and what was the year-to-date figure in the prior year?",
+          "Which products count as agentic AI in this figure, and how many customers account for the consumption?"
+        ]
+      },
+      {
+        "quote": "AI adoption is accelerating",
+        "type": "adoption",
+        "unit": "",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "AI adoption is accelerating"
+            ],
+            "missing": [
+              "the adoption metric",
+              "time window",
+              "base for comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "Which adoption measure is accelerating, and over what periods?"
+        ]
+      },
+      {
+        "quote": "raising our full-year free cash flow margin target by 100 basis points to 36 percent",
+        "type": "financial",
+        "unit": "percent",
+        "subject": "free cash flow margin",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "reducing capex and raising our full-year free cash flow margin target by 100 basis points to 36 percent"
+            ],
+            "missing": [
+              "how free cash flow margin is calculated",
+              "the non-GAAP explanation section the announcement refers to",
+              "amount of the capex reduction"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "How is free cash flow margin calculated, and by how much is capex being reduced?"
+        ]
+      },
+      {
+        "quote": "deliver faster, more efficient, data-driven customer experiences",
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "leveraging automation and AI to deliver faster, more efficient, data-driven customer experiences"
+            ],
+            "missing": [
+              "what is measured",
+              "baseline",
+              "any result to date"
+            ]
+          }
+        ],
+        "questions": [
+          "Faster and more efficient than what, and by what measure?"
+        ]
+      },
+      {
+        "quote": "consolidate four service desks onto one governed platform across more than 70 agencies and 10,000 employees in over 40 countries",
+        "type": "adoption",
+        "unit": "employees",
+        "subject": "ServiceNow AI Platform",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether employees choose to use the platform"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "chose the ServiceNow AI Platform to consolidate four service desks onto one governed platform across more than 70 agencies and 10,000 employees in over 40 countries"
+            ],
+            "missing": [
+              "whether the 10,000 employees are users, seats or total headcount",
+              "whether the deployment is complete or planned",
+              "which AI features are in use"
+            ]
+          }
+        ],
+        "questions": [
+          "Are the 10,000 employees active users today, or the size of the organization the platform is planned to cover?"
+        ]
+      },
+      {
+        "quote": "Thrive now resolves 73 percent of issues at first contact",
+        "type": "performance",
+        "unit": "percent",
+        "subject": "Technology Provider Service Management",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Thrive now resolves 73 percent of issues at first contact and has cut time-to-resolution by 63 percent"
+            ],
+            "missing": [
+              "rate before deployment",
+              "time window",
+              "how first-contact resolution is measured",
+              "share attributable to AI agents"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the first-contact resolution rate before deployment, and over what period was the 73 percent measured?"
+        ]
+      },
+      {
+        "quote": "has cut time-to-resolution by 63 percent",
+        "type": "performance",
+        "unit": "percent",
+        "subject": "Technology Provider Service Management",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "has cut time-to-resolution by 63 percent"
+            ],
+            "missing": [
+              "baseline time-to-resolution",
+              "time window",
+              "measurement method"
+            ]
+          }
+        ],
+        "questions": [
+          "What was time-to-resolution before and after, and over what periods?"
+        ]
+      },
+      {
+        "quote": "returning more than 14,500 estimated engineer hours to customer-facing work",
+        "type": "performance",
+        "unit": "estimated engineer hours",
+        "subject": "Technology Provider Service Management",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "returning more than 14,500 estimated engineer hours to customer-facing work"
+            ],
+            "missing": [
+              "how the hours were estimated",
+              "time window",
+              "who made the estimate"
+            ]
+          }
+        ],
+        "questions": [
+          "How were the 14,500 hours estimated, and over what period?"
+        ]
+      },
+      {
+        "quote": "deployed ServiceNow EmployeeWorks in just six weeks",
+        "type": "performance",
+        "unit": "weeks",
+        "subject": "ServiceNow EmployeeWorks",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "deployed ServiceNow EmployeeWorks in just six weeks to replace its legacy portal with an AI front door"
+            ],
+            "missing": [
+              "scope of the deployment",
+              "number of employees covered",
+              "what marks the start and end of the six weeks"
+            ]
+          }
+        ],
+        "questions": [
+          "What was in scope for the six-week deployment, and how many employees does it cover?"
+        ]
+      },
+      {
+        "quote": "cut the median time it takes for employees to submit requests by 60 percent",
+        "type": "performance",
+        "unit": "percent",
+        "subject": "ServiceNow EmployeeWorks",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "INRY cut the median time it takes for employees to submit requests by 60 percent"
+            ],
+            "missing": [
+              "baseline median time",
+              "time window",
+              "sample size"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the median submission time before and after, and how many requests were measured?"
+        ]
+      },
+      {
+        "quote": "now completing those requests with a 97 percent resolution rate",
+        "type": "performance",
+        "unit": "percent",
+        "subject": "ServiceNow EmployeeWorks",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "now completing those requests with a 97 percent resolution rate"
+            ],
+            "missing": [
+              "how resolution is defined",
+              "rate before deployment",
+              "time window",
+              "whether resolution is by AI or by staff"
+            ]
+          }
+        ],
+        "questions": [
+          "How is a resolved request defined, and what was the resolution rate before the deployment?"
+        ]
+      },
+      {
+        "quote": "the industry’s first personal enterprise agent and policy enforcement with NVIDIA",
+        "type": "other",
+        "unit": "",
+        "subject": "ServiceNow Arc",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "ServiceNow Arc, a personal long-running AI agent that can take on everyday work, is now governed and secured by the ServiceNow Super Intelligence Control Tower and enforced with NVIDIA OpenShell"
+            ],
+            "missing": [
+              "whether ServiceNow Arc existed before this announcement",
+              "which parts are new"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "ServiceNow announced the industry’s first personal enterprise agent and policy enforcement with NVIDIA"
+            ],
+            "missing": [
+              "basis for \"first\"",
+              "which other products were compared"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the basis for \"industry's first\", and was ServiceNow Arc available before this announcement?"
+        ]
+      },
+      {
+        "quote": "Flow, a new AI-native service desk that operates outside the ServiceNow AI Platform, deploys instantly",
+        "type": "performance",
+        "unit": "",
+        "subject": "Flow",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "ServiceNow launched Flow, a new AI-native service desk that operates outside the ServiceNow AI Platform"
+            ],
+            "missing": [
+              "whether it is built on existing service desk products"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "deploys instantly, and is built for any sized team or enterprise where speed and simplicity matter most"
+            ],
+            "missing": [
+              "what \"instantly\" measures",
+              "setup steps included"
+            ]
+          }
+        ],
+        "questions": [
+          "What does \"deploys instantly\" cover, from which starting point to which working state?"
+        ]
+      },
+      {
+        "quote": "Autonomous Security, the industry’s most complete security offering, with a suite of six unified solutions",
+        "type": "performance",
+        "unit": "",
+        "subject": "Autonomous Security",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "ServiceNow also unveiled Autonomous Security, the industry’s most complete security offering, with a suite of six unified solutions",
+              "New AI Specialists complete security workflows autonomously, while capabilities from Armis and Veza feed directly into the Super Intelligence Control Tower."
+            ],
+            "missing": [
+              "which of the six solutions are new",
+              "which existed before under other names"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "the industry’s most complete security offering"
+            ],
+            "missing": [
+              "criteria for \"most complete\"",
+              "which offerings were compared"
+            ]
+          }
+        ],
+        "questions": [
+          "By what criteria is the offering the most complete, and against which products?",
+          "Which of the six solutions are new and which were available before?"
+        ]
+      },
+      {
+        "quote": "consolidate fan services from seven digital channels to one",
+        "type": "other",
+        "unit": "digital channels",
+        "subject": "ServiceNow CRM",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In just a few weeks, ServiceNow CRM helped the league consolidate fan services from seven digital channels to one"
+            ],
+            "missing": [
+              "exact time taken",
+              "which channels"
+            ]
+          }
+        ],
+        "questions": [
+          "How many weeks did the consolidation take?"
+        ]
+      },
+      {
+        "quote": "now resolves 89 percent of fan inquiries at first contact",
+        "type": "performance",
+        "unit": "percent",
+        "subject": "ServiceNow CRM",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "now resolves 89 percent of fan inquiries at first contact"
+            ],
+            "missing": [
+              "rate before deployment",
+              "time window",
+              "number of inquiries",
+              "measurement method"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the first-contact resolution rate before, and how many inquiries does the 89 percent cover?"
+        ]
+      },
+      {
+        "quote": "driving caseloads down more than 50 percent since the season began",
+        "type": "performance",
+        "unit": "percent",
+        "subject": "ServiceNow CRM",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "driving caseloads down more than 50 percent since the season began"
+            ],
+            "missing": [
+              "baseline caseload",
+              "date the season began",
+              "whether the comparison adjusts for inquiry volume"
+            ]
+          }
+        ],
+        "questions": [
+          "What caseload is the 50 percent measured from, and over which dates?"
+        ]
+      },
+      {
+        "quote": "joint ventures in more than 50 countries",
+        "type": "other",
+        "unit": "countries",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "established an agreement to standardize and govern digital workflows across"
+            ],
+            "missing": [
+              "whether the workflows are deployed or planned",
+              "number of users",
+              "contract value"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the agreement deployed today, and in how many of the 50 countries?"
+        ]
+      },
+      {
+        "quote": "a Leader in the Forrester Wave: Conversational AI Platforms for Employee Services",
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Forrester Wave: Conversational AI Platforms For Employee Services, Q3 2026, Forrester Research, Inc.",
+              "Opinions reflect judgment at the time and are subject to change."
+            ],
+            "missing": [
+              "evaluation criteria",
+              "scores",
+              "which ServiceNow product was evaluated",
+              "other vendors' placements"
+            ]
+          }
+        ],
+        "questions": [
+          "Which ServiceNow product was evaluated, and what were the scores and criteria?"
+        ]
+      },
+      {
+        "quote": "a Leader and Customer Favorite in the Forrester Wave™: Configure, Price, Quote Solutions",
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Forrester Wave™: Configure, Price, Quote Solutions, Q4 2026, Forrester Research, Inc."
+            ],
+            "missing": [
+              "evaluation criteria",
+              "scores",
+              "which product was evaluated"
+            ]
+          }
+        ],
+        "questions": [
+          "Which product was evaluated, and what were the scores and criteria?"
+        ]
+      },
+      {
+        "quote": "a Market Shaper in the 2026 Gartner® Emerging Market Quadrant for AI Agents in Human Resources",
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Gartner, Inc., Emerging Magic Quadrant for AI Agents in Human Resources, Ranadip Chandra, Eser Rizaoglu, September 23, 2026.",
+              "represents research opinion or viewpoints published, as part of a syndicated subscription service, by Gartner, Inc. (\"Gartner\"), and is not representation of fact"
+            ],
+            "missing": [
+              "evaluation criteria",
+              "which product was evaluated",
+              "other vendors' placements"
+            ]
+          }
+        ],
+        "questions": [
+          "Which ServiceNow product was evaluated, and what does the Market Shaper designation require?"
+        ]
+      },
+      {
+        "quote": "2026 Gartner Magic Quadrant for AI Applications in IT Service Management5",
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Gartner, Inc., Magic Quadrant for AI Applications in IT Service Management, Chris Matchett, Luis Fernandez, Siddharth Shetty, August 17, 2026.",
+              "Gartner research publications consist of the opinions of Gartner's research organization and should not be construed as statements of fact."
+            ],
+            "missing": [
+              "evaluation criteria",
+              "which product was evaluated",
+              "position relative to other vendors"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products were evaluated in each Gartner report, and where did ServiceNow place relative to the other vendors?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "ServiceNow",
+      "product": "ServiceNow Q3 2026 results",
+      "kind": "Earnings release",
+      "publishedAt": "2026-10-28",
+      "paragraphCount": 50,
+      "title": "ServiceNow third quarter 2026 financial results",
+      "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+      "capturedAt": "2026-12-05",
+      "sha256": "5b2c2488c6e6532da63156ab113058a7ec87dbb5d314c2ac80bf67f73d1b6b94",
+      "chars": 12581
+    },
+    "claims": [
+      {
+        "quote": "beats high end of guidance across all Q3 2026 topline growth and profitability metrics",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "beats high end of guidance across all Q3 2026 topline growth and profitability metrics",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "the guidance figures",
+              "which metrics are included in \"all\""
+            ]
+          }
+        ],
+        "questions": [
+          "What were the guidance ranges for each metric, and which metrics does \"all\" cover?"
+        ]
+      },
+      {
+        "quote": "Subscription revenues of $3,988 million in Q3 2026, representing 21% year-over-year growth, 20.5% in constant currency",
+        "paragraphs": [
+          4,
+          4
+        ],
+        "type": "financial",
+        "unit": "million",
+        "subject": "Subscription revenues",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Subscription revenues of $3,988 million in Q3 2026, representing 21% year-over-year growth, 20.5% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "quote": "third quarter ended September 30, 2026",
+                "found": true,
+                "paragraphs": [
+                  10,
+                  10
+                ]
+              }
+            ],
+            "missing": [
+              "prior-year base figure",
+              "how constant currency is calculated",
+              "which products are included in subscription revenues"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "What was subscription revenue in Q3 2025, and how is the constant currency figure calculated?"
+        ]
+      },
+      {
+        "quote": "Total revenues of $4,106 million in Q3 2026, representing 20.5% year-over-year growth, 20% in constant currency",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "financial",
+        "unit": "million",
+        "subject": "Total revenues",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Total revenues of $4,106 million in Q3 2026, representing 20.5% year-over-year growth, 20% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": [
+              "prior-year base figure",
+              "how constant currency is calculated"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "What was total revenue in Q3 2025?"
+        ]
+      },
+      {
+        "quote": "was $13.65 billion, representing 20.5% year-over-year growth and 21% in constant currency",
+        "paragraphs": [
+          12,
+          12
+        ],
+        "type": "financial",
+        "unit": "billion",
+        "subject": "cRPO",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "As of September 30, 2026, current remaining performance obligations (“cRPO”), contract revenue that will be recognized as revenue in the next 12 months, was $13.65 billion",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              },
+              {
+                "quote": "representing 20.5% year-over-year growth and 21% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              }
+            ],
+            "missing": [
+              "prior-year base figure"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "What was cRPO as of September 30, 2025?"
+        ]
+      },
+      {
+        "quote": "Remaining performance obligations of $29.7 billion as of Q3 2026, representing 22% year-over-year growth, 22.5% in constant currency",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "billion",
+        "subject": "Remaining performance obligations",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Remaining performance obligations of $29.7 billion as of Q3 2026, representing 22% year-over-year growth, 22.5% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "definition of remaining performance obligations",
+              "period over which the revenue will be recognized",
+              "prior-year base figure"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "Over what period will the $29.7 billion be recognized as revenue, and what was the figure a year earlier?"
+        ]
+      },
+      {
+        "quote": "$30 billion in RPO, growing 23 percent",
+        "paragraphs": [
+          11,
+          11
+        ],
+        "type": "financial",
+        "unit": "billion",
+        "subject": "RPO",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "surging our hybrid business model to $30 billion in RPO, growing 23 percent",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              },
+              {
+                "quote": "Remaining performance obligations of $29.7 billion as of Q3 2026, representing 22% year-over-year growth, 22.5% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "why this figure reads 23 percent when the reported growth is 22% and 22.5% in constant currency",
+              "how much of RPO is attributable to AI",
+              "meaning of \"hybrid business model\""
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 23 percent figure a rounding of the 22.5% constant currency growth, or a different measure?",
+          "How much of the RPO comes from AI products?"
+        ]
+      },
+      {
+        "quote": "rule of 571 growth company",
+        "paragraphs": [
+          11,
+          11
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "rule of 571 growth company",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              },
+              {
+                "quote": "The Rule of 57 reflects a combined subscription revenue growth rate on a constant currency basis and free cash flow margin.",
+                "found": true,
+                "paragraphs": [
+                  38,
+                  38
+                ]
+              }
+            ],
+            "missing": [
+              "the period each component covers",
+              "the two component values used",
+              "the non-GAAP explanation section the footnote refers to"
+            ]
+          }
+        ],
+        "questions": [
+          "Which period's subscription revenue growth and which free cash flow margin were added to reach 57?"
+        ]
+      },
+      {
+        "quote": "19 transactions over $5 million in net new annual contract value (“ACV”) in Q3 2026, representing over 135% year-over-year growth",
+        "paragraphs": [
+          12,
+          12
+        ],
+        "type": "financial",
+        "unit": "transactions",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The company had 19 transactions over $5 million in net new annual contract value (“ACV”) in Q3 2026, representing over 135% year-over-year growth",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              }
+            ],
+            "missing": [
+              "how annual contract value is calculated",
+              "prior-year count",
+              "what counts as one transaction"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "How many such transactions were there in Q3 2025, and how is net new ACV calculated?"
+        ]
+      },
+      {
+        "quote": "680 customers with more than $5 million in ACV, representing approximately 23% year-over-year growth",
+        "paragraphs": [
+          12,
+          12
+        ],
+        "type": "adoption",
+        "unit": "customers",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "ended the quarter with 680 customers with more than $5 million in ACV, representing approximately 23% year-over-year growth",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              }
+            ],
+            "missing": [
+              "how a customer is counted (parent company or separate entities)",
+              "how ACV is calculated",
+              "prior-year count"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "How is a customer counted for this figure, and what was the count a year earlier?"
+        ]
+      },
+      {
+        "quote": "ServiceNow raises AI annual contract value target again for 2026 to $1.7 billion, up 70% from the beginning of the year",
+        "paragraphs": [
+          8,
+          8
+        ],
+        "type": "financial",
+        "unit": "billion",
+        "subject": "AI annual contract value",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "which products count toward AI annual contract value",
+              "whether any counted products existed before under another name"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "ServiceNow raises AI annual contract value target again for 2026 to $1.7 billion, up 70% from the beginning of the year",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "quote": "AI net new ACV exceeding expectations and enabling us to raise our year-end target for the second time this year, from $1 billion at the start of the year to $1.7 billion now",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "which products or contracts count as AI",
+              "whether the target is total AI ACV or net new AI ACV",
+              "actual AI ACV to date",
+              "how ACV is split when AI is sold with other products"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of what the AI ACV target included"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products and contracts count toward the $1.7 billion AI ACV target, and how is ACV allocated when AI is sold in a bundle?",
+          "Is the target a total AI ACV figure or net new AI ACV for 2026, and what is the actual figure so far?",
+          "Has the set of products counted as AI changed since the $1 billion target was set?"
+        ]
+      },
+      {
+        "quote": "AI net new ACV exceeding expectations",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "AI net new ACV",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "AI net new ACV exceeding expectations",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "the AI net new ACV amount",
+              "the expectation it is compared with",
+              "time window",
+              "which products count as AI"
+            ]
+          }
+        ],
+        "questions": [
+          "What was AI net new ACV in the quarter, and what expectation was it measured against?"
+        ]
+      },
+      {
+        "quote": "year-to-date consumption in production up more than 13x year-over-year",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "adoption",
+        "unit": "x",
+        "subject": "agentic AI",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether agentic AI is turned on by customers or included by default"
+            ]
+          },
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "which products are counted as agentic AI"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Customers are also rapidly increasing their use of agentic AI, with year-to-date consumption in production up more than 13x year-over-year",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "unit of consumption",
+              "base for the 13x figure",
+              "which products count as agentic AI",
+              "number of customers behind the consumption",
+              "whether consumption is paid"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of how consumption was measured"
+            ]
+          }
+        ],
+        "questions": [
+          "What unit is consumption measured in, and what was the year-to-date figure in the prior year?",
+          "Which products count as agentic AI in this figure, and how many customers account for the consumption?"
+        ]
+      },
+      {
+        "quote": "AI adoption is accelerating",
+        "paragraphs": [
+          11,
+          11
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "AI adoption is accelerating",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              }
+            ],
+            "missing": [
+              "the adoption metric",
+              "time window",
+              "base for comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "Which adoption measure is accelerating, and over what periods?"
+        ]
+      },
+      {
+        "quote": "raising our full-year free cash flow margin target by 100 basis points to 36 percent",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "financial",
+        "unit": "percent",
+        "subject": "free cash flow margin",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "reducing capex and raising our full-year free cash flow margin target by 100 basis points to 36 percent",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "how free cash flow margin is calculated",
+              "the non-GAAP explanation section the announcement refers to",
+              "amount of the capex reduction"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the metric's scope"
+            ]
+          }
+        ],
+        "questions": [
+          "How is free cash flow margin calculated, and by how much is capex being reduced?"
+        ]
+      },
+      {
+        "quote": "deliver faster, more efficient, data-driven customer experiences",
+        "paragraphs": [
+          17,
+          17
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "leveraging automation and AI to deliver faster, more efficient, data-driven customer experiences",
+                "found": true,
+                "paragraphs": [
+                  17,
+                  17
+                ]
+              }
+            ],
+            "missing": [
+              "what is measured",
+              "baseline",
+              "any result to date"
+            ]
+          }
+        ],
+        "questions": [
+          "Faster and more efficient than what, and by what measure?"
+        ]
+      },
+      {
+        "quote": "consolidate four service desks onto one governed platform across more than 70 agencies and 10,000 employees in over 40 countries",
+        "paragraphs": [
+          18,
+          18
+        ],
+        "type": "adoption",
+        "unit": "employees",
+        "subject": "ServiceNow AI Platform",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether employees choose to use the platform"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "chose the ServiceNow AI Platform to consolidate four service desks onto one governed platform across more than 70 agencies and 10,000 employees in over 40 countries",
+                "found": true,
+                "paragraphs": [
+                  18,
+                  18
+                ]
+              }
+            ],
+            "missing": [
+              "whether the 10,000 employees are users, seats or total headcount",
+              "whether the deployment is complete or planned",
+              "which AI features are in use"
+            ]
+          }
+        ],
+        "questions": [
+          "Are the 10,000 employees active users today, or the size of the organization the platform is planned to cover?"
+        ]
+      },
+      {
+        "quote": "Thrive now resolves 73 percent of issues at first contact",
+        "paragraphs": [
+          21,
+          21
+        ],
+        "type": "performance",
+        "unit": "percent",
+        "subject": "Technology Provider Service Management",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Thrive now resolves 73 percent of issues at first contact and has cut time-to-resolution by 63 percent",
+                "found": true,
+                "paragraphs": [
+                  21,
+                  21
+                ]
+              }
+            ],
+            "missing": [
+              "rate before deployment",
+              "time window",
+              "how first-contact resolution is measured",
+              "share attributable to AI agents"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the first-contact resolution rate before deployment, and over what period was the 73 percent measured?"
+        ]
+      },
+      {
+        "quote": "has cut time-to-resolution by 63 percent",
+        "paragraphs": [
+          21,
+          21
+        ],
+        "type": "performance",
+        "unit": "percent",
+        "subject": "Technology Provider Service Management",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "has cut time-to-resolution by 63 percent",
+                "found": true,
+                "paragraphs": [
+                  21,
+                  21
+                ]
+              }
+            ],
+            "missing": [
+              "baseline time-to-resolution",
+              "time window",
+              "measurement method"
+            ]
+          }
+        ],
+        "questions": [
+          "What was time-to-resolution before and after, and over what periods?"
+        ]
+      },
+      {
+        "quote": "returning more than 14,500 estimated engineer hours to customer-facing work",
+        "paragraphs": [
+          21,
+          21
+        ],
+        "type": "performance",
+        "unit": "estimated engineer hours",
+        "subject": "Technology Provider Service Management",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "returning more than 14,500 estimated engineer hours to customer-facing work",
+                "found": true,
+                "paragraphs": [
+                  21,
+                  21
+                ]
+              }
+            ],
+            "missing": [
+              "how the hours were estimated",
+              "time window",
+              "who made the estimate"
+            ]
+          }
+        ],
+        "questions": [
+          "How were the 14,500 hours estimated, and over what period?"
+        ]
+      },
+      {
+        "quote": "deployed ServiceNow EmployeeWorks in just six weeks",
+        "paragraphs": [
+          22,
+          22
+        ],
+        "type": "performance",
+        "unit": "weeks",
+        "subject": "ServiceNow EmployeeWorks",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "deployed ServiceNow EmployeeWorks in just six weeks to replace its legacy portal with an AI front door",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "scope of the deployment",
+              "number of employees covered",
+              "what marks the start and end of the six weeks"
+            ]
+          }
+        ],
+        "questions": [
+          "What was in scope for the six-week deployment, and how many employees does it cover?"
+        ]
+      },
+      {
+        "quote": "cut the median time it takes for employees to submit requests by 60 percent",
+        "paragraphs": [
+          22,
+          22
+        ],
+        "type": "performance",
+        "unit": "percent",
+        "subject": "ServiceNow EmployeeWorks",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "INRY cut the median time it takes for employees to submit requests by 60 percent",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "baseline median time",
+              "time window",
+              "sample size"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the median submission time before and after, and how many requests were measured?"
+        ]
+      },
+      {
+        "quote": "now completing those requests with a 97 percent resolution rate",
+        "paragraphs": [
+          22,
+          22
+        ],
+        "type": "performance",
+        "unit": "percent",
+        "subject": "ServiceNow EmployeeWorks",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "now completing those requests with a 97 percent resolution rate",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "how resolution is defined",
+              "rate before deployment",
+              "time window",
+              "whether resolution is by AI or by staff"
+            ]
+          }
+        ],
+        "questions": [
+          "How is a resolved request defined, and what was the resolution rate before the deployment?"
+        ]
+      },
+      {
+        "quote": "the industry’s first personal enterprise agent and policy enforcement with NVIDIA",
+        "paragraphs": [
+          20,
+          20
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "ServiceNow Arc",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "ServiceNow Arc, a personal long-running AI agent that can take on everyday work, is now governed and secured by the ServiceNow Super Intelligence Control Tower and enforced with NVIDIA OpenShell",
+                "found": true,
+                "paragraphs": [
+                  20,
+                  20
+                ]
+              }
+            ],
+            "missing": [
+              "whether ServiceNow Arc existed before this announcement",
+              "which parts are new"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "ServiceNow announced the industry’s first personal enterprise agent and policy enforcement with NVIDIA",
+                "found": true,
+                "paragraphs": [
+                  20,
+                  20
+                ]
+              }
+            ],
+            "missing": [
+              "basis for \"first\"",
+              "which other products were compared"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the basis for \"industry's first\", and was ServiceNow Arc available before this announcement?"
+        ]
+      },
+      {
+        "quote": "Flow, a new AI-native service desk that operates outside the ServiceNow AI Platform, deploys instantly",
+        "paragraphs": [
+          27,
+          27
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Flow",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "ServiceNow launched Flow, a new AI-native service desk that operates outside the ServiceNow AI Platform",
+                "found": true,
+                "paragraphs": [
+                  27,
+                  27
+                ]
+              }
+            ],
+            "missing": [
+              "whether it is built on existing service desk products"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "deploys instantly, and is built for any sized team or enterprise where speed and simplicity matter most",
+                "found": true,
+                "paragraphs": [
+                  27,
+                  27
+                ]
+              }
+            ],
+            "missing": [
+              "what \"instantly\" measures",
+              "setup steps included"
+            ]
+          }
+        ],
+        "questions": [
+          "What does \"deploys instantly\" cover, from which starting point to which working state?"
+        ]
+      },
+      {
+        "quote": "Autonomous Security, the industry’s most complete security offering, with a suite of six unified solutions",
+        "paragraphs": [
+          28,
+          28
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Autonomous Security",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "ServiceNow also unveiled Autonomous Security, the industry’s most complete security offering, with a suite of six unified solutions",
+                "found": true,
+                "paragraphs": [
+                  28,
+                  28
+                ]
+              },
+              {
+                "quote": "New AI Specialists complete security workflows autonomously, while capabilities from Armis and Veza feed directly into the Super Intelligence Control Tower.",
+                "found": true,
+                "paragraphs": [
+                  28,
+                  28
+                ]
+              }
+            ],
+            "missing": [
+              "which of the six solutions are new",
+              "which existed before under other names"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "the industry’s most complete security offering",
+                "found": true,
+                "paragraphs": [
+                  28,
+                  28
+                ]
+              }
+            ],
+            "missing": [
+              "criteria for \"most complete\"",
+              "which offerings were compared"
+            ]
+          }
+        ],
+        "questions": [
+          "By what criteria is the offering the most complete, and against which products?",
+          "Which of the six solutions are new and which were available before?"
+        ]
+      },
+      {
+        "quote": "consolidate fan services from seven digital channels to one",
+        "paragraphs": [
+          30,
+          30
+        ],
+        "type": "other",
+        "unit": "digital channels",
+        "subject": "ServiceNow CRM",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In just a few weeks, ServiceNow CRM helped the league consolidate fan services from seven digital channels to one",
+                "found": true,
+                "paragraphs": [
+                  30,
+                  30
+                ]
+              }
+            ],
+            "missing": [
+              "exact time taken",
+              "which channels"
+            ]
+          }
+        ],
+        "questions": [
+          "How many weeks did the consolidation take?"
+        ]
+      },
+      {
+        "quote": "now resolves 89 percent of fan inquiries at first contact",
+        "paragraphs": [
+          30,
+          30
+        ],
+        "type": "performance",
+        "unit": "percent",
+        "subject": "ServiceNow CRM",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "now resolves 89 percent of fan inquiries at first contact",
+                "found": true,
+                "paragraphs": [
+                  30,
+                  30
+                ]
+              }
+            ],
+            "missing": [
+              "rate before deployment",
+              "time window",
+              "number of inquiries",
+              "measurement method"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the first-contact resolution rate before, and how many inquiries does the 89 percent cover?"
+        ]
+      },
+      {
+        "quote": "driving caseloads down more than 50 percent since the season began",
+        "paragraphs": [
+          30,
+          30
+        ],
+        "type": "performance",
+        "unit": "percent",
+        "subject": "ServiceNow CRM",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "driving caseloads down more than 50 percent since the season began",
+                "found": true,
+                "paragraphs": [
+                  30,
+                  30
+                ]
+              }
+            ],
+            "missing": [
+              "baseline caseload",
+              "date the season began",
+              "whether the comparison adjusts for inquiry volume"
+            ]
+          }
+        ],
+        "questions": [
+          "What caseload is the 50 percent measured from, and over which dates?"
+        ]
+      },
+      {
+        "quote": "joint ventures in more than 50 countries",
+        "paragraphs": [
+          31,
+          31
+        ],
+        "type": "other",
+        "unit": "countries",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "established an agreement to standardize and govern digital workflows across",
+                "found": true,
+                "paragraphs": [
+                  31,
+                  31
+                ]
+              }
+            ],
+            "missing": [
+              "whether the workflows are deployed or planned",
+              "number of users",
+              "contract value"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the agreement deployed today, and in how many of the 50 countries?"
+        ]
+      },
+      {
+        "quote": "a Leader in the Forrester Wave: Conversational AI Platforms for Employee Services",
+        "paragraphs": [
+          34,
+          34
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Forrester Wave: Conversational AI Platforms For Employee Services, Q3 2026, Forrester Research, Inc.",
+                "found": true,
+                "paragraphs": [
+                  40,
+                  40
+                ]
+              },
+              {
+                "quote": "Opinions reflect judgment at the time and are subject to change.",
+                "found": true,
+                "paragraphs": [
+                  42,
+                  42
+                ]
+              }
+            ],
+            "missing": [
+              "evaluation criteria",
+              "scores",
+              "which ServiceNow product was evaluated",
+              "other vendors' placements"
+            ]
+          }
+        ],
+        "questions": [
+          "Which ServiceNow product was evaluated, and what were the scores and criteria?"
+        ]
+      },
+      {
+        "quote": "a Leader and Customer Favorite in the Forrester Wave™: Configure, Price, Quote Solutions",
+        "paragraphs": [
+          34,
+          34
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Forrester Wave™: Configure, Price, Quote Solutions, Q4 2026, Forrester Research, Inc.",
+                "found": true,
+                "paragraphs": [
+                  39,
+                  39
+                ]
+              }
+            ],
+            "missing": [
+              "evaluation criteria",
+              "scores",
+              "which product was evaluated"
+            ]
+          }
+        ],
+        "questions": [
+          "Which product was evaluated, and what were the scores and criteria?"
+        ]
+      },
+      {
+        "quote": "a Market Shaper in the 2026 Gartner® Emerging Market Quadrant for AI Agents in Human Resources",
+        "paragraphs": [
+          35,
+          35
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Gartner, Inc., Emerging Magic Quadrant for AI Agents in Human Resources, Ranadip Chandra, Eser Rizaoglu, September 23, 2026.",
+                "found": true,
+                "paragraphs": [
+                  43,
+                  43
+                ]
+              },
+              {
+                "quote": "represents research opinion or viewpoints published, as part of a syndicated subscription service, by Gartner, Inc. (\"Gartner\"), and is not representation of fact",
+                "found": true,
+                "paragraphs": [
+                  48,
+                  48
+                ]
+              }
+            ],
+            "missing": [
+              "evaluation criteria",
+              "which product was evaluated",
+              "other vendors' placements"
+            ]
+          }
+        ],
+        "questions": [
+          "Which ServiceNow product was evaluated, and what does the Market Shaper designation require?"
+        ]
+      },
+      {
+        "quote": "2026 Gartner Magic Quadrant for AI Applications in IT Service Management5",
+        "paragraphs": [
+          35,
+          35
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Gartner, Inc., Magic Quadrant for AI Applications in IT Service Management, Chris Matchett, Luis Fernandez, Siddharth Shetty, August 17, 2026.",
+                "found": true,
+                "paragraphs": [
+                  44,
+                  44
+                ]
+              },
+              {
+                "quote": "Gartner research publications consist of the opinions of Gartner's research organization and should not be construed as statements of fact.",
+                "found": true,
+                "paragraphs": [
+                  49,
+                  49
+                ]
+              }
+            ],
+            "missing": [
+              "evaluation criteria",
+              "which product was evaluated",
+              "position relative to other vendors"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products were evaluated in each Gartner report, and where did ServiceNow place relative to the other vendors?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 78,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:20.059Z",
+      "inputSha256": "5b2c2488c6e6532da63156ab113058a7ec87dbb5d314c2ac80bf67f73d1b6b94",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

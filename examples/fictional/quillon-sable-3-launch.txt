@@ -1,0 +1,13 @@
+Introducing Sable 3, our most capable model
+
+Quillon Labs is releasing Sable 3 today. It is our most capable model to date and sets a new standard for coding and document work.
+
+On CodeBench Verified, Sable 3 solves 71.4% of tasks, up from 58.2% for Sable 2. We ran all 500 tasks once each with the default settings, no retries, and a 30-minute limit per task. The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch.
+
+Sable 3 is also 38% faster than Sable 2 and significantly outperforms competing models on long-document question answering.
+
+In our internal testing, customer support teams using Sable 3 resolved tickets 2x faster.
+
+Sable 3 costs $4 per million input tokens and $18 per million output tokens, the same price as Sable 2.
+
+Sable 3 is available today in the Quillon API and to all Quillon Workspace customers.

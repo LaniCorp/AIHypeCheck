@@ -1,0 +1,1050 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "the-next-phase-of-enterprise-ai--claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "enterprise now makes up more than 40% of our revenue",
+        "type": "financial",
+        "unit": "%",
+        "subject": "enterprise",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "enterprise now makes up more than 40% of our revenue",
+              "I also saw that conviction reflected in our business this quarter."
+            ],
+            "missing": [
+              "which products and customers count as enterprise",
+              "whether the share is of recognized revenue or of a run rate",
+              "the exact period the share is measured over",
+              "total revenue the share is taken from"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the enterprise share and how enterprise was defined in them"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products and customer types are counted as enterprise revenue, and over what period is the 40% share measured?",
+          "Is the 40% share based on recognized revenue or on an annualized run rate?"
+        ]
+      },
+      {
+        "quote": "on track to reach parity with consumer by the end of 2026",
+        "type": "financial",
+        "unit": "",
+        "subject": "enterprise",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "is on track to reach parity with consumer by the end of 2026"
+            ],
+            "missing": [
+              "what parity is measured in (revenue for a period, run rate, or another measure)",
+              "the basis for the projection",
+              "which products count as consumer"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the enterprise and consumer split"
+            ]
+          }
+        ],
+        "questions": [
+          "What measure defines parity between enterprise and consumer, and what growth assumptions is the end of 2026 projection based on?"
+        ]
+      },
+      {
+        "quote": "Codex just hit 3 million weekly active users",
+        "type": "adoption",
+        "unit": "weekly active users",
+        "subject": "Codex",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether Codex is opted into or included by default in other products or plans"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Codex just hit 3 million weekly active users"
+            ],
+            "missing": [
+              "what action makes a user active",
+              "whether users are paying or free",
+              "which Codex surfaces are counted",
+              "the week the figure was measured in",
+              "whether users are people or accounts"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of Codex user counts and their definition"
+            ]
+          }
+        ],
+        "questions": [
+          "What does a person have to do in a week to count as a Codex weekly active user, and which surfaces are included?",
+          "How many of the 3 million are on paid plans?"
+        ]
+      },
+      {
+        "quote": "our APIs process more than 15 billion tokens per minute",
+        "type": "adoption",
+        "unit": "tokens per minute",
+        "subject": "our APIs",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "our APIs process more than 15 billion tokens per minute"
+            ],
+            "missing": [
+              "whether the figure is an average or a peak",
+              "the period it is measured over",
+              "whether input tokens, output tokens or both are counted",
+              "which APIs are included"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of token volume and their definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Is 15 billion tokens per minute an average or a peak, over what period, and does it count input tokens, output tokens or both?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.4 is driving record engagement across agentic workflows",
+        "type": "adoption",
+        "unit": "",
+        "subject": "GPT‑5.4",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "GPT‑5.4 is driving record engagement across agentic workflows"
+            ],
+            "missing": [
+              "the engagement metric",
+              "the previous record and the new value",
+              "the time window",
+              "what counts as an agentic workflow"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier engagement figures"
+            ]
+          }
+        ],
+        "questions": [
+          "Which engagement metric reached a record, what was the previous high, and over what period was it measured?"
+        ]
+      },
+      {
+        "quote": "Codex, which has grown more than 5X since the start of the year",
+        "type": "adoption",
+        "unit": "X",
+        "subject": "Codex",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Codex, which has grown more than 5X since the start of the year"
+            ],
+            "missing": [
+              "what grew (users, usage, tokens or revenue)",
+              "the base value at the start of the year",
+              "the end date of the comparison"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the Codex metric and its scope"
+            ]
+          }
+        ],
+        "questions": [
+          "Which Codex metric grew more than 5X, and what were its values at the start of the year and at the time of writing?"
+        ]
+      },
+      {
+        "quote": "ChatGPT has 900 million weekly users",
+        "type": "adoption",
+        "unit": "weekly users",
+        "subject": "ChatGPT",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether users reach ChatGPT by choice or through default placement in other products"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "ChatGPT has 900 million weekly users"
+            ],
+            "missing": [
+              "what action makes someone a weekly user",
+              "whether users are people or accounts",
+              "paying versus free",
+              "the week the figure was measured in",
+              "whether enterprise seats are included"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of ChatGPT user counts and their definition"
+            ]
+          }
+        ],
+        "questions": [
+          "How is a ChatGPT weekly user defined, and does the 900 million count people or accounts?",
+          "How many of the 900 million are on paid plans, and how many are enterprise seats?"
+        ]
+      },
+      {
+        "quote": "working directly with hundreds of large enterprises on integrating AI agents",
+        "type": "adoption",
+        "unit": "large enterprises",
+        "subject": "AI agents",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "working directly with hundreds of large enterprises on integrating AI agents"
+            ],
+            "missing": [
+              "the exact count",
+              "what size makes an enterprise large",
+              "the time window",
+              "whether the enterprises are current paying customers"
+            ]
+          }
+        ],
+        "questions": [
+          "How many enterprises is this, what threshold defines large, and over what period did the work take place?"
+        ]
+      },
+      {
+        "quote": "we are one of the few companies building the full stack, from infrastructure and models to the interfaces employees use every day",
+        "type": "other",
+        "unit": "",
+        "subject": "OpenAI",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "we are one of the few companies building the full stack, from infrastructure and models to the interfaces employees use every day"
+            ],
+            "missing": [
+              "which other companies are counted",
+              "the criteria for building the full stack"
+            ]
+          }
+        ],
+        "questions": [
+          "Which companies does this comparison include, and what must a company build to count as full stack?"
+        ]
+      },
+      {
+        "quote": "AI models can already do far more than most people and enterprises are using them for today",
+        "type": "performance",
+        "unit": "",
+        "subject": "AI models",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "AI models can already do far more than most people and enterprises are using them for today"
+            ],
+            "missing": [
+              "how model capability was measured",
+              "how current use was measured",
+              "data or method behind the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "What measurements of model capability and of actual use is this comparison based on?"
+        ]
+      },
+      {
+        "quote": "While other solutions embed agents within a single product or environment, Frontier enables agents to move across a company’s systems and data",
+        "type": "performance",
+        "unit": "",
+        "subject": "Frontier",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether Frontier is a new capability or a grouping of existing products"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "While other solutions embed agents within a single product or environment, Frontier enables agents to move across a company’s systems and data"
+            ],
+            "missing": [
+              "which other solutions are compared",
+              "a test or configuration showing the difference",
+              "results for the compared solutions"
+            ]
+          }
+        ],
+        "questions": [
+          "Which other solutions is Frontier being compared with, and is there a published test showing the difference?"
+        ]
+      },
+      {
+        "quote": "so it’s far more effective for complex, real-world use cases",
+        "type": "performance",
+        "unit": "",
+        "subject": "Stateful Runtime Environment",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the environment is a new capability or an existing one under a new name"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "so it’s far more effective for complex, real-world use cases"
+            ],
+            "missing": [
+              "what it is more effective than",
+              "the effectiveness metric",
+              "test configuration or code",
+              "results, including unfavorable ones"
+            ]
+          }
+        ],
+        "questions": [
+          "More effective than what, measured by which metric, and are the test setup and full results available?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "OpenAI",
+      "product": "OpenAI enterprise business",
+      "kind": "Blog post",
+      "publishedAt": "2026-04-08",
+      "paragraphCount": 22,
+      "title": "The next phase of enterprise AI",
+      "url": "https://openai.com/index/next-phase-of-enterprise-ai/",
+      "capturedAt": "2026-12-05",
+      "sha256": "d6d678eea3519c0401d44961f81f1ca27442969eba5978ded8d5cc8e8c29cd2b",
+      "chars": 6893
+    },
+    "claims": [
+      {
+        "quote": "enterprise now makes up more than 40% of our revenue",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "enterprise",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "enterprise now makes up more than 40% of our revenue",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              },
+              {
+                "quote": "I also saw that conviction reflected in our business this quarter.",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "which products and customers count as enterprise",
+              "whether the share is of recognized revenue or of a run rate",
+              "the exact period the share is measured over",
+              "total revenue the share is taken from"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the enterprise share and how enterprise was defined in them"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products and customer types are counted as enterprise revenue, and over what period is the 40% share measured?",
+          "Is the 40% share based on recognized revenue or on an annualized run rate?"
+        ]
+      },
+      {
+        "quote": "on track to reach parity with consumer by the end of 2026",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "enterprise",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "is on track to reach parity with consumer by the end of 2026",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "what parity is measured in (revenue for a period, run rate, or another measure)",
+              "the basis for the projection",
+              "which products count as consumer"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the enterprise and consumer split"
+            ]
+          }
+        ],
+        "questions": [
+          "What measure defines parity between enterprise and consumer, and what growth assumptions is the end of 2026 projection based on?"
+        ]
+      },
+      {
+        "quote": "Codex just hit 3 million weekly active users",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "adoption",
+        "unit": "weekly active users",
+        "subject": "Codex",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether Codex is opted into or included by default in other products or plans"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Codex just hit 3 million weekly active users",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "what action makes a user active",
+              "whether users are paying or free",
+              "which Codex surfaces are counted",
+              "the week the figure was measured in",
+              "whether users are people or accounts"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of Codex user counts and their definition"
+            ]
+          }
+        ],
+        "questions": [
+          "What does a person have to do in a week to count as a Codex weekly active user, and which surfaces are included?",
+          "How many of the 3 million are on paid plans?"
+        ]
+      },
+      {
+        "quote": "our APIs process more than 15 billion tokens per minute",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "adoption",
+        "unit": "tokens per minute",
+        "subject": "our APIs",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "our APIs process more than 15 billion tokens per minute",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "whether the figure is an average or a peak",
+              "the period it is measured over",
+              "whether input tokens, output tokens or both are counted",
+              "which APIs are included"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of token volume and their definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Is 15 billion tokens per minute an average or a peak, over what period, and does it count input tokens, output tokens or both?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.4 is driving record engagement across agentic workflows",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "GPT‑5.4",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GPT‑5.4 is driving record engagement across agentic workflows",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "the engagement metric",
+              "the previous record and the new value",
+              "the time window",
+              "what counts as an agentic workflow"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier engagement figures"
+            ]
+          }
+        ],
+        "questions": [
+          "Which engagement metric reached a record, what was the previous high, and over what period was it measured?"
+        ]
+      },
+      {
+        "quote": "Codex, which has grown more than 5X since the start of the year",
+        "paragraphs": [
+          18,
+          18
+        ],
+        "type": "adoption",
+        "unit": "X",
+        "subject": "Codex",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Codex, which has grown more than 5X since the start of the year",
+                "found": true,
+                "paragraphs": [
+                  18,
+                  18
+                ]
+              }
+            ],
+            "missing": [
+              "what grew (users, usage, tokens or revenue)",
+              "the base value at the start of the year",
+              "the end date of the comparison"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the Codex metric and its scope"
+            ]
+          }
+        ],
+        "questions": [
+          "Which Codex metric grew more than 5X, and what were its values at the start of the year and at the time of writing?"
+        ]
+      },
+      {
+        "quote": "ChatGPT has 900 million weekly users",
+        "paragraphs": [
+          19,
+          19
+        ],
+        "type": "adoption",
+        "unit": "weekly users",
+        "subject": "ChatGPT",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether users reach ChatGPT by choice or through default placement in other products"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "ChatGPT has 900 million weekly users",
+                "found": true,
+                "paragraphs": [
+                  19,
+                  19
+                ]
+              }
+            ],
+            "missing": [
+              "what action makes someone a weekly user",
+              "whether users are people or accounts",
+              "paying versus free",
+              "the week the figure was measured in",
+              "whether enterprise seats are included"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of ChatGPT user counts and their definition"
+            ]
+          }
+        ],
+        "questions": [
+          "How is a ChatGPT weekly user defined, and does the 900 million count people or accounts?",
+          "How many of the 900 million are on paid plans, and how many are enterprise seats?"
+        ]
+      },
+      {
+        "quote": "working directly with hundreds of large enterprises on integrating AI agents",
+        "paragraphs": [
+          15,
+          15
+        ],
+        "type": "adoption",
+        "unit": "large enterprises",
+        "subject": "AI agents",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "working directly with hundreds of large enterprises on integrating AI agents",
+                "found": true,
+                "paragraphs": [
+                  15,
+                  15
+                ]
+              }
+            ],
+            "missing": [
+              "the exact count",
+              "what size makes an enterprise large",
+              "the time window",
+              "whether the enterprises are current paying customers"
+            ]
+          }
+        ],
+        "questions": [
+          "How many enterprises is this, what threshold defines large, and over what period did the work take place?"
+        ]
+      },
+      {
+        "quote": "we are one of the few companies building the full stack, from infrastructure and models to the interfaces employees use every day",
+        "paragraphs": [
+          11,
+          11
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "OpenAI",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we are one of the few companies building the full stack, from infrastructure and models to the interfaces employees use every day",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              }
+            ],
+            "missing": [
+              "which other companies are counted",
+              "the criteria for building the full stack"
+            ]
+          }
+        ],
+        "questions": [
+          "Which companies does this comparison include, and what must a company build to count as full stack?"
+        ]
+      },
+      {
+        "quote": "AI models can already do far more than most people and enterprises are using them for today",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "AI models",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "AI models can already do far more than most people and enterprises are using them for today",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "how model capability was measured",
+              "how current use was measured",
+              "data or method behind the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "What measurements of model capability and of actual use is this comparison based on?"
+        ]
+      },
+      {
+        "quote": "While other solutions embed agents within a single product or environment, Frontier enables agents to move across a company’s systems and data",
+        "paragraphs": [
+          14,
+          14
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Frontier",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether Frontier is a new capability or a grouping of existing products"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "While other solutions embed agents within a single product or environment, Frontier enables agents to move across a company’s systems and data",
+                "found": true,
+                "paragraphs": [
+                  14,
+                  14
+                ]
+              }
+            ],
+            "missing": [
+              "which other solutions are compared",
+              "a test or configuration showing the difference",
+              "results for the compared solutions"
+            ]
+          }
+        ],
+        "questions": [
+          "Which other solutions is Frontier being compared with, and is there a published test showing the difference?"
+        ]
+      },
+      {
+        "quote": "so it’s far more effective for complex, real-world use cases",
+        "paragraphs": [
+          15,
+          15
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Stateful Runtime Environment",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the environment is a new capability or an existing one under a new name"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "so it’s far more effective for complex, real-world use cases",
+                "found": true,
+                "paragraphs": [
+                  15,
+                  15
+                ]
+              }
+            ],
+            "missing": [
+              "what it is more effective than",
+              "the effectiveness metric",
+              "test configuration or code",
+              "results, including unfavorable ones"
+            ]
+          }
+        ],
+        "questions": [
+          "More effective than what, measured by which metric, and are the test setup and full results available?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 25,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:17.828Z",
+      "inputSha256": "d6d678eea3519c0401d44961f81f1ca27442969eba5978ded8d5cc8e8c29cd2b",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

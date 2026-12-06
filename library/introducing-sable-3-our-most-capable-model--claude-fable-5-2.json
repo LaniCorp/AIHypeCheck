@@ -1,0 +1,918 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "introducing-sable-3-our-most-capable-model--claude-fable-5-2",
+  "fictional": true,
+  "reply": {
+    "claims": [
+      {
+        "quote": "our most capable model to date",
+        "type": "performance",
+        "unit": "",
+        "subject": "Sable 3",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "Quillon Labs is releasing Sable 3 today",
+              "up from 58.2% for Sable 2"
+            ],
+            "missing": [
+              "what changed between Sable 2 and Sable 3"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "On CodeBench Verified, Sable 3 solves 71.4% of tasks, up from 58.2% for Sable 2",
+              "The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch."
+            ],
+            "missing": [
+              "what \"most capable\" is measured by",
+              "results on any benchmark other than CodeBench Verified",
+              "which earlier models it is compared with besides Sable 2"
+            ]
+          }
+        ],
+        "questions": [
+          "Which measurements is \"most capable\" based on, apart from CodeBench Verified?",
+          "Are there tasks or benchmarks on which Sable 2 scores higher than Sable 3?"
+        ]
+      },
+      {
+        "quote": "sets a new standard for coding and document work",
+        "type": "performance",
+        "unit": "",
+        "subject": "Sable 3",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "On CodeBench Verified, Sable 3 solves 71.4% of tasks, up from 58.2% for Sable 2",
+              "significantly outperforms competing models on long-document question answering"
+            ],
+            "missing": [
+              "what the standard is compared against",
+              "any benchmark, score or configuration for document work",
+              "scores of other companies' models on coding"
+            ]
+          }
+        ],
+        "questions": [
+          "Against which models and on which benchmarks is the \"new standard\" measured?",
+          "Which test supports the document work part of the claim, and are its results published?"
+        ]
+      },
+      {
+        "quote": "Sable 3 solves 71.4% of tasks",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Sable 3",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Reproducible",
+            "evidence": [
+              "On CodeBench Verified, Sable 3 solves 71.4% of tasks",
+              "We ran all 500 tasks once each with the default settings, no retries, and a 30-minute limit per task.",
+              "The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What are the \"default settings\" referred to, and are they recorded in the published harness?"
+        ]
+      },
+      {
+        "quote": "up from 58.2% for Sable 2",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Sable 2",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "On CodeBench Verified, Sable 3 solves 71.4% of tasks, up from 58.2% for Sable 2",
+              "The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch."
+            ],
+            "missing": [
+              "whether Sable 2 was run with the same settings, retries and time limit",
+              "whether the per-task results for Sable 2 are published",
+              "when the Sable 2 figure was measured"
+            ]
+          }
+        ],
+        "questions": [
+          "Was the 58.2% figure for Sable 2 produced with the same harness, settings and time limit as the Sable 3 run?",
+          "Are the per-task results for Sable 2 published alongside those for Sable 3?"
+        ]
+      },
+      {
+        "quote": "all 500 tasks",
+        "type": "other",
+        "unit": "tasks",
+        "subject": "CodeBench Verified",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Reproducible",
+            "evidence": [
+              "We ran all 500 tasks once each with the default settings, no retries, and a 30-minute limit per task.",
+              "The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Are the 500 tasks the complete CodeBench Verified set, with none excluded?"
+        ]
+      },
+      {
+        "quote": "the 143 tasks Sable 3 failed",
+        "type": "performance",
+        "unit": "tasks",
+        "subject": "Sable 3",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Reproducible",
+            "evidence": [
+              "The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch.",
+              "We ran all 500 tasks once each with the default settings, no retries, and a 30-minute limit per task."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Do the 143 failed tasks include tasks that hit the 30-minute limit, and are those marked separately in the published results?"
+        ]
+      },
+      {
+        "quote": "Sable 3 is also 38% faster than Sable 2",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Sable 3",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Sable 3 is also 38% faster than Sable 2"
+            ],
+            "missing": [
+              "what speed is measured (for example time to first token, tokens per second, or time to finish a task)",
+              "the workload and hardware used",
+              "configuration or code for the measurement",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "What does \"38% faster\" measure, and on what workload?",
+          "Is the test setup for the speed comparison published so that it can be rerun?"
+        ]
+      },
+      {
+        "quote": "significantly outperforms competing models on long-document question answering",
+        "type": "performance",
+        "unit": "",
+        "subject": "Sable 3",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "significantly outperforms competing models on long-document question answering"
+            ],
+            "missing": [
+              "which competing models were compared",
+              "the benchmark or test set used",
+              "the scores for each model",
+              "what \"significantly\" means",
+              "configuration, code and published results"
+            ]
+          }
+        ],
+        "questions": [
+          "Which competing models were tested, on which long-document benchmark, and what were the scores?",
+          "Are the settings and results for that comparison published?"
+        ]
+      },
+      {
+        "quote": "customer support teams using Sable 3 resolved tickets 2x faster",
+        "type": "performance",
+        "unit": "x",
+        "subject": "Sable 3",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "In our internal testing, customer support teams using Sable 3 resolved tickets 2x faster."
+            ],
+            "missing": [
+              "base for the 2x figure (Sable 2, another tool, or no AI)",
+              "number of teams and tickets",
+              "time window",
+              "how resolution time was measured"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "In our internal testing, customer support teams using Sable 3 resolved tickets 2x faster."
+            ],
+            "missing": [
+              "test design and configuration",
+              "data or code",
+              "whether results for all teams tested are reported"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the teams using Sable 3 compared with to arrive at 2x?",
+          "How many teams and tickets were in the internal test, and over what period?",
+          "Is the method or the data from the internal test available?"
+        ]
+      },
+      {
+        "quote": "Sable 3 costs $4 per million input tokens",
+        "type": "financial",
+        "unit": "$ per million input tokens",
+        "subject": "Sable 3",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Sable 3 costs $4 per million input tokens and $18 per million output tokens, the same price as Sable 2."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Does the $4 input price apply both in the Quillon API and to Quillon Workspace customers?"
+        ]
+      },
+      {
+        "quote": "$18 per million output tokens",
+        "type": "financial",
+        "unit": "$ per million output tokens",
+        "subject": "Sable 3",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Sable 3 costs $4 per million input tokens and $18 per million output tokens, the same price as Sable 2."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Does the $18 output price apply both in the Quillon API and to Quillon Workspace customers?"
+        ]
+      },
+      {
+        "quote": "the same price as Sable 2",
+        "type": "financial",
+        "unit": "",
+        "subject": "Sable 2",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Sable 3 costs $4 per million input tokens and $18 per million output tokens, the same price as Sable 2."
+            ],
+            "missing": [
+              "whether Sable 3 uses a similar number of tokens as Sable 2 for the same task",
+              "whether any other pricing terms differ"
+            ]
+          }
+        ],
+        "questions": [
+          "For the same task, does Sable 3 use about the same number of tokens as Sable 2, so that the cost per task is also the same?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "Quillon Labs (fictional)",
+      "product": "Sable 3",
+      "kind": "Press release",
+      "publishedAt": "",
+      "paragraphCount": 7,
+      "title": "Introducing Sable 3, our most capable model",
+      "url": "",
+      "capturedAt": "",
+      "sha256": "0d15fecfd00145bc72044ffa78ac24e396358c4382e452b457438a68f7b6a71a",
+      "chars": 941
+    },
+    "claims": [
+      {
+        "quote": "our most capable model to date",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Sable 3",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Quillon Labs is releasing Sable 3 today",
+                "found": true,
+                "paragraphs": [
+                  2,
+                  2
+                ]
+              },
+              {
+                "quote": "up from 58.2% for Sable 2",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "what changed between Sable 2 and Sable 3"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On CodeBench Verified, Sable 3 solves 71.4% of tasks, up from 58.2% for Sable 2",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "what \"most capable\" is measured by",
+              "results on any benchmark other than CodeBench Verified",
+              "which earlier models it is compared with besides Sable 2"
+            ]
+          }
+        ],
+        "questions": [
+          "Which measurements is \"most capable\" based on, apart from CodeBench Verified?",
+          "Are there tasks or benchmarks on which Sable 2 scores higher than Sable 3?"
+        ]
+      },
+      {
+        "quote": "sets a new standard for coding and document work",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Sable 3",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On CodeBench Verified, Sable 3 solves 71.4% of tasks, up from 58.2% for Sable 2",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "significantly outperforms competing models on long-document question answering",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "what the standard is compared against",
+              "any benchmark, score or configuration for document work",
+              "scores of other companies' models on coding"
+            ]
+          }
+        ],
+        "questions": [
+          "Against which models and on which benchmarks is the \"new standard\" measured?",
+          "Which test supports the document work part of the claim, and are its results published?"
+        ]
+      },
+      {
+        "quote": "Sable 3 solves 71.4% of tasks",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Sable 3",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Reproducible",
+            "tone": "stated",
+            "modelVerdict": "Reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On CodeBench Verified, Sable 3 solves 71.4% of tasks",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "We ran all 500 tasks once each with the default settings, no retries, and a 30-minute limit per task.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What are the \"default settings\" referred to, and are they recorded in the published harness?"
+        ]
+      },
+      {
+        "quote": "up from 58.2% for Sable 2",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Sable 2",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On CodeBench Verified, Sable 3 solves 71.4% of tasks, up from 58.2% for Sable 2",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "whether Sable 2 was run with the same settings, retries and time limit",
+              "whether the per-task results for Sable 2 are published",
+              "when the Sable 2 figure was measured"
+            ]
+          }
+        ],
+        "questions": [
+          "Was the 58.2% figure for Sable 2 produced with the same harness, settings and time limit as the Sable 3 run?",
+          "Are the per-task results for Sable 2 published alongside those for Sable 3?"
+        ]
+      },
+      {
+        "quote": "all 500 tasks",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "other",
+        "unit": "tasks",
+        "subject": "CodeBench Verified",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Reproducible",
+            "tone": "stated",
+            "modelVerdict": "Reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We ran all 500 tasks once each with the default settings, no retries, and a 30-minute limit per task.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Are the 500 tasks the complete CodeBench Verified set, with none excluded?"
+        ]
+      },
+      {
+        "quote": "the 143 tasks Sable 3 failed",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "performance",
+        "unit": "tasks",
+        "subject": "Sable 3",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Reproducible",
+            "tone": "stated",
+            "modelVerdict": "Reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "We ran all 500 tasks once each with the default settings, no retries, and a 30-minute limit per task.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Do the 143 failed tasks include tasks that hit the 30-minute limit, and are those marked separately in the published results?"
+        ]
+      },
+      {
+        "quote": "Sable 3 is also 38% faster than Sable 2",
+        "paragraphs": [
+          4,
+          4
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Sable 3",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Sable 3 is also 38% faster than Sable 2",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "what speed is measured (for example time to first token, tokens per second, or time to finish a task)",
+              "the workload and hardware used",
+              "configuration or code for the measurement",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "What does \"38% faster\" measure, and on what workload?",
+          "Is the test setup for the speed comparison published so that it can be rerun?"
+        ]
+      },
+      {
+        "quote": "significantly outperforms competing models on long-document question answering",
+        "paragraphs": [
+          4,
+          4
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Sable 3",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "significantly outperforms competing models on long-document question answering",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "which competing models were compared",
+              "the benchmark or test set used",
+              "the scores for each model",
+              "what \"significantly\" means",
+              "configuration, code and published results"
+            ]
+          }
+        ],
+        "questions": [
+          "Which competing models were tested, on which long-document benchmark, and what were the scores?",
+          "Are the settings and results for that comparison published?"
+        ]
+      },
+      {
+        "quote": "customer support teams using Sable 3 resolved tickets 2x faster",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "performance",
+        "unit": "x",
+        "subject": "Sable 3",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In our internal testing, customer support teams using Sable 3 resolved tickets 2x faster.",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": [
+              "base for the 2x figure (Sable 2, another tool, or no AI)",
+              "number of teams and tickets",
+              "time window",
+              "how resolution time was measured"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In our internal testing, customer support teams using Sable 3 resolved tickets 2x faster.",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": [
+              "test design and configuration",
+              "data or code",
+              "whether results for all teams tested are reported"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the teams using Sable 3 compared with to arrive at 2x?",
+          "How many teams and tickets were in the internal test, and over what period?",
+          "Is the method or the data from the internal test available?"
+        ]
+      },
+      {
+        "quote": "Sable 3 costs $4 per million input tokens",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "financial",
+        "unit": "$ per million input tokens",
+        "subject": "Sable 3",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Sable 3 costs $4 per million input tokens and $18 per million output tokens, the same price as Sable 2.",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Does the $4 input price apply both in the Quillon API and to Quillon Workspace customers?"
+        ]
+      },
+      {
+        "quote": "$18 per million output tokens",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "financial",
+        "unit": "$ per million output tokens",
+        "subject": "Sable 3",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Sable 3 costs $4 per million input tokens and $18 per million output tokens, the same price as Sable 2.",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Does the $18 output price apply both in the Quillon API and to Quillon Workspace customers?"
+        ]
+      },
+      {
+        "quote": "the same price as Sable 2",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "Sable 2",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Sable 3 costs $4 per million input tokens and $18 per million output tokens, the same price as Sable 2.",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "whether Sable 3 uses a similar number of tokens as Sable 2 for the same task",
+              "whether any other pricing terms differ"
+            ]
+          }
+        ],
+        "questions": [
+          "For the same task, does Sable 3 use about the same number of tokens as Sable 2, so that the cost per task is also the same?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 34,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:21.439Z",
+      "inputSha256": "0d15fecfd00145bc72044ffa78ac24e396358c4382e452b457438a68f7b6a71a",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  },
+  "text": "Introducing Sable 3, our most capable model\n\nQuillon Labs is releasing Sable 3 today. It is our most capable model to date and sets a new standard for coding and document work.\n\nOn CodeBench Verified, Sable 3 solves 71.4% of tasks, up from 58.2% for Sable 2. We ran all 500 tasks once each with the default settings, no retries, and a 30-minute limit per task. The harness, the prompts and the full per-task results, including the 143 tasks Sable 3 failed, are published at github.com/quillon-labs/sable-evals under the tag sable-3-launch.\n\nSable 3 is also 38% faster than Sable 2 and significantly outperforms competing models on long-document question answering.\n\nIn our internal testing, customer support teams using Sable 3 resolved tickets 2x faster.\n\nSable 3 costs $4 per million input tokens and $18 per million output tokens, the same price as Sable 2.\n\nSable 3 is available today in the Quillon API and to all Quillon Workspace customers.\n"
+}

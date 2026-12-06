@@ -1,0 +1,2854 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "salesforce-first-quarter-fiscal-2027-results--claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "the world's #1 AI CRM",
+        "type": "other",
+        "unit": "",
+        "subject": "Salesforce",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "the world's #1 AI CRM"
+            ],
+            "missing": [
+              "source of the ranking",
+              "measure used for the ranking",
+              "date of the ranking",
+              "which companies were compared"
+            ]
+          }
+        ],
+        "questions": [
+          "Which ranking, by which measure and as of what date, places Salesforce as the #1 AI CRM?"
+        ]
+      },
+      {
+        "quote": "the #1 Agentic CRM",
+        "type": "other",
+        "unit": "",
+        "subject": "Salesforce",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "the #1 Agentic CRM"
+            ],
+            "missing": [
+              "source of the ranking",
+              "measure used for the ranking",
+              "which companies were compared"
+            ]
+          }
+        ],
+        "questions": [
+          "What measure and what source support the statement that Salesforce is the #1 Agentic CRM?"
+        ]
+      },
+      {
+        "quote": "Agentforce now powering every Customer 360 application and helping tens of thousands of businesses across every industry",
+        "type": "adoption",
+        "unit": "businesses",
+        "subject": "Agentforce",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "Agentforce now powering every Customer 360 application"
+            ],
+            "missing": [
+              "whether Agentforce is on by default in those applications",
+              "whether the businesses counted chose to turn it on"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "helping tens of thousands of businesses across every industry"
+            ],
+            "missing": [
+              "exact count",
+              "what qualifies a business as counted",
+              "paying or using",
+              "time window",
+              "cumulative or current"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How many businesses are counted, and does a business count if it has Agentforce available but has not used it?",
+          "Are the counted businesses paying for Agentforce, and over what period were they counted?"
+        ]
+      },
+      {
+        "quote": "$1.2 billion Agentforce ARR, up 205% Y/Y",
+        "type": "financial",
+        "unit": "ARR",
+        "subject": "Agentforce",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "premium SKUs anchored in Sales and Service including the value from Agentic capabilities"
+            ],
+            "missing": [
+              "whether Agentforce ARR includes the premium Sales and Service SKUs",
+              "how much of Agentforce ARR comes from products sold before under another name"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "$1.2 billion Agentforce ARR, up 205% Y/Y",
+              "With more than $1 billion in Agentforce ARR"
+            ],
+            "missing": [
+              "how ARR is calculated",
+              "which products and SKUs are counted as Agentforce",
+              "as-of date",
+              "year-ago base amount"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Which products and SKUs are included in Agentforce ARR, and how is the ARR figure calculated?",
+          "Was the year-ago Agentforce ARR figure calculated on the same set of products?"
+        ]
+      },
+      {
+        "quote": "reaches nearly $3.4 billion, up over 200% Y/Y, including $1.1 billion Informatica Cloud ARR and $1.2 billion Agentforce ARR, up 205% Y/Y",
+        "type": "financial",
+        "unit": "ARR",
+        "subject": "Agentforce and Data 360",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "$3.4 billion in combined AI and data ARR",
+              "including $1.1 billion Informatica Cloud ARR"
+            ],
+            "missing": [
+              "whether Informatica Cloud ARR is a new product line or an existing one added to this figure",
+              "which products make up the remainder of the figure"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "including $1.1 billion Informatica Cloud ARR and $1.2 billion Agentforce ARR, up 205% Y/Y"
+            ],
+            "missing": [
+              "how ARR is calculated",
+              "whether the year-ago base included Informatica Cloud ARR",
+              "year-ago base amount",
+              "as-of date"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Did the year-ago figure behind the growth of over 200% include Informatica Cloud ARR?",
+          "What is the growth rate of this figure with Informatica Cloud ARR left out of both periods?"
+        ]
+      },
+      {
+        "quote": "3.8 billion Agentic Work Units delivered for our customers",
+        "type": "adoption",
+        "unit": "Agentic Work Units",
+        "subject": "Agentic Work Units",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "delivered to date across Agentforce and Slack, growing 111% quarter-over-quarter"
+            ],
+            "missing": [
+              "definition of an Agentic Work Unit",
+              "start date of the cumulative count",
+              "whether 111% is growth in the cumulative total or in the quarterly volume",
+              "split between Agentforce and Slack"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What exactly counts as one Agentic Work Unit, and from what date does the count start?",
+          "Is the 111% growth measured on the cumulative total or on the units delivered in the quarter?"
+        ]
+      },
+      {
+        "quote": "Bookings from Agentforce One Edition and Agentforce for Apps, premium SKUs anchored in Sales and Service including the value from Agentic capabilities, grew nearly 60% Y/Y",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Agentforce One Edition and Agentforce for Apps",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "premium SKUs anchored in Sales and Service including the value from Agentic capabilities"
+            ],
+            "missing": [
+              "whether these SKUs existed a year ago under the same names",
+              "what the SKUs contain besides Agentic capabilities"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "grew nearly 60% Y/Y"
+            ],
+            "missing": [
+              "definition of bookings",
+              "base amount a year ago",
+              "share of the bookings attributable to Agentic capabilities",
+              "time window of the bookings"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What were the bookings for these SKUs in dollars this period and a year ago?",
+          "Were these SKUs sold a year ago, and if so under what names?"
+        ]
+      },
+      {
+        "quote": "Processed more than 28.6 trillion tokens to date, up 152% Q/Q",
+        "type": "adoption",
+        "unit": "tokens",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Processed more than 28.6 trillion tokens to date, up 152% Q/Q"
+            ],
+            "missing": [
+              "which products processed the tokens",
+              "start date of the cumulative count",
+              "whether 152% is growth in the cumulative total or in the quarterly volume",
+              "whether tokens from features that are on by default are included"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Which products are included in the token count, and from what date?",
+          "How many tokens were processed in the quarter itself, and in the prior quarter?"
+        ]
+      },
+      {
+        "quote": "More than 50% of Agentforce and Data 360 bookings came from existing customers in Q1",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Agentforce and Data 360",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "More than 50% of Agentforce and Data 360 bookings came from existing customers in Q1"
+            ],
+            "missing": [
+              "definition of bookings",
+              "definition of an existing customer",
+              "total bookings amount"
+            ]
+          }
+        ],
+        "questions": [
+          "Does an existing customer mean an existing Salesforce customer or an existing Agentforce or Data 360 customer?"
+        ]
+      },
+      {
+        "quote": "Public Sector AWUs up nearly 400% Q/Q",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Public Sector",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "Public Sector AWUs up nearly 400% Q/Q"
+            ],
+            "missing": [
+              "number of AWUs in either quarter",
+              "definition of an AWU",
+              "whether the growth is in the cumulative total or the quarterly volume"
+            ]
+          }
+        ],
+        "questions": [
+          "How many Public Sector AWUs were delivered in Q1 and in the prior quarter?"
+        ]
+      },
+      {
+        "quote": "Salesforce has never been more essential",
+        "type": "other",
+        "unit": "",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "Salesforce has never been more essential"
+            ],
+            "missing": [
+              "measure behind the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "What measure is the comparison with earlier periods based on?"
+        ]
+      },
+      {
+        "quote": "surpassed 1 million active users within six weeks of launch",
+        "type": "adoption",
+        "unit": "active users",
+        "subject": "Slack Model Context Protocol",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "within six weeks of launch"
+            ],
+            "missing": [
+              "whether this is a new capability or a new way to reach existing Slack features",
+              "launch date"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "surpassed 1 million active users within six weeks of launch"
+            ],
+            "missing": [
+              "definition of an active user",
+              "activity window (daily, weekly or monthly)",
+              "whether users are people, seats or connected applications",
+              "paying or using",
+              "cumulative or current"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What does a user have to do, and within what period, to be counted as active?",
+          "Are the 1 million users individual people, and did each of them turn the feature on?"
+        ]
+      },
+      {
+        "quote": "In Q1, Data 360 ingested 52 trillion records, up 136% Y/Y",
+        "type": "adoption",
+        "unit": "records",
+        "subject": "Data 360",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In Q1, Data 360 ingested 52 trillion records, up 136% Y/Y"
+            ],
+            "missing": [
+              "definition of a record",
+              "whether the year-ago base covers the same products"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What counts as one ingested record, and was it counted the same way a year ago?"
+        ]
+      },
+      {
+        "quote": "including 35 trillion via Zero Copy, up 277% Y/Y",
+        "type": "adoption",
+        "unit": "records",
+        "subject": "Zero Copy",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In Q1, Data 360 ingested 52 trillion records, up 136% Y/Y, including 35 trillion via Zero Copy, up 277% Y/Y"
+            ],
+            "missing": [
+              "what it means for a record to be ingested via Zero Copy",
+              "definition of a record"
+            ]
+          }
+        ],
+        "questions": [
+          "How is a record counted as ingested when it arrives via Zero Copy?"
+        ]
+      },
+      {
+        "quote": "processed 12 terabytes of unstructured data",
+        "type": "adoption",
+        "unit": "terabytes",
+        "subject": "Data 360",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "and processed 12 terabytes of unstructured data"
+            ],
+            "missing": [
+              "what processing means here",
+              "comparison with a prior period"
+            ]
+          }
+        ],
+        "questions": [
+          "What does processed mean for unstructured data, and what was the figure a year ago?"
+        ]
+      },
+      {
+        "quote": "Processed nearly 1 trillion API calls across Core products in Q1",
+        "type": "adoption",
+        "unit": "API calls",
+        "subject": "Core products",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Processed nearly 1 trillion API calls across Core products in Q1"
+            ],
+            "missing": [
+              "which products are Core products",
+              "comparison with a prior period"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products are counted as Core products for this figure?"
+        ]
+      },
+      {
+        "quote": "Public Sector Industry Cloud ARR surpasses $2 billion, up 23% Y/Y in Q1",
+        "type": "financial",
+        "unit": "ARR",
+        "subject": "Public Sector Industry Cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Public Sector Industry Cloud ARR surpasses $2 billion, up 23% Y/Y in Q1"
+            ],
+            "missing": [
+              "how ARR is calculated",
+              "which products are counted in Public Sector Industry Cloud",
+              "exact amount"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Which products and customers are counted in Public Sector Industry Cloud ARR?"
+        ]
+      },
+      {
+        "quote": "GAAP EPS $2.42, up 52% Y/Y",
+        "type": "financial",
+        "unit": "$ per share",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "First quarter GAAP diluted net income per share of $2.42, up 52% Y/Y",
+              "first quarter fiscal 2027 ended April 30, 2026"
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What was GAAP diluted net income per share in the year-ago quarter?"
+        ]
+      },
+      {
+        "quote": "Non-GAAP EPS $3.88, up 50% Y/Y",
+        "type": "financial",
+        "unit": "$ per share",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "non-GAAP diluted net income per share of $3.88, up 50% Y/Y",
+              "For additional information regarding non-GAAP financial measures see the reconciliation of results and related explanations below."
+            ],
+            "missing": [
+              "reconciliation of the first quarter non-GAAP figure to GAAP"
+            ]
+          }
+        ],
+        "questions": [
+          "Which adjustments, and in what amounts, take first quarter GAAP diluted net income per share of $2.42 to the non-GAAP $3.88?"
+        ]
+      },
+      {
+        "quote": "Current remaining performance obligation of $33.6 billion, up 14% year-over-year",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Current remaining performance obligation of $33.6 billion, up 14% year-over-year",
+              "(3) Current remaining performance obligation FX impact is calculated by taking the current period rates compared to the prior period ending rates."
+            ],
+            "missing": [
+              "definition of current remaining performance obligation",
+              "Informatica contribution to the figure"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How much of the $33.6 billion and of the 14% growth comes from Informatica?"
+        ]
+      },
+      {
+        "quote": "Remaining performance obligation of $67.9 billion, up 11% Y/Y",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Remaining performance obligation of $67.9 billion, up 11% Y/Y"
+            ],
+            "missing": [
+              "definition of remaining performance obligation",
+              "Informatica contribution to the figure"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $67.9 billion comes from Informatica?"
+        ]
+      },
+      {
+        "quote": "First quarter subscription & support revenue of $10.6 billion, up 14% Y/Y",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "(4) Subscription & support revenue excludes professional services revenue.",
+              "including $428 million Informatica contribution",
+              "first quarter fiscal 2027 ended April 30, 2026"
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Was any Informatica revenue included in the year-ago quarter that the 14% growth is measured against?"
+        ]
+      },
+      {
+        "quote": "First quarter revenue of $11.1 billion, up 13% Y/Y",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "First quarter revenue of $11.1 billion, up 13% Y/Y and 12% in CC, including $444 million Informatica contribution",
+              "first quarter fiscal 2027 ended April 30, 2026"
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Was any Informatica revenue included in the year-ago quarter that the 13% growth is measured against?"
+        ]
+      },
+      {
+        "quote": "First quarter GAAP operating margin of 21.1% and non-GAAP operating margin of 34.8%",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "(1) GAAP operating margin is the proportion of GAAP income from operations as a percentage of GAAP revenue.",
+              "Non-GAAP operating margin is the proportion of non-GAAP income from operations as a percentage of GAAP revenue."
+            ],
+            "missing": [
+              "reconciliation of the first quarter non-GAAP margin to GAAP",
+              "comparison with the year-ago quarter"
+            ]
+          }
+        ],
+        "questions": [
+          "Which adjustments account for the difference between the first quarter GAAP margin of 21.1% and the non-GAAP margin of 34.8%?"
+        ]
+      },
+      {
+        "quote": "First quarter operating cash flow of $6.7 billion, up 3% Y/Y, and free cash flow of $6.6 billion, up 4% Y/Y",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "First quarter operating cash flow of $6.7 billion, up 3% Y/Y, and free cash flow of $6.6 billion, up 4% Y/Y"
+            ],
+            "missing": [
+              "definition of free cash flow"
+            ]
+          }
+        ],
+        "questions": [
+          "How is free cash flow calculated from operating cash flow?"
+        ]
+      },
+      {
+        "quote": "Returned $27.5 billion to shareholders, including $27.1 billion in share repurchases and $365 million in dividends",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Returned $27.5 billion to shareholders, including $27.1 billion in share repurchases and $365 million in dividends"
+            ],
+            "missing": [
+              "time window stated in the sentence itself",
+              "how much of the $27.1 billion is the accelerated share repurchase"
+            ]
+          }
+        ],
+        "questions": [
+          "Does the $27.1 billion in share repurchases include the full $25 billion accelerated share repurchase?"
+        ]
+      },
+      {
+        "quote": "Entered into $25 billion accelerated share repurchase (\"ASR\"), with upfront share delivery of 103 million shares representing approximately 80% of total shares expected to be repurchased",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "with final settlement expected in Q3 FY27",
+              "to reflect the impact of the $25 billion debt issuance for the ASR"
+            ],
+            "missing": [
+              "date the agreement was entered into",
+              "final number of shares to be repurchased"
+            ]
+          }
+        ],
+        "questions": [
+          "On what date was the accelerated share repurchase entered into, and what are the terms of the debt issued for it?"
+        ]
+      },
+      {
+        "quote": "record revenue, record deals, and cash flow",
+        "type": "financial",
+        "unit": "",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "record revenue, record deals, and cash flow"
+            ],
+            "missing": [
+              "what is counted as a deal",
+              "whether the record is for any quarter or for first quarters only",
+              "figure for deals"
+            ]
+          }
+        ],
+        "questions": [
+          "What measure of deals reached a record, and what was the figure?"
+        ]
+      },
+      {
+        "quote": "organic revenue acceleration in the second half of FY27",
+        "type": "financial",
+        "unit": "",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "We remain confident in delivering organic revenue acceleration in the second half of FY27"
+            ],
+            "missing": [
+              "definition of organic revenue",
+              "organic growth rate in the first half",
+              "expected organic growth rate in the second half"
+            ]
+          }
+        ],
+        "questions": [
+          "What is organic revenue growth for the first quarter, and what does it exclude?"
+        ]
+      },
+      {
+        "quote": "second quarter FY27 revenue guidance of $11.27 billion to $11.35 billion, up 10% - 11% Y/Y",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "including slightly above 4pts Informatica contribution",
+              "(2) Revenue FX impact is calculated by taking the current period rates compared to the prior period average rates."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What is the expected second quarter revenue growth without the Informatica contribution?"
+        ]
+      },
+      {
+        "quote": "full year FY27 revenue of $45.9 billion to $46.2 billion, up 11% Y/Y",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "including approximately 3pts Informatica contribution",
+              "Raises midpoint of full year FY27 revenue guidance"
+            ],
+            "missing": [
+              "previous guidance range"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the previous full year revenue guidance range?"
+        ]
+      },
+      {
+        "quote": "full year FY27 subscription & support revenue growth guidance of slightly under 12% Y/Y",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "(4) Subscription & support revenue excludes professional services revenue.",
+              "Includes approximately 3pts Informatica contribution"
+            ],
+            "missing": [
+              "exact growth figure"
+            ]
+          }
+        ],
+        "questions": [
+          "What numeric range does slightly under 12% correspond to?"
+        ]
+      },
+      {
+        "quote": "full year FY27 GAAP operating margin guidance of 20.6%, and maintains non-GAAP operating margin guidance of 34.3%",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "(1) GAAP operating margin is the proportion of GAAP income from operations as a percentage of GAAP revenue.",
+              "(2) The percentages shown above have been calculated based on the midpoint of the low and high ends of the revenue guidance for full year FY27."
+            ],
+            "missing": [
+              "previous GAAP operating margin guidance"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the GAAP operating margin guidance before this update?"
+        ]
+      },
+      {
+        "quote": "operating cash flow growth guidance and free cash flow growth guidance to approximately 4% - 5% Y/Y",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "to reflect the impact of the $25 billion debt issuance for the ASR"
+            ],
+            "missing": [
+              "previous guidance",
+              "definition of free cash flow"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the cash flow growth guidance before this update?"
+        ]
+      },
+      {
+        "quote": "$7.93 - $7.99",
+        "type": "financial",
+        "unit": "$ per share",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "GAAP diluted net income per share range(1)(2)",
+              "(1) The Company's GAAP tax provision is expected to be approximately 21.5% for the three months ended July 31, 2026 and 22.0% for the year ended January 31, 2027."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How would the final ASR settlement change the share count used in this guidance?"
+        ]
+      },
+      {
+        "quote": "$14.06 - $14.12",
+        "type": "financial",
+        "unit": "$ per share",
+        "subject": "Salesforce",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Non-GAAP diluted net income per share(2)",
+              "(4) The Company’s non-GAAP tax provision uses a long-term projected tax rate of 20.5%, which reflects currently available information and could be subject to change."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How would the final ASR settlement change the share count used in this guidance?"
+        ]
+      },
+      {
+        "quote": "Approximately 1.5% of revenue",
+        "type": "financial",
+        "unit": "% of revenue",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Capital expenditures",
+              "Approximately 1.5% of revenue"
+            ],
+            "missing": [
+              "what is included in capital expenditures"
+            ]
+          }
+        ],
+        "questions": [
+          "What spending is included in the capital expenditures guidance?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "Salesforce",
+      "product": "Salesforce Q1 fiscal 2027 results",
+      "kind": "Earnings release",
+      "publishedAt": "2026-05-27",
+      "paragraphCount": 155,
+      "title": "Salesforce first quarter fiscal 2027 results",
+      "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-First-Quarter-Fiscal-2027-Results/default.aspx",
+      "capturedAt": "2026-12-05",
+      "sha256": "d4c54540a2c9a1f051a820b6ef235685ca270e2012b878e57b4396c8a3aced65",
+      "chars": 11447
+    },
+    "claims": [
+      {
+        "quote": "the world's #1 AI CRM",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Salesforce",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "the world's #1 AI CRM",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": [
+              "source of the ranking",
+              "measure used for the ranking",
+              "date of the ranking",
+              "which companies were compared"
+            ]
+          }
+        ],
+        "questions": [
+          "Which ranking, by which measure and as of what date, places Salesforce as the #1 AI CRM?"
+        ]
+      },
+      {
+        "quote": "the #1 Agentic CRM",
+        "paragraphs": [
+          16,
+          16
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Salesforce",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "the #1 Agentic CRM",
+                "found": true,
+                "paragraphs": [
+                  16,
+                  16
+                ]
+              }
+            ],
+            "missing": [
+              "source of the ranking",
+              "measure used for the ranking",
+              "which companies were compared"
+            ]
+          }
+        ],
+        "questions": [
+          "What measure and what source support the statement that Salesforce is the #1 Agentic CRM?"
+        ]
+      },
+      {
+        "quote": "Agentforce now powering every Customer 360 application and helping tens of thousands of businesses across every industry",
+        "paragraphs": [
+          16,
+          16
+        ],
+        "type": "adoption",
+        "unit": "businesses",
+        "subject": "Agentforce",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Agentforce now powering every Customer 360 application",
+                "found": true,
+                "paragraphs": [
+                  16,
+                  16
+                ]
+              }
+            ],
+            "missing": [
+              "whether Agentforce is on by default in those applications",
+              "whether the businesses counted chose to turn it on"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "helping tens of thousands of businesses across every industry",
+                "found": true,
+                "paragraphs": [
+                  16,
+                  16
+                ]
+              }
+            ],
+            "missing": [
+              "exact count",
+              "what qualifies a business as counted",
+              "paying or using",
+              "time window",
+              "cumulative or current"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How many businesses are counted, and does a business count if it has Agentforce available but has not used it?",
+          "Are the counted businesses paying for Agentforce, and over what period were they counted?"
+        ]
+      },
+      {
+        "quote": "$1.2 billion Agentforce ARR, up 205% Y/Y",
+        "paragraphs": [
+          19,
+          19
+        ],
+        "type": "financial",
+        "unit": "ARR",
+        "subject": "Agentforce",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "premium SKUs anchored in Sales and Service including the value from Agentic capabilities",
+                "found": true,
+                "paragraphs": [
+                  21,
+                  21
+                ]
+              }
+            ],
+            "missing": [
+              "whether Agentforce ARR includes the premium Sales and Service SKUs",
+              "how much of Agentforce ARR comes from products sold before under another name"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "$1.2 billion Agentforce ARR, up 205% Y/Y",
+                "found": true,
+                "paragraphs": [
+                  19,
+                  19
+                ]
+              },
+              {
+                "quote": "With more than $1 billion in Agentforce ARR",
+                "found": true,
+                "paragraphs": [
+                  16,
+                  16
+                ]
+              }
+            ],
+            "missing": [
+              "how ARR is calculated",
+              "which products and SKUs are counted as Agentforce",
+              "as-of date",
+              "year-ago base amount"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Which products and SKUs are included in Agentforce ARR, and how is the ARR figure calculated?",
+          "Was the year-ago Agentforce ARR figure calculated on the same set of products?"
+        ]
+      },
+      {
+        "quote": "reaches nearly $3.4 billion, up over 200% Y/Y, including $1.1 billion Informatica Cloud ARR and $1.2 billion Agentforce ARR, up 205% Y/Y",
+        "paragraphs": [
+          19,
+          19
+        ],
+        "type": "financial",
+        "unit": "ARR",
+        "subject": "Agentforce and Data 360",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "$3.4 billion in combined AI and data ARR",
+                "found": true,
+                "paragraphs": [
+                  16,
+                  16
+                ]
+              },
+              {
+                "quote": "including $1.1 billion Informatica Cloud ARR",
+                "found": true,
+                "paragraphs": [
+                  19,
+                  19
+                ]
+              }
+            ],
+            "missing": [
+              "whether Informatica Cloud ARR is a new product line or an existing one added to this figure",
+              "which products make up the remainder of the figure"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "including $1.1 billion Informatica Cloud ARR and $1.2 billion Agentforce ARR, up 205% Y/Y",
+                "found": true,
+                "paragraphs": [
+                  19,
+                  19
+                ]
+              }
+            ],
+            "missing": [
+              "how ARR is calculated",
+              "whether the year-ago base included Informatica Cloud ARR",
+              "year-ago base amount",
+              "as-of date"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Did the year-ago figure behind the growth of over 200% include Informatica Cloud ARR?",
+          "What is the growth rate of this figure with Informatica Cloud ARR left out of both periods?"
+        ]
+      },
+      {
+        "quote": "3.8 billion Agentic Work Units delivered for our customers",
+        "paragraphs": [
+          16,
+          16
+        ],
+        "type": "adoption",
+        "unit": "Agentic Work Units",
+        "subject": "Agentic Work Units",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "delivered to date across Agentforce and Slack, growing 111% quarter-over-quarter",
+                "found": true,
+                "paragraphs": [
+                  20,
+                  20
+                ]
+              }
+            ],
+            "missing": [
+              "definition of an Agentic Work Unit",
+              "start date of the cumulative count",
+              "whether 111% is growth in the cumulative total or in the quarterly volume",
+              "split between Agentforce and Slack"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What exactly counts as one Agentic Work Unit, and from what date does the count start?",
+          "Is the 111% growth measured on the cumulative total or on the units delivered in the quarter?"
+        ]
+      },
+      {
+        "quote": "Bookings from Agentforce One Edition and Agentforce for Apps, premium SKUs anchored in Sales and Service including the value from Agentic capabilities, grew nearly 60% Y/Y",
+        "paragraphs": [
+          21,
+          21
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Agentforce One Edition and Agentforce for Apps",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "premium SKUs anchored in Sales and Service including the value from Agentic capabilities",
+                "found": true,
+                "paragraphs": [
+                  21,
+                  21
+                ]
+              }
+            ],
+            "missing": [
+              "whether these SKUs existed a year ago under the same names",
+              "what the SKUs contain besides Agentic capabilities"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "grew nearly 60% Y/Y",
+                "found": true,
+                "paragraphs": [
+                  21,
+                  21
+                ]
+              }
+            ],
+            "missing": [
+              "definition of bookings",
+              "base amount a year ago",
+              "share of the bookings attributable to Agentic capabilities",
+              "time window of the bookings"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What were the bookings for these SKUs in dollars this period and a year ago?",
+          "Were these SKUs sold a year ago, and if so under what names?"
+        ]
+      },
+      {
+        "quote": "Processed more than 28.6 trillion tokens to date, up 152% Q/Q",
+        "paragraphs": [
+          22,
+          22
+        ],
+        "type": "adoption",
+        "unit": "tokens",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Processed more than 28.6 trillion tokens to date, up 152% Q/Q",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "which products processed the tokens",
+              "start date of the cumulative count",
+              "whether 152% is growth in the cumulative total or in the quarterly volume",
+              "whether tokens from features that are on by default are included"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Which products are included in the token count, and from what date?",
+          "How many tokens were processed in the quarter itself, and in the prior quarter?"
+        ]
+      },
+      {
+        "quote": "More than 50% of Agentforce and Data 360 bookings came from existing customers in Q1",
+        "paragraphs": [
+          23,
+          23
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Agentforce and Data 360",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "More than 50% of Agentforce and Data 360 bookings came from existing customers in Q1",
+                "found": true,
+                "paragraphs": [
+                  23,
+                  23
+                ]
+              }
+            ],
+            "missing": [
+              "definition of bookings",
+              "definition of an existing customer",
+              "total bookings amount"
+            ]
+          }
+        ],
+        "questions": [
+          "Does an existing customer mean an existing Salesforce customer or an existing Agentforce or Data 360 customer?"
+        ]
+      },
+      {
+        "quote": "Public Sector AWUs up nearly 400% Q/Q",
+        "paragraphs": [
+          27,
+          27
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Public Sector",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Public Sector AWUs up nearly 400% Q/Q",
+                "found": true,
+                "paragraphs": [
+                  27,
+                  27
+                ]
+              }
+            ],
+            "missing": [
+              "number of AWUs in either quarter",
+              "definition of an AWU",
+              "whether the growth is in the cumulative total or the quarterly volume"
+            ]
+          }
+        ],
+        "questions": [
+          "How many Public Sector AWUs were delivered in Q1 and in the prior quarter?"
+        ]
+      },
+      {
+        "quote": "Salesforce has never been more essential",
+        "paragraphs": [
+          16,
+          16
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Salesforce has never been more essential",
+                "found": true,
+                "paragraphs": [
+                  16,
+                  16
+                ]
+              }
+            ],
+            "missing": [
+              "measure behind the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "What measure is the comparison with earlier periods based on?"
+        ]
+      },
+      {
+        "quote": "surpassed 1 million active users within six weeks of launch",
+        "paragraphs": [
+          26,
+          26
+        ],
+        "type": "adoption",
+        "unit": "active users",
+        "subject": "Slack Model Context Protocol",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "within six weeks of launch",
+                "found": true,
+                "paragraphs": [
+                  26,
+                  26
+                ]
+              }
+            ],
+            "missing": [
+              "whether this is a new capability or a new way to reach existing Slack features",
+              "launch date"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "surpassed 1 million active users within six weeks of launch",
+                "found": true,
+                "paragraphs": [
+                  26,
+                  26
+                ]
+              }
+            ],
+            "missing": [
+              "definition of an active user",
+              "activity window (daily, weekly or monthly)",
+              "whether users are people, seats or connected applications",
+              "paying or using",
+              "cumulative or current"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What does a user have to do, and within what period, to be counted as active?",
+          "Are the 1 million users individual people, and did each of them turn the feature on?"
+        ]
+      },
+      {
+        "quote": "In Q1, Data 360 ingested 52 trillion records, up 136% Y/Y",
+        "paragraphs": [
+          24,
+          24
+        ],
+        "type": "adoption",
+        "unit": "records",
+        "subject": "Data 360",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Q1, Data 360 ingested 52 trillion records, up 136% Y/Y",
+                "found": true,
+                "paragraphs": [
+                  24,
+                  24
+                ]
+              }
+            ],
+            "missing": [
+              "definition of a record",
+              "whether the year-ago base covers the same products"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What counts as one ingested record, and was it counted the same way a year ago?"
+        ]
+      },
+      {
+        "quote": "including 35 trillion via Zero Copy, up 277% Y/Y",
+        "paragraphs": [
+          24,
+          24
+        ],
+        "type": "adoption",
+        "unit": "records",
+        "subject": "Zero Copy",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Q1, Data 360 ingested 52 trillion records, up 136% Y/Y, including 35 trillion via Zero Copy, up 277% Y/Y",
+                "found": true,
+                "paragraphs": [
+                  24,
+                  24
+                ]
+              }
+            ],
+            "missing": [
+              "what it means for a record to be ingested via Zero Copy",
+              "definition of a record"
+            ]
+          }
+        ],
+        "questions": [
+          "How is a record counted as ingested when it arrives via Zero Copy?"
+        ]
+      },
+      {
+        "quote": "processed 12 terabytes of unstructured data",
+        "paragraphs": [
+          24,
+          24
+        ],
+        "type": "adoption",
+        "unit": "terabytes",
+        "subject": "Data 360",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "and processed 12 terabytes of unstructured data",
+                "found": true,
+                "paragraphs": [
+                  24,
+                  24
+                ]
+              }
+            ],
+            "missing": [
+              "what processing means here",
+              "comparison with a prior period"
+            ]
+          }
+        ],
+        "questions": [
+          "What does processed mean for unstructured data, and what was the figure a year ago?"
+        ]
+      },
+      {
+        "quote": "Processed nearly 1 trillion API calls across Core products in Q1",
+        "paragraphs": [
+          25,
+          25
+        ],
+        "type": "adoption",
+        "unit": "API calls",
+        "subject": "Core products",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Processed nearly 1 trillion API calls across Core products in Q1",
+                "found": true,
+                "paragraphs": [
+                  25,
+                  25
+                ]
+              }
+            ],
+            "missing": [
+              "which products are Core products",
+              "comparison with a prior period"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products are counted as Core products for this figure?"
+        ]
+      },
+      {
+        "quote": "Public Sector Industry Cloud ARR surpasses $2 billion, up 23% Y/Y in Q1",
+        "paragraphs": [
+          27,
+          27
+        ],
+        "type": "financial",
+        "unit": "ARR",
+        "subject": "Public Sector Industry Cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Public Sector Industry Cloud ARR surpasses $2 billion, up 23% Y/Y in Q1",
+                "found": true,
+                "paragraphs": [
+                  27,
+                  27
+                ]
+              }
+            ],
+            "missing": [
+              "how ARR is calculated",
+              "which products are counted in Public Sector Industry Cloud",
+              "exact amount"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Which products and customers are counted in Public Sector Industry Cloud ARR?"
+        ]
+      },
+      {
+        "quote": "GAAP EPS $2.42, up 52% Y/Y",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "financial",
+        "unit": "$ per share",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "First quarter GAAP diluted net income per share of $2.42, up 52% Y/Y",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              },
+              {
+                "quote": "first quarter fiscal 2027 ended April 30, 2026",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What was GAAP diluted net income per share in the year-ago quarter?"
+        ]
+      },
+      {
+        "quote": "Non-GAAP EPS $3.88, up 50% Y/Y",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "financial",
+        "unit": "$ per share",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "non-GAAP diluted net income per share of $3.88, up 50% Y/Y",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              },
+              {
+                "quote": "For additional information regarding non-GAAP financial measures see the reconciliation of results and related explanations below.",
+                "found": true,
+                "paragraphs": [
+                  146,
+                  146
+                ]
+              }
+            ],
+            "missing": [
+              "reconciliation of the first quarter non-GAAP figure to GAAP"
+            ]
+          }
+        ],
+        "questions": [
+          "Which adjustments, and in what amounts, take first quarter GAAP diluted net income per share of $2.42 to the non-GAAP $3.88?"
+        ]
+      },
+      {
+        "quote": "Current remaining performance obligation of $33.6 billion, up 14% year-over-year",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Current remaining performance obligation of $33.6 billion, up 14% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              },
+              {
+                "quote": "(3) Current remaining performance obligation FX impact is calculated by taking the current period rates compared to the prior period ending rates.",
+                "found": true,
+                "paragraphs": [
+                  82,
+                  82
+                ]
+              }
+            ],
+            "missing": [
+              "definition of current remaining performance obligation",
+              "Informatica contribution to the figure"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How much of the $33.6 billion and of the 14% growth comes from Informatica?"
+        ]
+      },
+      {
+        "quote": "Remaining performance obligation of $67.9 billion, up 11% Y/Y",
+        "paragraphs": [
+          8,
+          8
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Remaining performance obligation of $67.9 billion, up 11% Y/Y",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": [
+              "definition of remaining performance obligation",
+              "Informatica contribution to the figure"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $67.9 billion comes from Informatica?"
+        ]
+      },
+      {
+        "quote": "First quarter subscription & support revenue of $10.6 billion, up 14% Y/Y",
+        "paragraphs": [
+          9,
+          9
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "(4) Subscription & support revenue excludes professional services revenue.",
+                "found": true,
+                "paragraphs": [
+                  83,
+                  83
+                ]
+              },
+              {
+                "quote": "including $428 million Informatica contribution",
+                "found": true,
+                "paragraphs": [
+                  9,
+                  9
+                ]
+              },
+              {
+                "quote": "first quarter fiscal 2027 ended April 30, 2026",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Was any Informatica revenue included in the year-ago quarter that the 14% growth is measured against?"
+        ]
+      },
+      {
+        "quote": "First quarter revenue of $11.1 billion, up 13% Y/Y",
+        "paragraphs": [
+          10,
+          10
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "First quarter revenue of $11.1 billion, up 13% Y/Y and 12% in CC, including $444 million Informatica contribution",
+                "found": true,
+                "paragraphs": [
+                  10,
+                  10
+                ]
+              },
+              {
+                "quote": "first quarter fiscal 2027 ended April 30, 2026",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Was any Informatica revenue included in the year-ago quarter that the 13% growth is measured against?"
+        ]
+      },
+      {
+        "quote": "First quarter GAAP operating margin of 21.1% and non-GAAP operating margin of 34.8%",
+        "paragraphs": [
+          11,
+          11
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "(1) GAAP operating margin is the proportion of GAAP income from operations as a percentage of GAAP revenue.",
+                "found": true,
+                "paragraphs": [
+                  98,
+                  98
+                ]
+              },
+              {
+                "quote": "Non-GAAP operating margin is the proportion of non-GAAP income from operations as a percentage of GAAP revenue.",
+                "found": true,
+                "paragraphs": [
+                  98,
+                  98
+                ]
+              }
+            ],
+            "missing": [
+              "reconciliation of the first quarter non-GAAP margin to GAAP",
+              "comparison with the year-ago quarter"
+            ]
+          }
+        ],
+        "questions": [
+          "Which adjustments account for the difference between the first quarter GAAP margin of 21.1% and the non-GAAP margin of 34.8%?"
+        ]
+      },
+      {
+        "quote": "First quarter operating cash flow of $6.7 billion, up 3% Y/Y, and free cash flow of $6.6 billion, up 4% Y/Y",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "First quarter operating cash flow of $6.7 billion, up 3% Y/Y, and free cash flow of $6.6 billion, up 4% Y/Y",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "definition of free cash flow"
+            ]
+          }
+        ],
+        "questions": [
+          "How is free cash flow calculated from operating cash flow?"
+        ]
+      },
+      {
+        "quote": "Returned $27.5 billion to shareholders, including $27.1 billion in share repurchases and $365 million in dividends",
+        "paragraphs": [
+          14,
+          14
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Returned $27.5 billion to shareholders, including $27.1 billion in share repurchases and $365 million in dividends",
+                "found": true,
+                "paragraphs": [
+                  14,
+                  14
+                ]
+              }
+            ],
+            "missing": [
+              "time window stated in the sentence itself",
+              "how much of the $27.1 billion is the accelerated share repurchase"
+            ]
+          }
+        ],
+        "questions": [
+          "Does the $27.1 billion in share repurchases include the full $25 billion accelerated share repurchase?"
+        ]
+      },
+      {
+        "quote": "Entered into $25 billion accelerated share repurchase (\"ASR\"), with upfront share delivery of 103 million shares representing approximately 80% of total shares expected to be repurchased",
+        "paragraphs": [
+          15,
+          15
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "with final settlement expected in Q3 FY27",
+                "found": true,
+                "paragraphs": [
+                  15,
+                  15
+                ]
+              },
+              {
+                "quote": "to reflect the impact of the $25 billion debt issuance for the ASR",
+                "found": true,
+                "paragraphs": [
+                  33,
+                  33
+                ]
+              }
+            ],
+            "missing": [
+              "date the agreement was entered into",
+              "final number of shares to be repurchased"
+            ]
+          }
+        ],
+        "questions": [
+          "On what date was the accelerated share repurchase entered into, and what are the terms of the debt issued for it?"
+        ]
+      },
+      {
+        "quote": "record revenue, record deals, and cash flow",
+        "paragraphs": [
+          16,
+          16
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "record revenue, record deals, and cash flow",
+                "found": true,
+                "paragraphs": [
+                  16,
+                  16
+                ]
+              }
+            ],
+            "missing": [
+              "what is counted as a deal",
+              "whether the record is for any quarter or for first quarters only",
+              "figure for deals"
+            ]
+          }
+        ],
+        "questions": [
+          "What measure of deals reached a record, and what was the figure?"
+        ]
+      },
+      {
+        "quote": "organic revenue acceleration in the second half of FY27",
+        "paragraphs": [
+          17,
+          17
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We remain confident in delivering organic revenue acceleration in the second half of FY27",
+                "found": true,
+                "paragraphs": [
+                  17,
+                  17
+                ]
+              }
+            ],
+            "missing": [
+              "definition of organic revenue",
+              "organic growth rate in the first half",
+              "expected organic growth rate in the second half"
+            ]
+          }
+        ],
+        "questions": [
+          "What is organic revenue growth for the first quarter, and what does it exclude?"
+        ]
+      },
+      {
+        "quote": "second quarter FY27 revenue guidance of $11.27 billion to $11.35 billion, up 10% - 11% Y/Y",
+        "paragraphs": [
+          29,
+          29
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "including slightly above 4pts Informatica contribution",
+                "found": true,
+                "paragraphs": [
+                  29,
+                  29
+                ]
+              },
+              {
+                "quote": "(2) Revenue FX impact is calculated by taking the current period rates compared to the prior period average rates.",
+                "found": true,
+                "paragraphs": [
+                  81,
+                  81
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What is the expected second quarter revenue growth without the Informatica contribution?"
+        ]
+      },
+      {
+        "quote": "full year FY27 revenue of $45.9 billion to $46.2 billion, up 11% Y/Y",
+        "paragraphs": [
+          30,
+          30
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "including approximately 3pts Informatica contribution",
+                "found": true,
+                "paragraphs": [
+                  30,
+                  30
+                ]
+              },
+              {
+                "quote": "Raises midpoint of full year FY27 revenue guidance",
+                "found": true,
+                "paragraphs": [
+                  30,
+                  30
+                ]
+              }
+            ],
+            "missing": [
+              "previous guidance range"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the previous full year revenue guidance range?"
+        ]
+      },
+      {
+        "quote": "full year FY27 subscription & support revenue growth guidance of slightly under 12% Y/Y",
+        "paragraphs": [
+          31,
+          31
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "(4) Subscription & support revenue excludes professional services revenue.",
+                "found": true,
+                "paragraphs": [
+                  83,
+                  83
+                ]
+              },
+              {
+                "quote": "Includes approximately 3pts Informatica contribution",
+                "found": true,
+                "paragraphs": [
+                  60,
+                  60
+                ]
+              }
+            ],
+            "missing": [
+              "exact growth figure"
+            ]
+          }
+        ],
+        "questions": [
+          "What numeric range does slightly under 12% correspond to?"
+        ]
+      },
+      {
+        "quote": "full year FY27 GAAP operating margin guidance of 20.6%, and maintains non-GAAP operating margin guidance of 34.3%",
+        "paragraphs": [
+          32,
+          32
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "(1) GAAP operating margin is the proportion of GAAP income from operations as a percentage of GAAP revenue.",
+                "found": true,
+                "paragraphs": [
+                  98,
+                  98
+                ]
+              },
+              {
+                "quote": "(2) The percentages shown above have been calculated based on the midpoint of the low and high ends of the revenue guidance for full year FY27.",
+                "found": true,
+                "paragraphs": [
+                  99,
+                  99
+                ]
+              }
+            ],
+            "missing": [
+              "previous GAAP operating margin guidance"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the GAAP operating margin guidance before this update?"
+        ]
+      },
+      {
+        "quote": "operating cash flow growth guidance and free cash flow growth guidance to approximately 4% - 5% Y/Y",
+        "paragraphs": [
+          33,
+          33
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "to reflect the impact of the $25 billion debt issuance for the ASR",
+                "found": true,
+                "paragraphs": [
+                  33,
+                  33
+                ]
+              }
+            ],
+            "missing": [
+              "previous guidance",
+              "definition of free cash flow"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the cash flow growth guidance before this update?"
+        ]
+      },
+      {
+        "quote": "$7.93 - $7.99",
+        "paragraphs": [
+          69,
+          69
+        ],
+        "type": "financial",
+        "unit": "$ per share",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GAAP diluted net income per share range(1)(2)",
+                "found": true,
+                "paragraphs": [
+                  105,
+                  105
+                ]
+              },
+              {
+                "quote": "(1) The Company's GAAP tax provision is expected to be approximately 21.5% for the three months ended July 31, 2026 and 22.0% for the year ended January 31, 2027.",
+                "found": true,
+                "paragraphs": [
+                  141,
+                  141
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How would the final ASR settlement change the share count used in this guidance?"
+        ]
+      },
+      {
+        "quote": "$14.06 - $14.12",
+        "paragraphs": [
+          70,
+          70
+        ],
+        "type": "financial",
+        "unit": "$ per share",
+        "subject": "Salesforce",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Non-GAAP diluted net income per share(2)",
+                "found": true,
+                "paragraphs": [
+                  132,
+                  132
+                ]
+              },
+              {
+                "quote": "(4) The Company’s non-GAAP tax provision uses a long-term projected tax rate of 20.5%, which reflects currently available information and could be subject to change.",
+                "found": true,
+                "paragraphs": [
+                  144,
+                  144
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How would the final ASR settlement change the share count used in this guidance?"
+        ]
+      },
+      {
+        "quote": "Approximately 1.5% of revenue",
+        "paragraphs": [
+          79,
+          79
+        ],
+        "type": "financial",
+        "unit": "% of revenue",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Capital expenditures",
+                "found": true,
+                "paragraphs": [
+                  77,
+                  77
+                ]
+              },
+              {
+                "quote": "Approximately 1.5% of revenue",
+                "found": true,
+                "paragraphs": [
+                  79,
+                  79
+                ]
+              }
+            ],
+            "missing": [
+              "what is included in capital expenditures"
+            ]
+          }
+        ],
+        "questions": [
+          "What spending is included in the capital expenditures guidance?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 96,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:19.430Z",
+      "inputSha256": "d4c54540a2c9a1f051a820b6ef235685ca270e2012b878e57b4396c8a3aced65",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

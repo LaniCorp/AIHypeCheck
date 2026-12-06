@@ -1,0 +1,1223 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "quillon-labs-reports-third-quarter-results--claude-fable-5-2",
+  "fictional": true,
+  "reply": {
+    "claims": [
+      {
+        "quote": "Total revenue was $1.84 billion",
+        "type": "financial",
+        "unit": "billion",
+        "subject": "Total revenue",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Total revenue was $1.84 billion",
+              "results for the quarter ended September 30"
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of how total revenue was defined"
+            ]
+          }
+        ],
+        "questions": [
+          "Is total revenue defined the same way as in the same quarter last year?"
+        ]
+      },
+      {
+        "quote": "up 22% from the same quarter last year",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Total revenue",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Total revenue was $1.84 billion, up 22% from the same quarter last year"
+            ],
+            "missing": [
+              "revenue figure for the same quarter last year"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether last year's revenue was measured on the same basis"
+            ]
+          }
+        ],
+        "questions": [
+          "What was total revenue in the same quarter last year, and was it measured on the same basis?"
+        ]
+      },
+      {
+        "quote": "AI revenue reached an annual run rate of $2.1 billion",
+        "type": "financial",
+        "unit": "billion",
+        "subject": "AI revenue",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "AI revenue reached an annual run rate of $2.1 billion",
+              "Assist is now included in the Workspace Plus plan at no additional charge"
+            ],
+            "missing": [
+              "which products are counted as AI revenue",
+              "whether Workspace Plus plan revenue is counted as AI revenue"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "AI revenue reached an annual run rate of $2.1 billion"
+            ],
+            "missing": [
+              "which products are counted as AI revenue",
+              "the period that was annualized to get the run rate",
+              "whether Workspace Plus plan revenue is counted as AI revenue",
+              "AI revenue actually recognized in the quarter"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of AI revenue",
+              "whether the AI seats definition change also changed what counts as AI revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products and plans are counted in AI revenue, and does it include any Workspace Plus plan revenue?",
+          "What period was annualized to arrive at the $2.1 billion run rate, and what was AI revenue recognized in the quarter?",
+          "Did the definition of AI revenue change this quarter along with the definition of AI seats?"
+        ]
+      },
+      {
+        "quote": "AI seats grew 60% from the prior quarter",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "AI seats",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Default",
+            "evidence": [
+              "Starting this quarter, AI seats include all Workspace Plus seats, because Assist is now included in the Workspace Plus plan at no additional charge."
+            ],
+            "missing": [
+              "whether Assist can be turned off on a Workspace Plus seat",
+              "how many of the seats use Assist"
+            ]
+          },
+          {
+            "test": 2,
+            "verdict": "Renamed",
+            "evidence": [
+              "Assist is now included in the Workspace Plus plan at no additional charge",
+              "Under the previous definition, which counted only seats with a separately purchased Assist add-on"
+            ],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "AI seats grew 60% from the prior quarter to 9.6 million",
+              "Starting this quarter, AI seats include all Workspace Plus seats"
+            ],
+            "missing": [
+              "prior-quarter AI seats figure used as the base",
+              "whether the prior-quarter base uses the new or the previous definition",
+              "growth rate under one definition for both quarters"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Changed",
+            "evidence": [
+              "Starting this quarter, AI seats include all Workspace Plus seats",
+              "Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million"
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What was the prior-quarter AI seats figure behind the 60% growth, and under which definition was it counted?",
+          "What was quarter-over-quarter AI seat growth with both quarters counted under the previous definition?"
+        ]
+      },
+      {
+        "quote": "AI seats grew 60% from the prior quarter to 9.6 million",
+        "type": "adoption",
+        "unit": "million",
+        "subject": "AI seats",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Default",
+            "evidence": [
+              "Starting this quarter, AI seats include all Workspace Plus seats, because Assist is now included in the Workspace Plus plan at no additional charge."
+            ],
+            "missing": [
+              "whether Assist can be turned off on a Workspace Plus seat",
+              "how many of the 9.6 million seats use Assist"
+            ]
+          },
+          {
+            "test": 2,
+            "verdict": "Renamed",
+            "evidence": [
+              "Assist is now included in the Workspace Plus plan at no additional charge"
+            ],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Starting this quarter, AI seats include all Workspace Plus seats",
+              "Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million"
+            ],
+            "missing": [
+              "date on which the seats were counted",
+              "whether a seat must have used Assist to be counted",
+              "whether all counted seats are paid seats"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Changed",
+            "evidence": [
+              "Starting this quarter, AI seats include all Workspace Plus seats",
+              "Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million"
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Of the 9.6 million AI seats, how many used Assist during the quarter?",
+          "Can Assist be turned off on a Workspace Plus seat, and are such seats still counted as AI seats?",
+          "On what date were the 9.6 million seats counted, and are all of them paid seats?"
+        ]
+      },
+      {
+        "quote": "AI seats would have been 6.3 million",
+        "type": "adoption",
+        "unit": "million",
+        "subject": "AI seats",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Chosen",
+            "evidence": [
+              "Under the previous definition, which counted only seats with a separately purchased Assist add-on"
+            ],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million"
+            ],
+            "missing": [
+              "date on which the seats were counted",
+              "whether a seat must have used Assist to be counted",
+              "whether the Assist add-on can still be purchased separately"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Same",
+            "evidence": [
+              "Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million"
+            ],
+            "missing": [
+              "the prior-quarter figure under this definition"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the prior-quarter AI seats figure under the previous definition?",
+          "Is the Assist add-on still sold separately, and on what date were the 6.3 million seats counted?"
+        ]
+      },
+      {
+        "quote": "We ended the quarter with 1.2 million paying organizations",
+        "type": "adoption",
+        "unit": "paying organizations",
+        "subject": "paying organizations",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "We count an organization as paying if it had at least one paid seat on September 30; free trials and education accounts are excluded."
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of how paying organizations were counted"
+            ]
+          }
+        ],
+        "questions": [
+          "Is this the same definition of a paying organization used in earlier quarters, and what was the figure a quarter ago?"
+        ]
+      },
+      {
+        "quote": "API usage more than tripled year over year",
+        "type": "adoption",
+        "unit": "",
+        "subject": "API",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "API usage more than tripled year over year"
+            ],
+            "missing": [
+              "unit of usage",
+              "base figure a year earlier",
+              "the periods being compared",
+              "whether usage is paid"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of how API usage was measured"
+            ]
+          }
+        ],
+        "questions": [
+          "What unit is API usage measured in, and what were the figures for the two periods compared?",
+          "Does API usage count paid usage only?"
+        ]
+      },
+      {
+        "quote": "Capital expenditure was $610 million in the quarter",
+        "type": "financial",
+        "unit": "million",
+        "subject": "Capital expenditure",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Capital expenditure was $610 million in the quarter, primarily for data center capacity."
+            ],
+            "missing": [
+              "share of the amount spent on data center capacity"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier capital expenditure figures"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $610 million went to data center capacity?"
+        ]
+      },
+      {
+        "quote": "We expect capital expenditure to increase meaningfully next year",
+        "type": "financial",
+        "unit": "",
+        "subject": "capital expenditure",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "We expect capital expenditure to increase meaningfully next year."
+            ],
+            "missing": [
+              "size of the expected increase",
+              "base the increase is measured from"
+            ]
+          }
+        ],
+        "questions": [
+          "What range of capital expenditure is expected next year, and against which full-year figure is the increase measured?"
+        ]
+      },
+      {
+        "quote": "Customers are choosing Quillon for AI at a record pace",
+        "type": "adoption",
+        "unit": "",
+        "subject": "Quillon",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "Customers are choosing Quillon for AI at a record pace",
+              "Starting this quarter, AI seats include all Workspace Plus seats, because Assist is now included in the Workspace Plus plan at no additional charge."
+            ],
+            "missing": [
+              "which measure the statement refers to",
+              "whether that measure counts only customers who opted in to an AI product"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "Customers are choosing Quillon for AI at a record pace"
+            ],
+            "missing": [
+              "the measure of pace",
+              "the period the record covers",
+              "the earlier figure it is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "Which metric does \"record pace\" refer to, and over what period is it a record?",
+          "Does that metric count only customers who separately purchased an AI product?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "Quillon Labs (fictional)",
+      "product": "Third quarter results",
+      "kind": "Earnings release",
+      "publishedAt": "",
+      "paragraphCount": 8,
+      "title": "Quillon Labs reports third quarter results",
+      "url": "",
+      "capturedAt": "",
+      "sha256": "30fa12f9d1edb50b11f7e53574098eeba6fb2f036755a30451849885ae5b0c74",
+      "chars": 1073
+    },
+    "claims": [
+      {
+        "quote": "Total revenue was $1.84 billion",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "financial",
+        "unit": "billion",
+        "subject": "Total revenue",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Total revenue was $1.84 billion",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "results for the quarter ended September 30",
+                "found": true,
+                "paragraphs": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of how total revenue was defined"
+            ]
+          }
+        ],
+        "questions": [
+          "Is total revenue defined the same way as in the same quarter last year?"
+        ]
+      },
+      {
+        "quote": "up 22% from the same quarter last year",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Total revenue",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Total revenue was $1.84 billion, up 22% from the same quarter last year",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "revenue figure for the same quarter last year"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether last year's revenue was measured on the same basis"
+            ]
+          }
+        ],
+        "questions": [
+          "What was total revenue in the same quarter last year, and was it measured on the same basis?"
+        ]
+      },
+      {
+        "quote": "AI revenue reached an annual run rate of $2.1 billion",
+        "paragraphs": [
+          4,
+          4
+        ],
+        "type": "financial",
+        "unit": "billion",
+        "subject": "AI revenue",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "AI revenue reached an annual run rate of $2.1 billion",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "quote": "Assist is now included in the Workspace Plus plan at no additional charge",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "which products are counted as AI revenue",
+              "whether Workspace Plus plan revenue is counted as AI revenue"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "AI revenue reached an annual run rate of $2.1 billion",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "which products are counted as AI revenue",
+              "the period that was annualized to get the run rate",
+              "whether Workspace Plus plan revenue is counted as AI revenue",
+              "AI revenue actually recognized in the quarter"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of AI revenue",
+              "whether the AI seats definition change also changed what counts as AI revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products and plans are counted in AI revenue, and does it include any Workspace Plus plan revenue?",
+          "What period was annualized to arrive at the $2.1 billion run rate, and what was AI revenue recognized in the quarter?",
+          "Did the definition of AI revenue change this quarter along with the definition of AI seats?"
+        ]
+      },
+      {
+        "quote": "AI seats grew 60% from the prior quarter",
+        "paragraphs": [
+          4,
+          4
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "AI seats",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Default",
+            "tone": "stated",
+            "modelVerdict": "Default",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Starting this quarter, AI seats include all Workspace Plus seats, because Assist is now included in the Workspace Plus plan at no additional charge.",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "whether Assist can be turned off on a Workspace Plus seat",
+              "how many of the seats use Assist"
+            ]
+          },
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Renamed",
+            "tone": "stated",
+            "modelVerdict": "Renamed",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Assist is now included in the Workspace Plus plan at no additional charge",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "quote": "Under the previous definition, which counted only seats with a separately purchased Assist add-on",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "AI seats grew 60% from the prior quarter to 9.6 million",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "quote": "Starting this quarter, AI seats include all Workspace Plus seats",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "prior-quarter AI seats figure used as the base",
+              "whether the prior-quarter base uses the new or the previous definition",
+              "growth rate under one definition for both quarters"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Changed",
+            "tone": "stated",
+            "modelVerdict": "Changed",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Starting this quarter, AI seats include all Workspace Plus seats",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "quote": "Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What was the prior-quarter AI seats figure behind the 60% growth, and under which definition was it counted?",
+          "What was quarter-over-quarter AI seat growth with both quarters counted under the previous definition?"
+        ]
+      },
+      {
+        "quote": "AI seats grew 60% from the prior quarter to 9.6 million",
+        "paragraphs": [
+          4,
+          4
+        ],
+        "type": "adoption",
+        "unit": "million",
+        "subject": "AI seats",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Default",
+            "tone": "stated",
+            "modelVerdict": "Default",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Starting this quarter, AI seats include all Workspace Plus seats, because Assist is now included in the Workspace Plus plan at no additional charge.",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "whether Assist can be turned off on a Workspace Plus seat",
+              "how many of the 9.6 million seats use Assist"
+            ]
+          },
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Renamed",
+            "tone": "stated",
+            "modelVerdict": "Renamed",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Assist is now included in the Workspace Plus plan at no additional charge",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Starting this quarter, AI seats include all Workspace Plus seats",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "quote": "Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "date on which the seats were counted",
+              "whether a seat must have used Assist to be counted",
+              "whether all counted seats are paid seats"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Changed",
+            "tone": "stated",
+            "modelVerdict": "Changed",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Starting this quarter, AI seats include all Workspace Plus seats",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              },
+              {
+                "quote": "Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Of the 9.6 million AI seats, how many used Assist during the quarter?",
+          "Can Assist be turned off on a Workspace Plus seat, and are such seats still counted as AI seats?",
+          "On what date were the 9.6 million seats counted, and are all of them paid seats?"
+        ]
+      },
+      {
+        "quote": "AI seats would have been 6.3 million",
+        "paragraphs": [
+          4,
+          4
+        ],
+        "type": "adoption",
+        "unit": "million",
+        "subject": "AI seats",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Chosen",
+            "tone": "stated",
+            "modelVerdict": "Chosen",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Under the previous definition, which counted only seats with a separately purchased Assist add-on",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "date on which the seats were counted",
+              "whether a seat must have used Assist to be counted",
+              "whether the Assist add-on can still be purchased separately"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Same",
+            "tone": "stated",
+            "modelVerdict": "Same",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "the prior-quarter figure under this definition"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the prior-quarter AI seats figure under the previous definition?",
+          "Is the Assist add-on still sold separately, and on what date were the 6.3 million seats counted?"
+        ]
+      },
+      {
+        "quote": "We ended the quarter with 1.2 million paying organizations",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "adoption",
+        "unit": "paying organizations",
+        "subject": "paying organizations",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We count an organization as paying if it had at least one paid seat on September 30; free trials and education accounts are excluded.",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of how paying organizations were counted"
+            ]
+          }
+        ],
+        "questions": [
+          "Is this the same definition of a paying organization used in earlier quarters, and what was the figure a quarter ago?"
+        ]
+      },
+      {
+        "quote": "API usage more than tripled year over year",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "API",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "API usage more than tripled year over year",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "unit of usage",
+              "base figure a year earlier",
+              "the periods being compared",
+              "whether usage is paid"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of how API usage was measured"
+            ]
+          }
+        ],
+        "questions": [
+          "What unit is API usage measured in, and what were the figures for the two periods compared?",
+          "Does API usage count paid usage only?"
+        ]
+      },
+      {
+        "quote": "Capital expenditure was $610 million in the quarter",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "million",
+        "subject": "Capital expenditure",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Capital expenditure was $610 million in the quarter, primarily for data center capacity.",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "share of the amount spent on data center capacity"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier capital expenditure figures"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $610 million went to data center capacity?"
+        ]
+      },
+      {
+        "quote": "We expect capital expenditure to increase meaningfully next year",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "capital expenditure",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We expect capital expenditure to increase meaningfully next year.",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "size of the expected increase",
+              "base the increase is measured from"
+            ]
+          }
+        ],
+        "questions": [
+          "What range of capital expenditure is expected next year, and against which full-year figure is the increase measured?"
+        ]
+      },
+      {
+        "quote": "Customers are choosing Quillon for AI at a record pace",
+        "paragraphs": [
+          8,
+          8
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "Quillon",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Customers are choosing Quillon for AI at a record pace",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              },
+              {
+                "quote": "Starting this quarter, AI seats include all Workspace Plus seats, because Assist is now included in the Workspace Plus plan at no additional charge.",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "which measure the statement refers to",
+              "whether that measure counts only customers who opted in to an AI product"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Customers are choosing Quillon for AI at a record pace",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": [
+              "the measure of pace",
+              "the period the record covers",
+              "the earlier figure it is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "Which metric does \"record pace\" refer to, and over what period is it a record?",
+          "Does that metric count only customers who separately purchased an AI product?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 40,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:22.025Z",
+      "inputSha256": "30fa12f9d1edb50b11f7e53574098eeba6fb2f036755a30451849885ae5b0c74",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  },
+  "text": "Quillon Labs reports third quarter results\n\nQuillon Labs today announced results for the quarter ended September 30.\n\nTotal revenue was $1.84 billion, up 22% from the same quarter last year.\n\nAI revenue reached an annual run rate of $2.1 billion. AI seats grew 60% from the prior quarter to 9.6 million. Starting this quarter, AI seats include all Workspace Plus seats, because Assist is now included in the Workspace Plus plan at no additional charge. Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million.\n\nWe ended the quarter with 1.2 million paying organizations. We count an organization as paying if it had at least one paid seat on September 30; free trials and education accounts are excluded.\n\nAPI usage more than tripled year over year.\n\nCapital expenditure was $610 million in the quarter, primarily for data center capacity. We expect capital expenditure to increase meaningfully next year.\n\n\"Customers are choosing Quillon for AI at a record pace,\" said the company's chief executive.\n"
+}

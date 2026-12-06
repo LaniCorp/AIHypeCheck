@@ -1,0 +1,5675 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "microsoft-fy26-second-quarter-earnings-call-prepared-remarks--claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "the Microsoft Cloud surpassed $50 billion in revenue for the first time, up 26% year-over-year",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "Microsoft Cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "the Microsoft Cloud surpassed $50 billion in revenue for the first time, up 26% year-over-year",
+              "Microsoft Cloud revenue was $51.5 billion and grew 26% and 24% in constant currency"
+            ],
+            "missing": [
+              "which products and services are counted in Microsoft Cloud"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of what Microsoft Cloud includes"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products and services are counted in Microsoft Cloud revenue, and has that list changed since the same quarter last year?"
+        ]
+      },
+      {
+        "quote": "we have built an AI business that is larger than some of our biggest franchises that took decades to build",
+        "type": "financial",
+        "unit": "",
+        "subject": "AI business",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the AI business includes revenue from existing products that gained AI features"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "we have built an AI business that is larger than some of our biggest franchises that took decades to build"
+            ],
+            "missing": [
+              "revenue figure for the AI business",
+              "which products are counted as the AI business",
+              "which franchises it is compared with",
+              "the measure used for larger",
+              "time window"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of the AI business"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the revenue of the AI business, and over what period is it measured?",
+          "Which products are counted in the AI business, and which franchises is it being compared with?"
+        ]
+      },
+      {
+        "quote": "the 50% increase in throughput we were able to achieve in one of our highest volume workloads",
+        "type": "performance",
+        "unit": "%",
+        "subject": "OpenAI inferencing powering our Copilots",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "the 50% increase in throughput we were able to achieve in one of our highest volume workloads"
+            ],
+            "missing": [
+              "baseline for the 50% figure",
+              "period over which the increase was achieved",
+              "how throughput was measured",
+              "hardware and software configuration",
+              "code or published results"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the baseline for the 50% throughput increase, over what period was it achieved, and how was throughput measured?"
+        ]
+      },
+      {
+        "quote": "we added nearly one gigawatt of total capacity this quarter alone",
+        "type": "other",
+        "unit": "gigawatt",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "we added nearly one gigawatt of total capacity this quarter alone"
+            ],
+            "missing": [
+              "whether the capacity is operational, built or contracted",
+              "how capacity is measured",
+              "total capacity before the addition",
+              "share of the capacity used for AI workloads"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the nearly one gigawatt operational capacity or contracted capacity, and what was total capacity before it was added?"
+        ]
+      },
+      {
+        "quote": "delivering the best all-up fleet performance, cost, and supply across multiple generations of hardware",
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "delivering the best all-up fleet performance, cost, and supply across multiple generations of hardware"
+            ],
+            "missing": [
+              "what the fleet is compared with",
+              "the metrics for performance, cost and supply",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "Best compared with what, and on which measures of performance, cost and supply?"
+        ]
+      },
+      {
+        "quote": "Maia 200 delivers 10+ petaFLOPS at FP4 precision with over 30% improved TCO, compared to the latest generation hardware in our fleet",
+        "type": "performance",
+        "unit": "petaFLOPS",
+        "subject": "Maia 200",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "Earlier this week, we brought online our Maia 200 accelerator."
+            ],
+            "missing": [
+              "how Maia 200 differs from earlier Maia chips"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Maia 200 delivers 10+ petaFLOPS at FP4 precision with over 30% improved TCO, compared to the latest generation hardware in our fleet"
+            ],
+            "missing": [
+              "which hardware is the comparison baseline",
+              "how TCO is calculated",
+              "workload and test configuration",
+              "code or published benchmark results",
+              "results on workloads where it does worse"
+            ]
+          }
+        ],
+        "questions": [
+          "Which hardware is the baseline for the 30% TCO figure, and how is TCO calculated?",
+          "On which workloads was the 10+ petaFLOPS figure measured, and are the test details published?"
+        ]
+      },
+      {
+        "quote": "Cobalt 200 is another big leap forward, delivering over 50% higher performance compared to our first custom-built processor for cloud-native workloads",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Cobalt 200",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Cobalt 200 is another big leap forward, delivering over 50% higher performance compared to our first custom-built processor for cloud-native workloads"
+            ],
+            "missing": [
+              "benchmark or workload used",
+              "test configuration",
+              "code or published results"
+            ]
+          }
+        ],
+        "questions": [
+          "On which benchmark or workload is Cobalt 200 over 50% faster, and are the results published?"
+        ]
+      },
+      {
+        "quote": "We announced DC investments in seven countries this quarter alone",
+        "type": "other",
+        "unit": "countries",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "We announced DC investments in seven countries this quarter alone"
+            ],
+            "missing": [
+              "which countries",
+              "amount invested",
+              "whether the investments are committed or completed"
+            ]
+          }
+        ],
+        "questions": [
+          "Which seven countries, and how much is committed in each?"
+        ]
+      },
+      {
+        "quote": "we offer the most comprehensive set of sovereignty solutions across public, private, and national partner clouds",
+        "type": "other",
+        "unit": "",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "we offer the most comprehensive set of sovereignty solutions across public, private, and national partner clouds"
+            ],
+            "missing": [
+              "which providers it is compared with",
+              "the criteria for most comprehensive"
+            ]
+          }
+        ],
+        "questions": [
+          "Most comprehensive compared with which providers, and by what criteria?"
+        ]
+      },
+      {
+        "quote": "we offer the broadest selection of models of any hyperscaler",
+        "type": "other",
+        "unit": "",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "we offer the broadest selection of models of any hyperscaler"
+            ],
+            "missing": [
+              "number of models offered",
+              "which hyperscalers are compared",
+              "how a model is counted",
+              "date of the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "How many models are offered, how is a model counted, and which hyperscalers were compared?"
+        ]
+      },
+      {
+        "quote": "over 1,500 customers have used both Anthropic and OpenAI models on Foundry",
+        "type": "adoption",
+        "unit": "customers",
+        "subject": "Foundry",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "over 1,500 customers have used both Anthropic and OpenAI models on Foundry"
+            ],
+            "missing": [
+              "whether customers selected both models or were routed to them"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "over 1,500 customers have used both Anthropic and OpenAI models on Foundry"
+            ],
+            "missing": [
+              "time window",
+              "minimum usage that counts as used",
+              "whether the count is cumulative or current",
+              "whether the customers are paying"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of this metric"
+            ]
+          }
+        ],
+        "questions": [
+          "Over what period were the 1,500 customers counted, and what level of use counts as having used a model?"
+        ]
+      },
+      {
+        "quote": "annual revenue run rate is now over two billion dollars, with over 31,000 customers",
+        "type": "financial",
+        "unit": "dollars",
+        "subject": "Fabric",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "annual revenue run rate is now over two billion dollars, with over 31,000 customers",
+              "Two years since it became broadly available"
+            ],
+            "missing": [
+              "the period that is annualized to get the run rate",
+              "whether the 31,000 customers are paying",
+              "which products' revenue is counted as Fabric"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of Fabric revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "Which period is annualized to reach the two billion dollar run rate, and are all 31,000 customers paying?"
+        ]
+      },
+      {
+        "quote": "it continues to be the fastest growing analytics platform on the market, with revenue up 60% year-over-year",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Fabric",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "it continues to be the fastest growing analytics platform on the market, with revenue up 60% year-over-year"
+            ],
+            "missing": [
+              "revenue base for the 60% figure",
+              "which platforms it is compared with",
+              "source for the fastest growing ranking"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the revenue a year ago, and what source supports the fastest growing ranking?"
+        ]
+      },
+      {
+        "quote": "the number of customers spending one million dollars-plus per quarter on Foundry grew nearly 80%",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Foundry",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "the number of customers spending one million dollars-plus per quarter on Foundry grew nearly 80%",
+              "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted."
+            ],
+            "missing": [
+              "number of such customers now",
+              "number a year ago",
+              "which spending counts as spending on Foundry"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the products counted as Foundry were the same a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "How many customers spend one million dollars or more per quarter on Foundry now, and how many did a year ago?"
+        ]
+      },
+      {
+        "quote": "over 250 customers are on track to process over one trillion tokens on Foundry this year",
+        "type": "adoption",
+        "unit": "customers",
+        "subject": "Foundry",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "over 250 customers are on track to process over one trillion tokens on Foundry this year"
+            ],
+            "missing": [
+              "whether this year is the fiscal or calendar year",
+              "how on track is projected",
+              "tokens processed so far"
+            ]
+          }
+        ],
+        "questions": [
+          "Is this year the fiscal or the calendar year, and how is on track calculated?"
+        ]
+      },
+      {
+        "quote": "The vast majority of Foundry customers use additional Azure solutions",
+        "type": "adoption",
+        "unit": "",
+        "subject": "Foundry",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "The vast majority of Foundry customers use additional Azure solutions"
+            ],
+            "missing": [
+              "the percentage",
+              "number of Foundry customers",
+              "what counts as using an additional solution"
+            ]
+          }
+        ],
+        "questions": [
+          "What percentage of Foundry customers use additional Azure solutions, and how many Foundry customers are there?"
+        ]
+      },
+      {
+        "quote": "Over 80% of the Fortune 500 have active agents built using these low-code/no-code tools",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Copilot Studio and Agent Builder",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "Over 80% of the Fortune 500 have active agents built using these low-code/no-code tools"
+            ],
+            "missing": [
+              "whether any agents are provided by default",
+              "whether the tools are included in existing licences"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Over 80% of the Fortune 500 have active agents built using these low-code/no-code tools"
+            ],
+            "missing": [
+              "definition of an active agent",
+              "time window",
+              "minimum number of agents or users per company",
+              "whether the usage is paid"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of this metric"
+            ]
+          }
+        ],
+        "questions": [
+          "What makes an agent active, and over what period?",
+          "Is one agent enough for a company to be counted?"
+        ]
+      },
+      {
+        "quote": "We are the first provider to offer this type of agent",
+        "type": "other",
+        "unit": "",
+        "subject": "Agent 365",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "This quarter, we introduced Agent 365, which makes it easy for organizations to extend their existing governance, identity, security, and management to agents",
+              "the same controls they already use across Microsoft 365 and Azure now extend to agents they build and deploy on our cloud or any other cloud"
+            ],
+            "missing": [
+              "which capabilities are new and which are existing controls applied to agents",
+              "the basis for the first provider statement"
+            ]
+          }
+        ],
+        "questions": [
+          "Which parts of Agent 365 are new capabilities, and which are existing Microsoft 365 and Azure controls applied to agents?"
+        ]
+      },
+      {
+        "quote": "Daily users of our Copilot app increased nearly 3X year-over-year",
+        "type": "adoption",
+        "unit": "X",
+        "subject": "Copilot app",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "Copilot experiences span chat, news feed, search, creation, browsing, shopping, and integrations into the operating system"
+            ],
+            "missing": [
+              "whether the app is preinstalled",
+              "whether use through operating system integrations counts as a daily user"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Daily users of our Copilot app increased nearly 3X year-over-year"
+            ],
+            "missing": [
+              "number of daily users now",
+              "number a year ago",
+              "what action makes someone a daily user",
+              "which surfaces count as the Copilot app"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the surfaces counted as the Copilot app were the same a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "How many daily users does the Copilot app have now and a year ago?",
+          "Which surfaces are counted, and were the same ones counted a year ago?"
+        ]
+      },
+      {
+        "quote": "delivering faster and more accurate work-grounded results than competition",
+        "type": "performance",
+        "unit": "",
+        "subject": "Microsoft 365 Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "delivering faster and more accurate work-grounded results than competition"
+            ],
+            "missing": [
+              "which competitors were compared",
+              "benchmark or test set",
+              "accuracy and latency figures",
+              "configuration or code",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "Which competing products were tested, on what tasks, and what were the accuracy and latency figures?"
+        ]
+      },
+      {
+        "quote": "we have seen our biggest quarter-over-quarter improvement in response quality to date",
+        "type": "performance",
+        "unit": "",
+        "subject": "Microsoft 365 Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "we have seen our biggest quarter-over-quarter improvement in response quality to date"
+            ],
+            "missing": [
+              "how response quality is measured",
+              "size of the improvement",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "How is response quality measured, and how large was the improvement?"
+        ]
+      },
+      {
+        "quote": "the average number of conversations per user doubling year-over-year",
+        "type": "adoption",
+        "unit": "conversations per user",
+        "subject": "Microsoft 365 Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "This has driven record usage intensity, with the average number of conversations per user doubling year-over-year"
+            ],
+            "missing": [
+              "the average now and a year ago",
+              "the period the average covers",
+              "which users are in the average",
+              "what counts as a conversation"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the user population was defined the same way a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the average number of conversations per user, per what period, and which users are included?"
+        ]
+      },
+      {
+        "quote": "daily active users increasing 10X year-over-year",
+        "type": "adoption",
+        "unit": "X",
+        "subject": "Microsoft 365 Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "now have 15 million paid Microsoft 365 Copilot seats, and multiples more enterprise Chat users"
+            ],
+            "missing": [
+              "whether daily active users include unpaid Chat users",
+              "whether Chat is on by default for those users"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Microsoft 365 Copilot also is becoming a true daily habit, with daily active users increasing 10X year-over-year"
+            ],
+            "missing": [
+              "number of daily active users now",
+              "number a year ago",
+              "what action makes a user active",
+              "whether paid seats, Chat users or both are counted"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the same products were counted a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "How many daily active users does Microsoft 365 Copilot have now and a year ago?",
+          "Does the figure include enterprise Chat users without a paid seat?"
+        ]
+      },
+      {
+        "quote": "it was a record quarter for Microsoft 365 Copilot seat adds, up over 160% year-over-year",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Microsoft 365 Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "it was a record quarter for Microsoft 365 Copilot seat adds, up over 160% year-over-year",
+              "We saw accelerating seat growth quarter-over-quarter"
+            ],
+            "missing": [
+              "number of seats added this quarter",
+              "number added in the year-ago quarter",
+              "whether seat adds are net of cancellations"
+            ]
+          }
+        ],
+        "questions": [
+          "How many seats were added this quarter and in the same quarter last year, and are the figures net of cancellations?"
+        ]
+      },
+      {
+        "quote": "now have 15 million paid Microsoft 365 Copilot seats, and multiples more enterprise Chat users",
+        "type": "adoption",
+        "unit": "paid seats",
+        "subject": "Microsoft 365 Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "now have 15 million paid Microsoft 365 Copilot seats, and multiples more enterprise Chat users",
+              "Publicis alone purchased over 95,000 seats for nearly all its employees"
+            ],
+            "missing": [
+              "whether seats are bought on their own or included in a bundle",
+              "whether the people assigned seats chose them"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "now have 15 million paid Microsoft 365 Copilot seats, and multiples more enterprise Chat users"
+            ],
+            "missing": [
+              "how many paid seats are in active use",
+              "the number of enterprise Chat users",
+              "what makes someone a Chat user",
+              "time window for Chat users"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of a paid seat"
+            ]
+          }
+        ],
+        "questions": [
+          "How many of the 15 million paid seats are used in a given month?",
+          "Are any of the paid seats included in a bundle or discounted to zero?",
+          "How many enterprise Chat users are there, and what counts as one?"
+        ]
+      },
+      {
+        "quote": "The number of customers with over 35,000 seats tripled year-over-year",
+        "type": "adoption",
+        "unit": "customers",
+        "subject": "Microsoft 365 Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "The number of customers with over 35,000 seats tripled year-over-year",
+              "all purchased over 35,000 seats"
+            ],
+            "missing": [
+              "number of such customers now",
+              "number a year ago",
+              "whether seats are purchased or in use"
+            ]
+          }
+        ],
+        "questions": [
+          "How many customers have more than 35,000 seats now, and how many did a year ago?"
+        ]
+      },
+      {
+        "quote": "Publicis alone purchased over 95,000 seats for nearly all its employees",
+        "type": "adoption",
+        "unit": "seats",
+        "subject": "Microsoft 365 Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "Publicis alone purchased over 95,000 seats for nearly all its employees"
+            ],
+            "missing": [
+              "whether individual employees opted in",
+              "how many of the seats are in use"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Publicis alone purchased over 95,000 seats for nearly all its employees"
+            ],
+            "missing": [
+              "when the seats were purchased",
+              "how many are deployed and used"
+            ]
+          }
+        ],
+        "questions": [
+          "How many of the 95,000 seats are deployed and in regular use?"
+        ]
+      },
+      {
+        "quote": "We are also taking share in Dynamics 365 with built-in agents across the entire suite",
+        "type": "other",
+        "unit": "",
+        "subject": "Dynamics 365",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "We are also taking share in Dynamics 365 with built-in agents across the entire suite"
+            ],
+            "missing": [
+              "market share figures",
+              "which market",
+              "source of the share data",
+              "time window"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the market share now and before, in which market, and from what source?"
+        ]
+      },
+      {
+        "quote": "Copilot Pro+ subs for individual devs increased 77% quarter-over-quarter",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Copilot Pro+",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Copilot Pro+ subs for individual devs increased 77% quarter-over-quarter"
+            ],
+            "missing": [
+              "number of subscribers now",
+              "number in the prior quarter"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of this metric"
+            ]
+          }
+        ],
+        "questions": [
+          "How many Copilot Pro+ subscribers are there now, and how many were there last quarter?"
+        ]
+      },
+      {
+        "quote": "we have over 4.7 million paid Copilot subscribers, up 75% year-over-year",
+        "type": "adoption",
+        "unit": "paid Copilot subscribers",
+        "subject": "GitHub Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "after a successful Copilot rollout to 30,000 of its developers"
+            ],
+            "missing": [
+              "whether seats assigned by an employer are counted as subscribers",
+              "whether subscribers chose the product individually"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "we have over 4.7 million paid Copilot subscribers, up 75% year-over-year",
+              "In coding, we are seeing strong growth across all paid GitHub Copilot."
+            ],
+            "missing": [
+              "which plans are counted",
+              "whether a subscriber is a person or a seat",
+              "how many subscribers are active"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the same plans were counted a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "Which plans are counted in the 4.7 million, and is a subscriber a person or a seat?",
+          "Were the same plans counted a year ago?"
+        ]
+      },
+      {
+        "quote": "after a successful Copilot rollout to 30,000 of its developers",
+        "type": "adoption",
+        "unit": "developers",
+        "subject": "Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "after a successful Copilot rollout to 30,000 of its developers"
+            ],
+            "missing": [
+              "whether developers opted in or were assigned the tool"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "after a successful Copilot rollout to 30,000 of its developers"
+            ],
+            "missing": [
+              "how many of the developers use it",
+              "time window",
+              "how success was measured"
+            ]
+          }
+        ],
+        "questions": [
+          "How many of the 30,000 developers use Copilot regularly, and how was the rollout judged successful?"
+        ]
+      },
+      {
+        "quote": "we added a dozen new and updated Security Copilot agents",
+        "type": "other",
+        "unit": "agents",
+        "subject": "Security Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "we added a dozen new and updated Security Copilot agents"
+            ],
+            "missing": [
+              "how many of the dozen are new and how many are updates to existing agents"
+            ]
+          }
+        ],
+        "questions": [
+          "Of the dozen agents, how many are new and how many are updates of existing ones?"
+        ]
+      },
+      {
+        "quote": "used Security Copilot agents to reduce manual triage time by 75%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Security Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "used Security Copilot agents to reduce manual triage time by 75%"
+            ],
+            "missing": [
+              "baseline triage time",
+              "how the time was measured",
+              "measurement period",
+              "results from other customers"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the triage time before and after, how was it measured, and over what period?"
+        ]
+      },
+      {
+        "quote": "24 billion Copilot interactions were audited by Purview this quarter, up 9X year-over-year",
+        "type": "adoption",
+        "unit": "Copilot interactions",
+        "subject": "Purview",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "24 billion Copilot interactions were audited by Purview this quarter, up 9X year-over-year"
+            ],
+            "missing": [
+              "whether auditing is on by default",
+              "whether customers chose to enable it"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "24 billion Copilot interactions were audited by Purview this quarter, up 9X year-over-year"
+            ],
+            "missing": [
+              "what counts as an interaction",
+              "which Copilot products are included",
+              "whether the growth comes from more interactions or wider audit coverage"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether audit coverage was the same a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "What counts as a Copilot interaction, and which Copilot products are included?",
+          "Did the set of products that Purview audits change over the year?"
+        ]
+      },
+      {
+        "quote": "Dragon Copilot is the leader in its category, helping over one hundred thousand medical providers automate their workflows",
+        "type": "adoption",
+        "unit": "medical providers",
+        "subject": "Dragon Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether Dragon Copilot is a new product or a continuation of an earlier one"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Dragon Copilot is the leader in its category, helping over one hundred thousand medical providers automate their workflows"
+            ],
+            "missing": [
+              "whether a provider is a clinician or an organization",
+              "whether providers are licensed or active",
+              "time window",
+              "what the category is and the source for leader"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of this metric"
+            ]
+          }
+        ],
+        "questions": [
+          "Is a medical provider an individual clinician or an organization, and how many are active in a month?",
+          "What is the category, and what source ranks Dragon Copilot first?"
+        ]
+      },
+      {
+        "quote": "we helped document 21 million patient encounters this quarter, up 3X year-over-year",
+        "type": "adoption",
+        "unit": "patient encounters",
+        "subject": "Dragon Copilot",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "we helped document 21 million patient encounters this quarter, up 3X year-over-year"
+            ],
+            "missing": [
+              "which products are counted",
+              "what counts as a documented encounter"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the same products were counted a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products are counted in the 21 million encounters, and were the same products counted a year ago?"
+        ]
+      },
+      {
+        "quote": "our new SQL Server has over 2X the IaaS adoption of the previous version",
+        "type": "adoption",
+        "unit": "X",
+        "subject": "SQL Server",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "our new SQL Server has over 2X the IaaS adoption of the previous version"
+            ],
+            "missing": [
+              "how adoption is measured",
+              "whether both versions are compared at the same time after launch",
+              "absolute figures"
+            ]
+          }
+        ],
+        "questions": [
+          "How is IaaS adoption measured, and are the two versions compared at the same point after launch?"
+        ]
+      },
+      {
+        "quote": "we now have 1.6 million security customers",
+        "type": "adoption",
+        "unit": "security customers",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "we now have 1.6 million security customers",
+              "including over a million who use four or more of our workloads"
+            ],
+            "missing": [
+              "what makes an organization a security customer",
+              "whether the customers pay separately for security",
+              "what counts as a workload"
+            ]
+          }
+        ],
+        "questions": [
+          "What makes an organization a security customer, and does it include security features bundled with other products?"
+        ]
+      },
+      {
+        "quote": "One billion Windows 11 users, up over 45% year-over-year",
+        "type": "adoption",
+        "unit": "users",
+        "subject": "Windows 11",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "a continued benefit from Windows 10 end of support"
+            ],
+            "missing": [
+              "how many users came from new devices with Windows 11 preinstalled or from upgrades at end of support"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "One billion Windows 11 users, up over 45% year-over-year"
+            ],
+            "missing": [
+              "whether users are people or devices",
+              "the period in which a user must be active"
+            ]
+          }
+        ],
+        "questions": [
+          "Are the one billion users people or devices, and active over what period?"
+        ]
+      },
+      {
+        "quote": "we had share gains this quarter across Windows, Edge, and Bing",
+        "type": "other",
+        "unit": "",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "we had share gains this quarter across Windows, Edge, and Bing"
+            ],
+            "missing": [
+              "share figures",
+              "which markets",
+              "source of the share data"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the share figures before and after, and what is the source?"
+        ]
+      },
+      {
+        "quote": "Double-digit member growth in LinkedIn, with 30% growth in paid video ads",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "LinkedIn",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Double-digit member growth in LinkedIn, with 30% growth in paid video ads"
+            ],
+            "missing": [
+              "the exact member growth rate",
+              "whether members are registered or active",
+              "whether the 30% is revenue or ad volume"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 30% growth in paid video ads a revenue figure or a count of ads?"
+        ]
+      },
+      {
+        "quote": "we saw record PC players, and paid streaming hours on Xbox",
+        "type": "adoption",
+        "unit": "",
+        "subject": "Xbox",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "we saw record PC players, and paid streaming hours on Xbox"
+            ],
+            "missing": [
+              "the numbers",
+              "time window",
+              "what counts as a PC player"
+            ]
+          }
+        ],
+        "questions": [
+          "How many PC players and paid streaming hours were there, and over what period?"
+        ]
+      },
+      {
+        "quote": "revenue was $81.3 billion, up 17% and 15% in constant currency",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "This quarter, revenue was $81.3 billion, up 17% and 15% in constant currency",
+              "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How much of the $81.3 billion does the company attribute to AI products?"
+        ]
+      },
+      {
+        "quote": "Gross margin dollars increased 16% and 14% in constant currency while operating income increased 21% and 19% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Gross margin dollars increased 16% and 14% in constant currency while operating income increased 21% and 19% in constant currency",
+              "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted."
+            ],
+            "missing": [
+              "gross margin and operating income in dollars"
+            ]
+          }
+        ],
+        "questions": [
+          "What were gross margin and operating income in dollars?"
+        ]
+      },
+      {
+        "quote": "Earnings per share was $4.14, an increase of 24 and 21% in constant currency, when adjusted for the impact from our investment in OpenAI",
+        "type": "financial",
+        "unit": "$",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Earnings per share was $4.14, an increase of 24 and 21% in constant currency, when adjusted for the impact from our investment in OpenAI",
+              "we recorded a gain which drove other income and expense to $10 billion in our GAAP results"
+            ],
+            "missing": [
+              "earnings per share before the adjustment",
+              "size of the adjustment per share"
+            ]
+          }
+        ],
+        "questions": [
+          "What was earnings per share before the OpenAI adjustment, and how large is the adjustment per share?"
+        ]
+      },
+      {
+        "quote": "we recorded a gain which drove other income and expense to $10 billion in our GAAP results",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "we recorded a gain which drove other income and expense to $10 billion in our GAAP results"
+            ],
+            "missing": [
+              "size of the gain itself",
+              "whether the gain is realized in cash"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Changed",
+            "evidence": [
+              "we now record gains or losses based on our share of the change in their net assets on their balance sheet as opposed to our share of their operating profit or losses from their income statement"
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How large was the gain from the OpenAI investment, and what would other income and expense have been under the previous method?"
+        ]
+      },
+      {
+        "quote": "Company gross margin percentage was 68%, down slightly year-over-year",
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Company gross margin percentage was 68%, down slightly year-over-year"
+            ],
+            "missing": [
+              "the year-ago percentage",
+              "how much of the change comes from AI infrastructure costs"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the gross margin percentage a year ago, and how many points of the change come from AI costs?"
+        ]
+      },
+      {
+        "quote": "Operating margins increased year-over-year to 47%, ahead of expectations",
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Operating margins increased year-over-year to 47%, ahead of expectations"
+            ],
+            "missing": [
+              "the year-ago margin",
+              "the expectation it is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the operating margin a year ago, and which expectation is the comparison?"
+        ]
+      },
+      {
+        "quote": "Capital expenditures were $37.5 billion, and this quarter, roughly two thirds of our capex was on short-lived assets, primarily GPUs and CPUs",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Capital expenditures were $37.5 billion, and this quarter, roughly two thirds of our capex was on short-lived assets, primarily GPUs and CPUs",
+              "total finance leases were $6.7 billion",
+              "cash paid for P, P, and E was $29.9 billion"
+            ],
+            "missing": [
+              "the dollar amount spent on short-lived assets",
+              "the share of spending for AI workloads",
+              "the year-ago figure"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $37.5 billion was for AI capacity, and what was capital expenditure a year ago?"
+        ]
+      },
+      {
+        "quote": "Cash flow from operations was $35.8 billion, up 60% driven by strong cloud billings and collections",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Cash flow from operations was $35.8 billion, up 60% driven by strong cloud billings and collections",
+              "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How much of the increase came from large customer prepayments?"
+        ]
+      },
+      {
+        "quote": "free cash flow was $5.9 billion and decreased sequentially",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "free cash flow was $5.9 billion and decreased sequentially"
+            ],
+            "missing": [
+              "the prior quarter figure",
+              "the year-ago figure"
+            ]
+          }
+        ],
+        "questions": [
+          "What was free cash flow in the prior quarter and a year ago?"
+        ]
+      },
+      {
+        "quote": "we returned $12.7 billion to shareholders through dividends and share repurchases, an increase of 32% year-over-year",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "we returned $12.7 billion to shareholders through dividends and share repurchases, an increase of 32% year-over-year"
+            ],
+            "missing": [
+              "the split between dividends and repurchases"
+            ]
+          }
+        ],
+        "questions": [
+          "How does the $12.7 billion split between dividends and repurchases?"
+        ]
+      },
+      {
+        "quote": "Commercial bookings increased 230% and 228% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Commercial bookings increased 230% and 228% in constant currency",
+              "driven by the previously announced large Azure commitment from OpenAI that reflects multi-year demand needs"
+            ],
+            "missing": [
+              "bookings in dollars",
+              "size of the OpenAI and Anthropic commitments",
+              "growth without those two commitments"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier definition of commercial bookings"
+            ]
+          }
+        ],
+        "questions": [
+          "What was commercial bookings growth without the OpenAI and Anthropic commitments?"
+        ]
+      },
+      {
+        "quote": "Commercial remaining performance obligation, which continues to be reported net of reserves, increased to $625 billion and was up 110% year-over-year",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Commercial remaining performance obligation, which continues to be reported net of reserves, increased to $625 billion and was up 110% year-over-year",
+              "with a weighted average duration of approximately two and a half years",
+              "Roughly 25% will be recognized in revenue in the next 12 months, up 39% year-over-year"
+            ],
+            "missing": [
+              "size of the reserves",
+              "how the reserves are determined"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Same",
+            "evidence": [
+              "which continues to be reported net of reserves"
+            ],
+            "missing": [
+              "whether the reserve method itself is unchanged"
+            ]
+          }
+        ],
+        "questions": [
+          "How large are the reserves netted against the $625 billion, and how are they set?"
+        ]
+      },
+      {
+        "quote": "Approximately 45% of our commercial RPO balance is from OpenAI",
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Approximately 45% of our commercial RPO balance is from OpenAI",
+              "The significant remaining balance grew 28%"
+            ],
+            "missing": [
+              "the period over which the OpenAI portion is recognized",
+              "conditions under which the commitment can change"
+            ]
+          }
+        ],
+        "questions": [
+          "Over what period will the OpenAI portion be recognized, and can the commitment be reduced or cancelled?"
+        ]
+      },
+      {
+        "quote": "Microsoft Cloud gross margin percentage was slightly better than expected at 67%",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Microsoft Cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Microsoft Cloud gross margin percentage was slightly better than expected at 67%"
+            ],
+            "missing": [
+              "the year-ago percentage",
+              "the expectation it is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Microsoft Cloud gross margin a year ago?"
+        ]
+      },
+      {
+        "quote": "Revenue from Productivity and Business Processes was $34.1 billion and grew 16% and 14% in constant currency",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "Productivity and Business Processes",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Revenue from Productivity and Business Processes was $34.1 billion and grew 16% and 14% in constant currency",
+              "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted."
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the segment's contents were the same a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "Has the list of products in this segment changed since last year?"
+        ]
+      },
+      {
+        "quote": "M365 commercial cloud revenue increased 17% and 14% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "M365 commercial cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "M365 commercial cloud revenue increased 17% and 14% in constant currency",
+              "increasing contribution from strong Copilot results"
+            ],
+            "missing": [
+              "revenue in dollars",
+              "the amount contributed by Copilot"
+            ]
+          }
+        ],
+        "questions": [
+          "How many points of the 17% growth came from Copilot?"
+        ]
+      },
+      {
+        "quote": "paid M365 commercial seats grew 6% year-over-year to over 450 million",
+        "type": "adoption",
+        "unit": "paid seats",
+        "subject": "M365 commercial",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "paid M365 commercial seats grew 6% year-over-year to over 450 million"
+            ],
+            "missing": [
+              "how many seats are in active use",
+              "whether one person can hold more than one seat"
+            ]
+          }
+        ],
+        "questions": [
+          "How many of the 450 million paid seats are in active use?"
+        ]
+      },
+      {
+        "quote": "M365 commercial products revenue increased 13% and 10% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "M365 commercial products",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "M365 commercial products revenue increased 13% and 10% in constant currency"
+            ],
+            "missing": [
+              "revenue in dollars"
+            ]
+          }
+        ],
+        "questions": [
+          "What was M365 commercial products revenue in dollars?"
+        ]
+      },
+      {
+        "quote": "M365 consumer cloud revenue increased 29% and 27% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "M365 consumer cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "M365 consumer cloud revenue increased 29% and 27% in constant currency",
+              "M365 consumer subscriptions grew 6%"
+            ],
+            "missing": [
+              "revenue in dollars",
+              "number of subscriptions",
+              "what drove the ARPU growth"
+            ]
+          }
+        ],
+        "questions": [
+          "What drove the ARPU growth: price changes, plan mix, or something else?"
+        ]
+      },
+      {
+        "quote": "LinkedIn revenue increased 11% and 10% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "LinkedIn",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "LinkedIn revenue increased 11% and 10% in constant currency"
+            ],
+            "missing": [
+              "revenue in dollars"
+            ]
+          }
+        ],
+        "questions": [
+          "What was LinkedIn revenue in dollars?"
+        ]
+      },
+      {
+        "quote": "Dynamics 365 revenue increased 19% and 17% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Dynamics 365",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Dynamics 365 revenue increased 19% and 17% in constant currency"
+            ],
+            "missing": [
+              "revenue in dollars"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Dynamics 365 revenue in dollars?"
+        ]
+      },
+      {
+        "quote": "Revenue was $32.9 billion and grew 29% and 28% in constant currency",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "Intelligent Cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Revenue was $32.9 billion and grew 29% and 28% in constant currency",
+              "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How much of Intelligent Cloud revenue comes from AI services?"
+        ]
+      },
+      {
+        "quote": "In Azure and other cloud services, revenue grew 39% and 38% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Azure and other cloud services",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In Azure and other cloud services, revenue grew 39% and 38% in constant currency"
+            ],
+            "missing": [
+              "revenue in dollars",
+              "what other cloud services includes",
+              "how many points of growth come from AI services"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "whether the same services were included a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "What is Azure revenue in dollars, and how many points of the 39% growth come from AI services?"
+        ]
+      },
+      {
+        "quote": "In our on-premises server business, revenue increased 2% and 1% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "on-premises server business",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In our on-premises server business, revenue increased 2% and 1% in constant currency"
+            ],
+            "missing": [
+              "revenue in dollars"
+            ]
+          }
+        ],
+        "questions": [
+          "What was on-premises server revenue in dollars?"
+        ]
+      },
+      {
+        "quote": "Revenue was $14.3 billion and declined 3%",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "More Personal Computing",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Revenue was $14.3 billion and declined 3%",
+              "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Has the list of products in this segment changed since last year?"
+        ]
+      },
+      {
+        "quote": "Windows OEM grew 5%",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Windows OEM",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Windows OEM grew 5% with strong execution as well as a continued benefit from Windows 10 end of support"
+            ],
+            "missing": [
+              "revenue in dollars",
+              "how much of the growth came from purchasing ahead of memory price increases"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the 5% growth came from purchases pulled forward ahead of memory price increases?"
+        ]
+      },
+      {
+        "quote": "Search and news advertising revenue ex-TAC increased 10% and 9% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Search and news advertising",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Search and news advertising revenue ex-TAC increased 10% and 9% in constant currency"
+            ],
+            "missing": [
+              "revenue in dollars",
+              "size of the third-party partnership contribution"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the growth came from third-party partnerships?"
+        ]
+      },
+      {
+        "quote": "in Gaming, revenue decreased 9% and 10% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Gaming",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "in Gaming, revenue decreased 9% and 10% in constant currency"
+            ],
+            "missing": [
+              "revenue in dollars",
+              "size of the impairment charges"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Gaming revenue in dollars, and how large were the impairment charges?"
+        ]
+      },
+      {
+        "quote": "We expect revenue of $80.65 to $81.75 billion or growth of 15% to %17",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "We expect revenue of $80.65 to $81.75 billion or growth of 15% to %17",
+              "Now, moving to our Q3 outlook, which unless specifically noted otherwise, is on a US dollar basis."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How much of the expected revenue depends on capacity that is not yet online?"
+        ]
+      },
+      {
+        "quote": "Microsoft Cloud gross margin percentage should be roughly 65%",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Microsoft Cloud",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Microsoft Cloud gross margin percentage should be roughly 65%, down year-over-year driven by continued investments in AI"
+            ],
+            "missing": [
+              "the year-ago percentage"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the Microsoft Cloud gross margin percentage in the year-ago quarter?"
+        ]
+      },
+      {
+        "quote": "In Azure, we expect Q3 revenue growth to be between 37% and 38% in constant currency",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Azure",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In Azure, we expect Q3 revenue growth to be between 37% and 38% in constant currency"
+            ],
+            "missing": [
+              "revenue base in dollars",
+              "how much capacity is assumed to come online"
+            ]
+          }
+        ],
+        "questions": [
+          "What Azure revenue base is the 37% to 38% growth applied to?"
+        ]
+      },
+      {
+        "quote": "we now expect FY26 operating margins to be up slightly",
+        "type": "financial",
+        "unit": "",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "we now expect FY26 operating margins to be up slightly"
+            ],
+            "missing": [
+              "the prior-year margin",
+              "the size of the expected change"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the prior-year operating margin, and how many points is up slightly?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "Microsoft",
+      "product": "Microsoft FY26 Q2 results",
+      "kind": "Earnings call remarks",
+      "publishedAt": "2026-01-28",
+      "paragraphCount": 192,
+      "title": "Microsoft FY26 second quarter earnings call, prepared remarks",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q2",
+      "capturedAt": "2026-12-05",
+      "sha256": "e9f41395eb767ac5064c72c8e9142ca666b4c0bbb616fdc0db8f2d137f968d0d",
+      "chars": 31861
+    },
+    "claims": [
+      {
+        "quote": "the Microsoft Cloud surpassed $50 billion in revenue for the first time, up 26% year-over-year",
+        "paragraphs": [
+          14,
+          14
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "Microsoft Cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "the Microsoft Cloud surpassed $50 billion in revenue for the first time, up 26% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  14,
+                  14
+                ]
+              },
+              {
+                "quote": "Microsoft Cloud revenue was $51.5 billion and grew 26% and 24% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  148,
+                  148
+                ]
+              }
+            ],
+            "missing": [
+              "which products and services are counted in Microsoft Cloud"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of what Microsoft Cloud includes"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products and services are counted in Microsoft Cloud revenue, and has that list changed since the same quarter last year?"
+        ]
+      },
+      {
+        "quote": "we have built an AI business that is larger than some of our biggest franchises that took decades to build",
+        "paragraphs": [
+          17,
+          17
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "AI business",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the AI business includes revenue from existing products that gained AI features"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we have built an AI business that is larger than some of our biggest franchises that took decades to build",
+                "found": true,
+                "paragraphs": [
+                  17,
+                  17
+                ]
+              }
+            ],
+            "missing": [
+              "revenue figure for the AI business",
+              "which products are counted as the AI business",
+              "which franchises it is compared with",
+              "the measure used for larger",
+              "time window"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of the AI business"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the revenue of the AI business, and over what period is it measured?",
+          "Which products are counted in the AI business, and which franchises is it being compared with?"
+        ]
+      },
+      {
+        "quote": "the 50% increase in throughput we were able to achieve in one of our highest volume workloads",
+        "paragraphs": [
+          22,
+          22
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "OpenAI inferencing powering our Copilots",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "the 50% increase in throughput we were able to achieve in one of our highest volume workloads",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "baseline for the 50% figure",
+              "period over which the increase was achieved",
+              "how throughput was measured",
+              "hardware and software configuration",
+              "code or published results"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the baseline for the 50% throughput increase, over what period was it achieved, and how was throughput measured?"
+        ]
+      },
+      {
+        "quote": "we added nearly one gigawatt of total capacity this quarter alone",
+        "paragraphs": [
+          26,
+          26
+        ],
+        "type": "other",
+        "unit": "gigawatt",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we added nearly one gigawatt of total capacity this quarter alone",
+                "found": true,
+                "paragraphs": [
+                  26,
+                  26
+                ]
+              }
+            ],
+            "missing": [
+              "whether the capacity is operational, built or contracted",
+              "how capacity is measured",
+              "total capacity before the addition",
+              "share of the capacity used for AI workloads"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the nearly one gigawatt operational capacity or contracted capacity, and what was total capacity before it was added?"
+        ]
+      },
+      {
+        "quote": "delivering the best all-up fleet performance, cost, and supply across multiple generations of hardware",
+        "paragraphs": [
+          27,
+          27
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "delivering the best all-up fleet performance, cost, and supply across multiple generations of hardware",
+                "found": true,
+                "paragraphs": [
+                  27,
+                  27
+                ]
+              }
+            ],
+            "missing": [
+              "what the fleet is compared with",
+              "the metrics for performance, cost and supply",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "Best compared with what, and on which measures of performance, cost and supply?"
+        ]
+      },
+      {
+        "quote": "Maia 200 delivers 10+ petaFLOPS at FP4 precision with over 30% improved TCO, compared to the latest generation hardware in our fleet",
+        "paragraphs": [
+          29,
+          29
+        ],
+        "type": "performance",
+        "unit": "petaFLOPS",
+        "subject": "Maia 200",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Earlier this week, we brought online our Maia 200 accelerator.",
+                "found": true,
+                "paragraphs": [
+                  28,
+                  28
+                ]
+              }
+            ],
+            "missing": [
+              "how Maia 200 differs from earlier Maia chips"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Maia 200 delivers 10+ petaFLOPS at FP4 precision with over 30% improved TCO, compared to the latest generation hardware in our fleet",
+                "found": true,
+                "paragraphs": [
+                  29,
+                  29
+                ]
+              }
+            ],
+            "missing": [
+              "which hardware is the comparison baseline",
+              "how TCO is calculated",
+              "workload and test configuration",
+              "code or published benchmark results",
+              "results on workloads where it does worse"
+            ]
+          }
+        ],
+        "questions": [
+          "Which hardware is the baseline for the 30% TCO figure, and how is TCO calculated?",
+          "On which workloads was the 10+ petaFLOPS figure measured, and are the test details published?"
+        ]
+      },
+      {
+        "quote": "Cobalt 200 is another big leap forward, delivering over 50% higher performance compared to our first custom-built processor for cloud-native workloads",
+        "paragraphs": [
+          32,
+          32
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Cobalt 200",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Cobalt 200 is another big leap forward, delivering over 50% higher performance compared to our first custom-built processor for cloud-native workloads",
+                "found": true,
+                "paragraphs": [
+                  32,
+                  32
+                ]
+              }
+            ],
+            "missing": [
+              "benchmark or workload used",
+              "test configuration",
+              "code or published results"
+            ]
+          }
+        ],
+        "questions": [
+          "On which benchmark or workload is Cobalt 200 over 50% faster, and are the results published?"
+        ]
+      },
+      {
+        "quote": "We announced DC investments in seven countries this quarter alone",
+        "paragraphs": [
+          34,
+          34
+        ],
+        "type": "other",
+        "unit": "countries",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We announced DC investments in seven countries this quarter alone",
+                "found": true,
+                "paragraphs": [
+                  34,
+                  34
+                ]
+              }
+            ],
+            "missing": [
+              "which countries",
+              "amount invested",
+              "whether the investments are committed or completed"
+            ]
+          }
+        ],
+        "questions": [
+          "Which seven countries, and how much is committed in each?"
+        ]
+      },
+      {
+        "quote": "we offer the most comprehensive set of sovereignty solutions across public, private, and national partner clouds",
+        "paragraphs": [
+          35,
+          35
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we offer the most comprehensive set of sovereignty solutions across public, private, and national partner clouds",
+                "found": true,
+                "paragraphs": [
+                  35,
+                  35
+                ]
+              }
+            ],
+            "missing": [
+              "which providers it is compared with",
+              "the criteria for most comprehensive"
+            ]
+          }
+        ],
+        "questions": [
+          "Most comprehensive compared with which providers, and by what criteria?"
+        ]
+      },
+      {
+        "quote": "we offer the broadest selection of models of any hyperscaler",
+        "paragraphs": [
+          42,
+          42
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we offer the broadest selection of models of any hyperscaler",
+                "found": true,
+                "paragraphs": [
+                  42,
+                  42
+                ]
+              }
+            ],
+            "missing": [
+              "number of models offered",
+              "which hyperscalers are compared",
+              "how a model is counted",
+              "date of the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "How many models are offered, how is a model counted, and which hyperscalers were compared?"
+        ]
+      },
+      {
+        "quote": "over 1,500 customers have used both Anthropic and OpenAI models on Foundry",
+        "paragraphs": [
+          44,
+          44
+        ],
+        "type": "adoption",
+        "unit": "customers",
+        "subject": "Foundry",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "over 1,500 customers have used both Anthropic and OpenAI models on Foundry",
+                "found": true,
+                "paragraphs": [
+                  44,
+                  44
+                ]
+              }
+            ],
+            "missing": [
+              "whether customers selected both models or were routed to them"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "over 1,500 customers have used both Anthropic and OpenAI models on Foundry",
+                "found": true,
+                "paragraphs": [
+                  44,
+                  44
+                ]
+              }
+            ],
+            "missing": [
+              "time window",
+              "minimum usage that counts as used",
+              "whether the count is cumulative or current",
+              "whether the customers are paying"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of this metric"
+            ]
+          }
+        ],
+        "questions": [
+          "Over what period were the 1,500 customers counted, and what level of use counts as having used a model?"
+        ]
+      },
+      {
+        "quote": "annual revenue run rate is now over two billion dollars, with over 31,000 customers",
+        "paragraphs": [
+          56,
+          56
+        ],
+        "type": "financial",
+        "unit": "dollars",
+        "subject": "Fabric",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "annual revenue run rate is now over two billion dollars, with over 31,000 customers",
+                "found": true,
+                "paragraphs": [
+                  56,
+                  56
+                ]
+              },
+              {
+                "quote": "Two years since it became broadly available",
+                "found": true,
+                "paragraphs": [
+                  56,
+                  56
+                ]
+              }
+            ],
+            "missing": [
+              "the period that is annualized to get the run rate",
+              "whether the 31,000 customers are paying",
+              "which products' revenue is counted as Fabric"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of Fabric revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "Which period is annualized to reach the two billion dollar run rate, and are all 31,000 customers paying?"
+        ]
+      },
+      {
+        "quote": "it continues to be the fastest growing analytics platform on the market, with revenue up 60% year-over-year",
+        "paragraphs": [
+          57,
+          57
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Fabric",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "it continues to be the fastest growing analytics platform on the market, with revenue up 60% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  57,
+                  57
+                ]
+              }
+            ],
+            "missing": [
+              "revenue base for the 60% figure",
+              "which platforms it is compared with",
+              "source for the fastest growing ranking"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the revenue a year ago, and what source supports the fastest growing ranking?"
+        ]
+      },
+      {
+        "quote": "the number of customers spending one million dollars-plus per quarter on Foundry grew nearly 80%",
+        "paragraphs": [
+          58,
+          58
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Foundry",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "the number of customers spending one million dollars-plus per quarter on Foundry grew nearly 80%",
+                "found": true,
+                "paragraphs": [
+                  58,
+                  58
+                ]
+              },
+              {
+                "quote": "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted.",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": [
+              "number of such customers now",
+              "number a year ago",
+              "which spending counts as spending on Foundry"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the products counted as Foundry were the same a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "How many customers spend one million dollars or more per quarter on Foundry now, and how many did a year ago?"
+        ]
+      },
+      {
+        "quote": "over 250 customers are on track to process over one trillion tokens on Foundry this year",
+        "paragraphs": [
+          59,
+          59
+        ],
+        "type": "adoption",
+        "unit": "customers",
+        "subject": "Foundry",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "over 250 customers are on track to process over one trillion tokens on Foundry this year",
+                "found": true,
+                "paragraphs": [
+                  59,
+                  59
+                ]
+              }
+            ],
+            "missing": [
+              "whether this year is the fiscal or calendar year",
+              "how on track is projected",
+              "tokens processed so far"
+            ]
+          }
+        ],
+        "questions": [
+          "Is this year the fiscal or the calendar year, and how is on track calculated?"
+        ]
+      },
+      {
+        "quote": "The vast majority of Foundry customers use additional Azure solutions",
+        "paragraphs": [
+          66,
+          66
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "Foundry",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The vast majority of Foundry customers use additional Azure solutions",
+                "found": true,
+                "paragraphs": [
+                  66,
+                  66
+                ]
+              }
+            ],
+            "missing": [
+              "the percentage",
+              "number of Foundry customers",
+              "what counts as using an additional solution"
+            ]
+          }
+        ],
+        "questions": [
+          "What percentage of Foundry customers use additional Azure solutions, and how many Foundry customers are there?"
+        ]
+      },
+      {
+        "quote": "Over 80% of the Fortune 500 have active agents built using these low-code/no-code tools",
+        "paragraphs": [
+          68,
+          68
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Copilot Studio and Agent Builder",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Over 80% of the Fortune 500 have active agents built using these low-code/no-code tools",
+                "found": true,
+                "paragraphs": [
+                  68,
+                  68
+                ]
+              }
+            ],
+            "missing": [
+              "whether any agents are provided by default",
+              "whether the tools are included in existing licences"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Over 80% of the Fortune 500 have active agents built using these low-code/no-code tools",
+                "found": true,
+                "paragraphs": [
+                  68,
+                  68
+                ]
+              }
+            ],
+            "missing": [
+              "definition of an active agent",
+              "time window",
+              "minimum number of agents or users per company",
+              "whether the usage is paid"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of this metric"
+            ]
+          }
+        ],
+        "questions": [
+          "What makes an agent active, and over what period?",
+          "Is one agent enough for a company to be counted?"
+        ]
+      },
+      {
+        "quote": "We are the first provider to offer this type of agent",
+        "paragraphs": [
+          74,
+          74
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Agent 365",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "This quarter, we introduced Agent 365, which makes it easy for organizations to extend their existing governance, identity, security, and management to agents",
+                "found": true,
+                "paragraphs": [
+                  71,
+                  71
+                ]
+              },
+              {
+                "quote": "the same controls they already use across Microsoft 365 and Azure now extend to agents they build and deploy on our cloud or any other cloud",
+                "found": true,
+                "paragraphs": [
+                  72,
+                  72
+                ]
+              }
+            ],
+            "missing": [
+              "which capabilities are new and which are existing controls applied to agents",
+              "the basis for the first provider statement"
+            ]
+          }
+        ],
+        "questions": [
+          "Which parts of Agent 365 are new capabilities, and which are existing Microsoft 365 and Azure controls applied to agents?"
+        ]
+      },
+      {
+        "quote": "Daily users of our Copilot app increased nearly 3X year-over-year",
+        "paragraphs": [
+          83,
+          83
+        ],
+        "type": "adoption",
+        "unit": "X",
+        "subject": "Copilot app",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Copilot experiences span chat, news feed, search, creation, browsing, shopping, and integrations into the operating system",
+                "found": true,
+                "paragraphs": [
+                  81,
+                  81
+                ]
+              }
+            ],
+            "missing": [
+              "whether the app is preinstalled",
+              "whether use through operating system integrations counts as a daily user"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Daily users of our Copilot app increased nearly 3X year-over-year",
+                "found": true,
+                "paragraphs": [
+                  83,
+                  83
+                ]
+              }
+            ],
+            "missing": [
+              "number of daily users now",
+              "number a year ago",
+              "what action makes someone a daily user",
+              "which surfaces count as the Copilot app"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the surfaces counted as the Copilot app were the same a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "How many daily users does the Copilot app have now and a year ago?",
+          "Which surfaces are counted, and were the same ones counted a year ago?"
+        ]
+      },
+      {
+        "quote": "delivering faster and more accurate work-grounded results than competition",
+        "paragraphs": [
+          88,
+          88
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Microsoft 365 Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "delivering faster and more accurate work-grounded results than competition",
+                "found": true,
+                "paragraphs": [
+                  88,
+                  88
+                ]
+              }
+            ],
+            "missing": [
+              "which competitors were compared",
+              "benchmark or test set",
+              "accuracy and latency figures",
+              "configuration or code",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "Which competing products were tested, on what tasks, and what were the accuracy and latency figures?"
+        ]
+      },
+      {
+        "quote": "we have seen our biggest quarter-over-quarter improvement in response quality to date",
+        "paragraphs": [
+          89,
+          89
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Microsoft 365 Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we have seen our biggest quarter-over-quarter improvement in response quality to date",
+                "found": true,
+                "paragraphs": [
+                  89,
+                  89
+                ]
+              }
+            ],
+            "missing": [
+              "how response quality is measured",
+              "size of the improvement",
+              "published results"
+            ]
+          }
+        ],
+        "questions": [
+          "How is response quality measured, and how large was the improvement?"
+        ]
+      },
+      {
+        "quote": "the average number of conversations per user doubling year-over-year",
+        "paragraphs": [
+          90,
+          90
+        ],
+        "type": "adoption",
+        "unit": "conversations per user",
+        "subject": "Microsoft 365 Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "This has driven record usage intensity, with the average number of conversations per user doubling year-over-year",
+                "found": true,
+                "paragraphs": [
+                  90,
+                  90
+                ]
+              }
+            ],
+            "missing": [
+              "the average now and a year ago",
+              "the period the average covers",
+              "which users are in the average",
+              "what counts as a conversation"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the user population was defined the same way a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the average number of conversations per user, per what period, and which users are included?"
+        ]
+      },
+      {
+        "quote": "daily active users increasing 10X year-over-year",
+        "paragraphs": [
+          91,
+          91
+        ],
+        "type": "adoption",
+        "unit": "X",
+        "subject": "Microsoft 365 Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "now have 15 million paid Microsoft 365 Copilot seats, and multiples more enterprise Chat users",
+                "found": true,
+                "paragraphs": [
+                  94,
+                  94
+                ]
+              }
+            ],
+            "missing": [
+              "whether daily active users include unpaid Chat users",
+              "whether Chat is on by default for those users"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Microsoft 365 Copilot also is becoming a true daily habit, with daily active users increasing 10X year-over-year",
+                "found": true,
+                "paragraphs": [
+                  91,
+                  91
+                ]
+              }
+            ],
+            "missing": [
+              "number of daily active users now",
+              "number a year ago",
+              "what action makes a user active",
+              "whether paid seats, Chat users or both are counted"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the same products were counted a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "How many daily active users does Microsoft 365 Copilot have now and a year ago?",
+          "Does the figure include enterprise Chat users without a paid seat?"
+        ]
+      },
+      {
+        "quote": "it was a record quarter for Microsoft 365 Copilot seat adds, up over 160% year-over-year",
+        "paragraphs": [
+          93,
+          93
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Microsoft 365 Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "it was a record quarter for Microsoft 365 Copilot seat adds, up over 160% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  93,
+                  93
+                ]
+              },
+              {
+                "quote": "We saw accelerating seat growth quarter-over-quarter",
+                "found": true,
+                "paragraphs": [
+                  94,
+                  94
+                ]
+              }
+            ],
+            "missing": [
+              "number of seats added this quarter",
+              "number added in the year-ago quarter",
+              "whether seat adds are net of cancellations"
+            ]
+          }
+        ],
+        "questions": [
+          "How many seats were added this quarter and in the same quarter last year, and are the figures net of cancellations?"
+        ]
+      },
+      {
+        "quote": "now have 15 million paid Microsoft 365 Copilot seats, and multiples more enterprise Chat users",
+        "paragraphs": [
+          94,
+          94
+        ],
+        "type": "adoption",
+        "unit": "paid seats",
+        "subject": "Microsoft 365 Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "now have 15 million paid Microsoft 365 Copilot seats, and multiples more enterprise Chat users",
+                "found": true,
+                "paragraphs": [
+                  94,
+                  94
+                ]
+              },
+              {
+                "quote": "Publicis alone purchased over 95,000 seats for nearly all its employees",
+                "found": true,
+                "paragraphs": [
+                  98,
+                  98
+                ]
+              }
+            ],
+            "missing": [
+              "whether seats are bought on their own or included in a bundle",
+              "whether the people assigned seats chose them"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "now have 15 million paid Microsoft 365 Copilot seats, and multiples more enterprise Chat users",
+                "found": true,
+                "paragraphs": [
+                  94,
+                  94
+                ]
+              }
+            ],
+            "missing": [
+              "how many paid seats are in active use",
+              "the number of enterprise Chat users",
+              "what makes someone a Chat user",
+              "time window for Chat users"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of a paid seat"
+            ]
+          }
+        ],
+        "questions": [
+          "How many of the 15 million paid seats are used in a given month?",
+          "Are any of the paid seats included in a bundle or discounted to zero?",
+          "How many enterprise Chat users are there, and what counts as one?"
+        ]
+      },
+      {
+        "quote": "The number of customers with over 35,000 seats tripled year-over-year",
+        "paragraphs": [
+          96,
+          96
+        ],
+        "type": "adoption",
+        "unit": "customers",
+        "subject": "Microsoft 365 Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The number of customers with over 35,000 seats tripled year-over-year",
+                "found": true,
+                "paragraphs": [
+                  96,
+                  96
+                ]
+              },
+              {
+                "quote": "all purchased over 35,000 seats",
+                "found": true,
+                "paragraphs": [
+                  97,
+                  97
+                ]
+              }
+            ],
+            "missing": [
+              "number of such customers now",
+              "number a year ago",
+              "whether seats are purchased or in use"
+            ]
+          }
+        ],
+        "questions": [
+          "How many customers have more than 35,000 seats now, and how many did a year ago?"
+        ]
+      },
+      {
+        "quote": "Publicis alone purchased over 95,000 seats for nearly all its employees",
+        "paragraphs": [
+          98,
+          98
+        ],
+        "type": "adoption",
+        "unit": "seats",
+        "subject": "Microsoft 365 Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Publicis alone purchased over 95,000 seats for nearly all its employees",
+                "found": true,
+                "paragraphs": [
+                  98,
+                  98
+                ]
+              }
+            ],
+            "missing": [
+              "whether individual employees opted in",
+              "how many of the seats are in use"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Publicis alone purchased over 95,000 seats for nearly all its employees",
+                "found": true,
+                "paragraphs": [
+                  98,
+                  98
+                ]
+              }
+            ],
+            "missing": [
+              "when the seats were purchased",
+              "how many are deployed and used"
+            ]
+          }
+        ],
+        "questions": [
+          "How many of the 95,000 seats are deployed and in regular use?"
+        ]
+      },
+      {
+        "quote": "We are also taking share in Dynamics 365 with built-in agents across the entire suite",
+        "paragraphs": [
+          99,
+          99
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Dynamics 365",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We are also taking share in Dynamics 365 with built-in agents across the entire suite",
+                "found": true,
+                "paragraphs": [
+                  99,
+                  99
+                ]
+              }
+            ],
+            "missing": [
+              "market share figures",
+              "which market",
+              "source of the share data",
+              "time window"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the market share now and before, in which market, and from what source?"
+        ]
+      },
+      {
+        "quote": "Copilot Pro+ subs for individual devs increased 77% quarter-over-quarter",
+        "paragraphs": [
+          103,
+          103
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Copilot Pro+",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Copilot Pro+ subs for individual devs increased 77% quarter-over-quarter",
+                "found": true,
+                "paragraphs": [
+                  103,
+                  103
+                ]
+              }
+            ],
+            "missing": [
+              "number of subscribers now",
+              "number in the prior quarter"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of this metric"
+            ]
+          }
+        ],
+        "questions": [
+          "How many Copilot Pro+ subscribers are there now, and how many were there last quarter?"
+        ]
+      },
+      {
+        "quote": "we have over 4.7 million paid Copilot subscribers, up 75% year-over-year",
+        "paragraphs": [
+          104,
+          104
+        ],
+        "type": "adoption",
+        "unit": "paid Copilot subscribers",
+        "subject": "GitHub Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "after a successful Copilot rollout to 30,000 of its developers",
+                "found": true,
+                "paragraphs": [
+                  105,
+                  105
+                ]
+              }
+            ],
+            "missing": [
+              "whether seats assigned by an employer are counted as subscribers",
+              "whether subscribers chose the product individually"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we have over 4.7 million paid Copilot subscribers, up 75% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  104,
+                  104
+                ]
+              },
+              {
+                "quote": "In coding, we are seeing strong growth across all paid GitHub Copilot.",
+                "found": true,
+                "paragraphs": [
+                  102,
+                  102
+                ]
+              }
+            ],
+            "missing": [
+              "which plans are counted",
+              "whether a subscriber is a person or a seat",
+              "how many subscribers are active"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the same plans were counted a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "Which plans are counted in the 4.7 million, and is a subscriber a person or a seat?",
+          "Were the same plans counted a year ago?"
+        ]
+      },
+      {
+        "quote": "after a successful Copilot rollout to 30,000 of its developers",
+        "paragraphs": [
+          105,
+          105
+        ],
+        "type": "adoption",
+        "unit": "developers",
+        "subject": "Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "after a successful Copilot rollout to 30,000 of its developers",
+                "found": true,
+                "paragraphs": [
+                  105,
+                  105
+                ]
+              }
+            ],
+            "missing": [
+              "whether developers opted in or were assigned the tool"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "after a successful Copilot rollout to 30,000 of its developers",
+                "found": true,
+                "paragraphs": [
+                  105,
+                  105
+                ]
+              }
+            ],
+            "missing": [
+              "how many of the developers use it",
+              "time window",
+              "how success was measured"
+            ]
+          }
+        ],
+        "questions": [
+          "How many of the 30,000 developers use Copilot regularly, and how was the rollout judged successful?"
+        ]
+      },
+      {
+        "quote": "we added a dozen new and updated Security Copilot agents",
+        "paragraphs": [
+          112,
+          112
+        ],
+        "type": "other",
+        "unit": "agents",
+        "subject": "Security Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we added a dozen new and updated Security Copilot agents",
+                "found": true,
+                "paragraphs": [
+                  112,
+                  112
+                ]
+              }
+            ],
+            "missing": [
+              "how many of the dozen are new and how many are updates to existing agents"
+            ]
+          }
+        ],
+        "questions": [
+          "Of the dozen agents, how many are new and how many are updates of existing ones?"
+        ]
+      },
+      {
+        "quote": "used Security Copilot agents to reduce manual triage time by 75%",
+        "paragraphs": [
+          113,
+          113
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Security Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "used Security Copilot agents to reduce manual triage time by 75%",
+                "found": true,
+                "paragraphs": [
+                  113,
+                  113
+                ]
+              }
+            ],
+            "missing": [
+              "baseline triage time",
+              "how the time was measured",
+              "measurement period",
+              "results from other customers"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the triage time before and after, how was it measured, and over what period?"
+        ]
+      },
+      {
+        "quote": "24 billion Copilot interactions were audited by Purview this quarter, up 9X year-over-year",
+        "paragraphs": [
+          116,
+          116
+        ],
+        "type": "adoption",
+        "unit": "Copilot interactions",
+        "subject": "Purview",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "24 billion Copilot interactions were audited by Purview this quarter, up 9X year-over-year",
+                "found": true,
+                "paragraphs": [
+                  116,
+                  116
+                ]
+              }
+            ],
+            "missing": [
+              "whether auditing is on by default",
+              "whether customers chose to enable it"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "24 billion Copilot interactions were audited by Purview this quarter, up 9X year-over-year",
+                "found": true,
+                "paragraphs": [
+                  116,
+                  116
+                ]
+              }
+            ],
+            "missing": [
+              "what counts as an interaction",
+              "which Copilot products are included",
+              "whether the growth comes from more interactions or wider audit coverage"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether audit coverage was the same a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "What counts as a Copilot interaction, and which Copilot products are included?",
+          "Did the set of products that Purview audits change over the year?"
+        ]
+      },
+      {
+        "quote": "Dragon Copilot is the leader in its category, helping over one hundred thousand medical providers automate their workflows",
+        "paragraphs": [
+          118,
+          118
+        ],
+        "type": "adoption",
+        "unit": "medical providers",
+        "subject": "Dragon Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether Dragon Copilot is a new product or a continuation of an earlier one"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Dragon Copilot is the leader in its category, helping over one hundred thousand medical providers automate their workflows",
+                "found": true,
+                "paragraphs": [
+                  118,
+                  118
+                ]
+              }
+            ],
+            "missing": [
+              "whether a provider is a clinician or an organization",
+              "whether providers are licensed or active",
+              "time window",
+              "what the category is and the source for leader"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of this metric"
+            ]
+          }
+        ],
+        "questions": [
+          "Is a medical provider an individual clinician or an organization, and how many are active in a month?",
+          "What is the category, and what source ranks Dragon Copilot first?"
+        ]
+      },
+      {
+        "quote": "we helped document 21 million patient encounters this quarter, up 3X year-over-year",
+        "paragraphs": [
+          120,
+          120
+        ],
+        "type": "adoption",
+        "unit": "patient encounters",
+        "subject": "Dragon Copilot",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we helped document 21 million patient encounters this quarter, up 3X year-over-year",
+                "found": true,
+                "paragraphs": [
+                  120,
+                  120
+                ]
+              }
+            ],
+            "missing": [
+              "which products are counted",
+              "what counts as a documented encounter"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the same products were counted a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products are counted in the 21 million encounters, and were the same products counted a year ago?"
+        ]
+      },
+      {
+        "quote": "our new SQL Server has over 2X the IaaS adoption of the previous version",
+        "paragraphs": [
+          124,
+          124
+        ],
+        "type": "adoption",
+        "unit": "X",
+        "subject": "SQL Server",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "our new SQL Server has over 2X the IaaS adoption of the previous version",
+                "found": true,
+                "paragraphs": [
+                  124,
+                  124
+                ]
+              }
+            ],
+            "missing": [
+              "how adoption is measured",
+              "whether both versions are compared at the same time after launch",
+              "absolute figures"
+            ]
+          }
+        ],
+        "questions": [
+          "How is IaaS adoption measured, and are the two versions compared at the same point after launch?"
+        ]
+      },
+      {
+        "quote": "we now have 1.6 million security customers",
+        "paragraphs": [
+          125,
+          125
+        ],
+        "type": "adoption",
+        "unit": "security customers",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we now have 1.6 million security customers",
+                "found": true,
+                "paragraphs": [
+                  125,
+                  125
+                ]
+              },
+              {
+                "quote": "including over a million who use four or more of our workloads",
+                "found": true,
+                "paragraphs": [
+                  125,
+                  125
+                ]
+              }
+            ],
+            "missing": [
+              "what makes an organization a security customer",
+              "whether the customers pay separately for security",
+              "what counts as a workload"
+            ]
+          }
+        ],
+        "questions": [
+          "What makes an organization a security customer, and does it include security features bundled with other products?"
+        ]
+      },
+      {
+        "quote": "One billion Windows 11 users, up over 45% year-over-year",
+        "paragraphs": [
+          126,
+          126
+        ],
+        "type": "adoption",
+        "unit": "users",
+        "subject": "Windows 11",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "a continued benefit from Windows 10 end of support",
+                "found": true,
+                "paragraphs": [
+                  161,
+                  161
+                ]
+              }
+            ],
+            "missing": [
+              "how many users came from new devices with Windows 11 preinstalled or from upgrades at end of support"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "One billion Windows 11 users, up over 45% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  126,
+                  126
+                ]
+              }
+            ],
+            "missing": [
+              "whether users are people or devices",
+              "the period in which a user must be active"
+            ]
+          }
+        ],
+        "questions": [
+          "Are the one billion users people or devices, and active over what period?"
+        ]
+      },
+      {
+        "quote": "we had share gains this quarter across Windows, Edge, and Bing",
+        "paragraphs": [
+          127,
+          127
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we had share gains this quarter across Windows, Edge, and Bing",
+                "found": true,
+                "paragraphs": [
+                  127,
+                  127
+                ]
+              }
+            ],
+            "missing": [
+              "share figures",
+              "which markets",
+              "source of the share data"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the share figures before and after, and what is the source?"
+        ]
+      },
+      {
+        "quote": "Double-digit member growth in LinkedIn, with 30% growth in paid video ads",
+        "paragraphs": [
+          128,
+          128
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "LinkedIn",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Double-digit member growth in LinkedIn, with 30% growth in paid video ads",
+                "found": true,
+                "paragraphs": [
+                  128,
+                  128
+                ]
+              }
+            ],
+            "missing": [
+              "the exact member growth rate",
+              "whether members are registered or active",
+              "whether the 30% is revenue or ad volume"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 30% growth in paid video ads a revenue figure or a count of ads?"
+        ]
+      },
+      {
+        "quote": "we saw record PC players, and paid streaming hours on Xbox",
+        "paragraphs": [
+          130,
+          130
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "Xbox",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we saw record PC players, and paid streaming hours on Xbox",
+                "found": true,
+                "paragraphs": [
+                  130,
+                  130
+                ]
+              }
+            ],
+            "missing": [
+              "the numbers",
+              "time window",
+              "what counts as a PC player"
+            ]
+          }
+        ],
+        "questions": [
+          "How many PC players and paid streaming hours were there, and over what period?"
+        ]
+      },
+      {
+        "quote": "revenue was $81.3 billion, up 17% and 15% in constant currency",
+        "paragraphs": [
+          136,
+          136
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "This quarter, revenue was $81.3 billion, up 17% and 15% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  136,
+                  136
+                ]
+              },
+              {
+                "quote": "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted.",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How much of the $81.3 billion does the company attribute to AI products?"
+        ]
+      },
+      {
+        "quote": "Gross margin dollars increased 16% and 14% in constant currency while operating income increased 21% and 19% in constant currency",
+        "paragraphs": [
+          136,
+          136
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Gross margin dollars increased 16% and 14% in constant currency while operating income increased 21% and 19% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  136,
+                  136
+                ]
+              },
+              {
+                "quote": "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted.",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": [
+              "gross margin and operating income in dollars"
+            ]
+          }
+        ],
+        "questions": [
+          "What were gross margin and operating income in dollars?"
+        ]
+      },
+      {
+        "quote": "Earnings per share was $4.14, an increase of 24 and 21% in constant currency, when adjusted for the impact from our investment in OpenAI",
+        "paragraphs": [
+          136,
+          136
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Earnings per share was $4.14, an increase of 24 and 21% in constant currency, when adjusted for the impact from our investment in OpenAI",
+                "found": true,
+                "paragraphs": [
+                  136,
+                  136
+                ]
+              },
+              {
+                "quote": "we recorded a gain which drove other income and expense to $10 billion in our GAAP results",
+                "found": true,
+                "paragraphs": [
+                  139,
+                  139
+                ]
+              }
+            ],
+            "missing": [
+              "earnings per share before the adjustment",
+              "size of the adjustment per share"
+            ]
+          }
+        ],
+        "questions": [
+          "What was earnings per share before the OpenAI adjustment, and how large is the adjustment per share?"
+        ]
+      },
+      {
+        "quote": "we recorded a gain which drove other income and expense to $10 billion in our GAAP results",
+        "paragraphs": [
+          139,
+          139
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we recorded a gain which drove other income and expense to $10 billion in our GAAP results",
+                "found": true,
+                "paragraphs": [
+                  139,
+                  139
+                ]
+              }
+            ],
+            "missing": [
+              "size of the gain itself",
+              "whether the gain is realized in cash"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Changed",
+            "tone": "stated",
+            "modelVerdict": "Changed",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we now record gains or losses based on our share of the change in their net assets on their balance sheet as opposed to our share of their operating profit or losses from their income statement",
+                "found": true,
+                "paragraphs": [
+                  139,
+                  139
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How large was the gain from the OpenAI investment, and what would other income and expense have been under the previous method?"
+        ]
+      },
+      {
+        "quote": "Company gross margin percentage was 68%, down slightly year-over-year",
+        "paragraphs": [
+          137,
+          137
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Company gross margin percentage was 68%, down slightly year-over-year",
+                "found": true,
+                "paragraphs": [
+                  137,
+                  137
+                ]
+              }
+            ],
+            "missing": [
+              "the year-ago percentage",
+              "how much of the change comes from AI infrastructure costs"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the gross margin percentage a year ago, and how many points of the change come from AI costs?"
+        ]
+      },
+      {
+        "quote": "Operating margins increased year-over-year to 47%, ahead of expectations",
+        "paragraphs": [
+          138,
+          138
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Operating margins increased year-over-year to 47%, ahead of expectations",
+                "found": true,
+                "paragraphs": [
+                  138,
+                  138
+                ]
+              }
+            ],
+            "missing": [
+              "the year-ago margin",
+              "the expectation it is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the operating margin a year ago, and which expectation is the comparison?"
+        ]
+      },
+      {
+        "quote": "Capital expenditures were $37.5 billion, and this quarter, roughly two thirds of our capex was on short-lived assets, primarily GPUs and CPUs",
+        "paragraphs": [
+          141,
+          141
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Capital expenditures were $37.5 billion, and this quarter, roughly two thirds of our capex was on short-lived assets, primarily GPUs and CPUs",
+                "found": true,
+                "paragraphs": [
+                  141,
+                  141
+                ]
+              },
+              {
+                "quote": "total finance leases were $6.7 billion",
+                "found": true,
+                "paragraphs": [
+                  142,
+                  142
+                ]
+              },
+              {
+                "quote": "cash paid for P, P, and E was $29.9 billion",
+                "found": true,
+                "paragraphs": [
+                  142,
+                  142
+                ]
+              }
+            ],
+            "missing": [
+              "the dollar amount spent on short-lived assets",
+              "the share of spending for AI workloads",
+              "the year-ago figure"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $37.5 billion was for AI capacity, and what was capital expenditure a year ago?"
+        ]
+      },
+      {
+        "quote": "Cash flow from operations was $35.8 billion, up 60% driven by strong cloud billings and collections",
+        "paragraphs": [
+          143,
+          143
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Cash flow from operations was $35.8 billion, up 60% driven by strong cloud billings and collections",
+                "found": true,
+                "paragraphs": [
+                  143,
+                  143
+                ]
+              },
+              {
+                "quote": "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted.",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How much of the increase came from large customer prepayments?"
+        ]
+      },
+      {
+        "quote": "free cash flow was $5.9 billion and decreased sequentially",
+        "paragraphs": [
+          143,
+          143
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "free cash flow was $5.9 billion and decreased sequentially",
+                "found": true,
+                "paragraphs": [
+                  143,
+                  143
+                ]
+              }
+            ],
+            "missing": [
+              "the prior quarter figure",
+              "the year-ago figure"
+            ]
+          }
+        ],
+        "questions": [
+          "What was free cash flow in the prior quarter and a year ago?"
+        ]
+      },
+      {
+        "quote": "we returned $12.7 billion to shareholders through dividends and share repurchases, an increase of 32% year-over-year",
+        "paragraphs": [
+          144,
+          144
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we returned $12.7 billion to shareholders through dividends and share repurchases, an increase of 32% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  144,
+                  144
+                ]
+              }
+            ],
+            "missing": [
+              "the split between dividends and repurchases"
+            ]
+          }
+        ],
+        "questions": [
+          "How does the $12.7 billion split between dividends and repurchases?"
+        ]
+      },
+      {
+        "quote": "Commercial bookings increased 230% and 228% in constant currency",
+        "paragraphs": [
+          146,
+          146
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Commercial bookings increased 230% and 228% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  146,
+                  146
+                ]
+              },
+              {
+                "quote": "driven by the previously announced large Azure commitment from OpenAI that reflects multi-year demand needs",
+                "found": true,
+                "paragraphs": [
+                  146,
+                  146
+                ]
+              }
+            ],
+            "missing": [
+              "bookings in dollars",
+              "size of the OpenAI and Anthropic commitments",
+              "growth without those two commitments"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier definition of commercial bookings"
+            ]
+          }
+        ],
+        "questions": [
+          "What was commercial bookings growth without the OpenAI and Anthropic commitments?"
+        ]
+      },
+      {
+        "quote": "Commercial remaining performance obligation, which continues to be reported net of reserves, increased to $625 billion and was up 110% year-over-year",
+        "paragraphs": [
+          147,
+          147
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Commercial remaining performance obligation, which continues to be reported net of reserves, increased to $625 billion and was up 110% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  147,
+                  147
+                ]
+              },
+              {
+                "quote": "with a weighted average duration of approximately two and a half years",
+                "found": true,
+                "paragraphs": [
+                  147,
+                  147
+                ]
+              },
+              {
+                "quote": "Roughly 25% will be recognized in revenue in the next 12 months, up 39% year-over-year",
+                "found": true,
+                "paragraphs": [
+                  147,
+                  147
+                ]
+              }
+            ],
+            "missing": [
+              "size of the reserves",
+              "how the reserves are determined"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Same",
+            "tone": "stated",
+            "modelVerdict": "Same",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "which continues to be reported net of reserves",
+                "found": true,
+                "paragraphs": [
+                  147,
+                  147
+                ]
+              }
+            ],
+            "missing": [
+              "whether the reserve method itself is unchanged"
+            ]
+          }
+        ],
+        "questions": [
+          "How large are the reserves netted against the $625 billion, and how are they set?"
+        ]
+      },
+      {
+        "quote": "Approximately 45% of our commercial RPO balance is from OpenAI",
+        "paragraphs": [
+          147,
+          147
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Approximately 45% of our commercial RPO balance is from OpenAI",
+                "found": true,
+                "paragraphs": [
+                  147,
+                  147
+                ]
+              },
+              {
+                "quote": "The significant remaining balance grew 28%",
+                "found": true,
+                "paragraphs": [
+                  147,
+                  147
+                ]
+              }
+            ],
+            "missing": [
+              "the period over which the OpenAI portion is recognized",
+              "conditions under which the commitment can change"
+            ]
+          }
+        ],
+        "questions": [
+          "Over what period will the OpenAI portion be recognized, and can the commitment be reduced or cancelled?"
+        ]
+      },
+      {
+        "quote": "Microsoft Cloud gross margin percentage was slightly better than expected at 67%",
+        "paragraphs": [
+          148,
+          148
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Microsoft Cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Microsoft Cloud gross margin percentage was slightly better than expected at 67%",
+                "found": true,
+                "paragraphs": [
+                  148,
+                  148
+                ]
+              }
+            ],
+            "missing": [
+              "the year-ago percentage",
+              "the expectation it is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Microsoft Cloud gross margin a year ago?"
+        ]
+      },
+      {
+        "quote": "Revenue from Productivity and Business Processes was $34.1 billion and grew 16% and 14% in constant currency",
+        "paragraphs": [
+          150,
+          150
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "Productivity and Business Processes",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Revenue from Productivity and Business Processes was $34.1 billion and grew 16% and 14% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  150,
+                  150
+                ]
+              },
+              {
+                "quote": "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted.",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the segment's contents were the same a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "Has the list of products in this segment changed since last year?"
+        ]
+      },
+      {
+        "quote": "M365 commercial cloud revenue increased 17% and 14% in constant currency",
+        "paragraphs": [
+          151,
+          151
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "M365 commercial cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "M365 commercial cloud revenue increased 17% and 14% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  151,
+                  151
+                ]
+              },
+              {
+                "quote": "increasing contribution from strong Copilot results",
+                "found": true,
+                "paragraphs": [
+                  151,
+                  151
+                ]
+              }
+            ],
+            "missing": [
+              "revenue in dollars",
+              "the amount contributed by Copilot"
+            ]
+          }
+        ],
+        "questions": [
+          "How many points of the 17% growth came from Copilot?"
+        ]
+      },
+      {
+        "quote": "paid M365 commercial seats grew 6% year-over-year to over 450 million",
+        "paragraphs": [
+          151,
+          151
+        ],
+        "type": "adoption",
+        "unit": "paid seats",
+        "subject": "M365 commercial",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "paid M365 commercial seats grew 6% year-over-year to over 450 million",
+                "found": true,
+                "paragraphs": [
+                  151,
+                  151
+                ]
+              }
+            ],
+            "missing": [
+              "how many seats are in active use",
+              "whether one person can hold more than one seat"
+            ]
+          }
+        ],
+        "questions": [
+          "How many of the 450 million paid seats are in active use?"
+        ]
+      },
+      {
+        "quote": "M365 commercial products revenue increased 13% and 10% in constant currency",
+        "paragraphs": [
+          152,
+          152
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "M365 commercial products",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "M365 commercial products revenue increased 13% and 10% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  152,
+                  152
+                ]
+              }
+            ],
+            "missing": [
+              "revenue in dollars"
+            ]
+          }
+        ],
+        "questions": [
+          "What was M365 commercial products revenue in dollars?"
+        ]
+      },
+      {
+        "quote": "M365 consumer cloud revenue increased 29% and 27% in constant currency",
+        "paragraphs": [
+          153,
+          153
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "M365 consumer cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "M365 consumer cloud revenue increased 29% and 27% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  153,
+                  153
+                ]
+              },
+              {
+                "quote": "M365 consumer subscriptions grew 6%",
+                "found": true,
+                "paragraphs": [
+                  153,
+                  153
+                ]
+              }
+            ],
+            "missing": [
+              "revenue in dollars",
+              "number of subscriptions",
+              "what drove the ARPU growth"
+            ]
+          }
+        ],
+        "questions": [
+          "What drove the ARPU growth: price changes, plan mix, or something else?"
+        ]
+      },
+      {
+        "quote": "LinkedIn revenue increased 11% and 10% in constant currency",
+        "paragraphs": [
+          153,
+          153
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "LinkedIn",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "LinkedIn revenue increased 11% and 10% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  153,
+                  153
+                ]
+              }
+            ],
+            "missing": [
+              "revenue in dollars"
+            ]
+          }
+        ],
+        "questions": [
+          "What was LinkedIn revenue in dollars?"
+        ]
+      },
+      {
+        "quote": "Dynamics 365 revenue increased 19% and 17% in constant currency",
+        "paragraphs": [
+          154,
+          154
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Dynamics 365",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Dynamics 365 revenue increased 19% and 17% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  154,
+                  154
+                ]
+              }
+            ],
+            "missing": [
+              "revenue in dollars"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Dynamics 365 revenue in dollars?"
+        ]
+      },
+      {
+        "quote": "Revenue was $32.9 billion and grew 29% and 28% in constant currency",
+        "paragraphs": [
+          156,
+          156
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "Intelligent Cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Revenue was $32.9 billion and grew 29% and 28% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  156,
+                  156
+                ]
+              },
+              {
+                "quote": "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted.",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How much of Intelligent Cloud revenue comes from AI services?"
+        ]
+      },
+      {
+        "quote": "In Azure and other cloud services, revenue grew 39% and 38% in constant currency",
+        "paragraphs": [
+          157,
+          157
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Azure and other cloud services",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Azure and other cloud services, revenue grew 39% and 38% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  157,
+                  157
+                ]
+              }
+            ],
+            "missing": [
+              "revenue in dollars",
+              "what other cloud services includes",
+              "how many points of growth come from AI services"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "whether the same services were included a year ago"
+            ]
+          }
+        ],
+        "questions": [
+          "What is Azure revenue in dollars, and how many points of the 39% growth come from AI services?"
+        ]
+      },
+      {
+        "quote": "In our on-premises server business, revenue increased 2% and 1% in constant currency",
+        "paragraphs": [
+          158,
+          158
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "on-premises server business",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In our on-premises server business, revenue increased 2% and 1% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  158,
+                  158
+                ]
+              }
+            ],
+            "missing": [
+              "revenue in dollars"
+            ]
+          }
+        ],
+        "questions": [
+          "What was on-premises server revenue in dollars?"
+        ]
+      },
+      {
+        "quote": "Revenue was $14.3 billion and declined 3%",
+        "paragraphs": [
+          160,
+          160
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "More Personal Computing",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Revenue was $14.3 billion and declined 3%",
+                "found": true,
+                "paragraphs": [
+                  160,
+                  160
+                ]
+              },
+              {
+                "quote": "All growth comparisons we make on the call today relate to the corresponding period of last year unless otherwise noted.",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Has the list of products in this segment changed since last year?"
+        ]
+      },
+      {
+        "quote": "Windows OEM grew 5%",
+        "paragraphs": [
+          161,
+          161
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Windows OEM",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Windows OEM grew 5% with strong execution as well as a continued benefit from Windows 10 end of support",
+                "found": true,
+                "paragraphs": [
+                  161,
+                  161
+                ]
+              }
+            ],
+            "missing": [
+              "revenue in dollars",
+              "how much of the growth came from purchasing ahead of memory price increases"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the 5% growth came from purchases pulled forward ahead of memory price increases?"
+        ]
+      },
+      {
+        "quote": "Search and news advertising revenue ex-TAC increased 10% and 9% in constant currency",
+        "paragraphs": [
+          162,
+          162
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Search and news advertising",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Search and news advertising revenue ex-TAC increased 10% and 9% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  162,
+                  162
+                ]
+              }
+            ],
+            "missing": [
+              "revenue in dollars",
+              "size of the third-party partnership contribution"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the growth came from third-party partnerships?"
+        ]
+      },
+      {
+        "quote": "in Gaming, revenue decreased 9% and 10% in constant currency",
+        "paragraphs": [
+          163,
+          163
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Gaming",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "in Gaming, revenue decreased 9% and 10% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  163,
+                  163
+                ]
+              }
+            ],
+            "missing": [
+              "revenue in dollars",
+              "size of the impairment charges"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Gaming revenue in dollars, and how large were the impairment charges?"
+        ]
+      },
+      {
+        "quote": "We expect revenue of $80.65 to $81.75 billion or growth of 15% to %17",
+        "paragraphs": [
+          167,
+          167
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We expect revenue of $80.65 to $81.75 billion or growth of 15% to %17",
+                "found": true,
+                "paragraphs": [
+                  167,
+                  167
+                ]
+              },
+              {
+                "quote": "Now, moving to our Q3 outlook, which unless specifically noted otherwise, is on a US dollar basis.",
+                "found": true,
+                "paragraphs": [
+                  165,
+                  165
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How much of the expected revenue depends on capacity that is not yet online?"
+        ]
+      },
+      {
+        "quote": "Microsoft Cloud gross margin percentage should be roughly 65%",
+        "paragraphs": [
+          172,
+          172
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Microsoft Cloud",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Microsoft Cloud gross margin percentage should be roughly 65%, down year-over-year driven by continued investments in AI",
+                "found": true,
+                "paragraphs": [
+                  172,
+                  172
+                ]
+              }
+            ],
+            "missing": [
+              "the year-ago percentage"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the Microsoft Cloud gross margin percentage in the year-ago quarter?"
+        ]
+      },
+      {
+        "quote": "In Azure, we expect Q3 revenue growth to be between 37% and 38% in constant currency",
+        "paragraphs": [
+          181,
+          181
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Azure",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Azure, we expect Q3 revenue growth to be between 37% and 38% in constant currency",
+                "found": true,
+                "paragraphs": [
+                  181,
+                  181
+                ]
+              }
+            ],
+            "missing": [
+              "revenue base in dollars",
+              "how much capacity is assumed to come online"
+            ]
+          }
+        ],
+        "questions": [
+          "What Azure revenue base is the 37% to 38% growth applied to?"
+        ]
+      },
+      {
+        "quote": "we now expect FY26 operating margins to be up slightly",
+        "paragraphs": [
+          189,
+          189
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we now expect FY26 operating margins to be up slightly",
+                "found": true,
+                "paragraphs": [
+                  189,
+                  189
+                ]
+              }
+            ],
+            "missing": [
+              "the prior-year margin",
+              "the size of the expected change"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the prior-year operating margin, and how many points is up slightly?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 186,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:15.921Z",
+      "inputSha256": "e9f41395eb767ac5064c72c8e9142ca666b4c0bbb616fdc0db8f2d137f968d0d",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

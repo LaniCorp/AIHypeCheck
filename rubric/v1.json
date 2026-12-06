@@ -1,0 +1,204 @@
+{
+  "version": "1",
+  "cannotVerify": "Can't verify",
+  "note": "Apply only the tests relevant to a claim. Any test can return \"Can't verify\". Verdicts describe definitions and verifiability, never intent.",
+  "tones": {
+    "stated": "The text states it",
+    "partial": "The text states part of it",
+    "absent": "The text does not state it",
+    "unverified": "Can't be checked from the text"
+  },
+  "tests": [
+    {
+      "id": 1,
+      "key": "chosen_or_default",
+      "name": "Chosen or default?",
+      "question": "Did people opt in, or is it on by default, bundled, or impossible to turn off?",
+      "appliesTo": [
+        "adoption"
+      ],
+      "verdicts": [
+        {
+          "label": "Chosen",
+          "tone": "stated"
+        },
+        {
+          "label": "Default",
+          "tone": "stated"
+        },
+        {
+          "label": "Unclear",
+          "tone": "partial"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "key": "new_or_renamed",
+      "name": "New, or a new name?",
+      "question": "Is it a new capability, or a renamed or rebundled product, or a new front door to an existing one?",
+      "appliesTo": [
+        "adoption",
+        "performance",
+        "financial",
+        "other"
+      ],
+      "verdicts": [
+        {
+          "label": "New",
+          "tone": "stated"
+        },
+        {
+          "label": "Renamed",
+          "tone": "stated"
+        },
+        {
+          "label": "Unclear",
+          "tone": "partial"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "key": "whats_counted",
+      "name": "What's counted?",
+      "question": "For adoption numbers: seats or people? Paying or using? Chosen or default? Cumulative or current? Over what time window? For growth figures, what's the base?",
+      "appliesTo": [
+        "adoption",
+        "financial"
+      ],
+      "verdicts": [
+        {
+          "label": "Defined",
+          "tone": "stated"
+        },
+        {
+          "label": "Partly defined",
+          "tone": "partial"
+        },
+        {
+          "label": "Undefined",
+          "tone": "absent"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": "same_definition",
+      "name": "Same definition as before?",
+      "question": "Did the metric's scope change, for example because products merged or were bundled? This needs earlier statements; without them, return \"Can't verify\".",
+      "appliesTo": [
+        "adoption",
+        "financial"
+      ],
+      "verdicts": [
+        {
+          "label": "Same",
+          "tone": "stated"
+        },
+        {
+          "label": "Changed",
+          "tone": "stated"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "key": "can_it_be_rerun",
+      "name": "Can it be rerun?",
+      "question": "For performance claims: is there a config, is there code, and are the unfavorable results published too?",
+      "appliesTo": [
+        "performance"
+      ],
+      "verdicts": [
+        {
+          "label": "Reproducible",
+          "tone": "stated"
+        },
+        {
+          "label": "Partly",
+          "tone": "partial"
+        },
+        {
+          "label": "Not reproducible",
+          "tone": "absent"
+        }
+      ]
+    }
+  ],
+  "rating": {
+    "note": "The AI Claim Rating, 0 to 100: how much of what a reader needs to check an announcement's AI numbers is in the text. Each test result on a claim labelled as about AI earns points by its tone; results that are \"Can't verify\" are left out. A claim's score is the average of its results, and the rating is the average of the claims, times 100. It says nothing about whether a number is true.",
+    "points": {
+      "stated": 1,
+      "partial": 0.5,
+      "absent": 0
+    },
+    "bands": [
+      {
+        "min": 67,
+        "label": "Mostly defined",
+        "tone": "stated"
+      },
+      {
+        "min": 34,
+        "label": "Mixed",
+        "tone": "partial"
+      },
+      {
+        "min": 0,
+        "label": "Mostly undefined",
+        "tone": "absent"
+      }
+    ]
+  },
+  "neutral": {
+    "note": "Words a claim review never prints in model-written fields. A trailing * matches any ending. Verbatim quotes from the source text are exempt.",
+    "denyList": [
+      "mislead*",
+      "deceiv*",
+      "decept*",
+      "lying",
+      "liar*",
+      "lie",
+      "lies",
+      "lied",
+      "dishonest*",
+      "fraud*",
+      "scam*",
+      "manipulat*",
+      "disingenuous*",
+      "cherry-pick*",
+      "cherrypick*",
+      "bogus",
+      "fake*",
+      "sham",
+      "trick*",
+      "conceal*",
+      "obfuscat*",
+      "cover-up",
+      "coverup",
+      "hiding",
+      "hides",
+      "weasel*",
+      "hype",
+      "hyped",
+      "hyping",
+      "spin",
+      "spinning",
+      "false",
+      "falsely",
+      "untrue",
+      "inflated",
+      "inflating",
+      "inflates",
+      "exaggerat*",
+      "dodg*",
+      "shady",
+      "sneak*",
+      "bait*",
+      "gaslight*"
+    ],
+    "fallbackMissing": "A detail a reader would need is not stated.",
+    "fallbackQuestion": "How is this figure defined, and what exactly does it count?"
+  }
+}

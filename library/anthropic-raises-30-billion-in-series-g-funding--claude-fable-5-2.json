@@ -1,0 +1,1794 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "anthropic-raises-30-billion-in-series-g-funding--claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "We have raised $30 billion in Series G funding",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Anthropic",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "We have raised $30 billion in Series G funding",
+              "This round also includes a portion of the previously announced investments from Microsoft and NVIDIA."
+            ],
+            "missing": [
+              "how much of the $30 billion is the previously announced Microsoft and NVIDIA investment",
+              "whether the amount is received or committed"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements about the Microsoft and NVIDIA investments"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $30 billion is the previously announced Microsoft and NVIDIA investment, and how much is new money?",
+          "Has the full $30 billion been received, or is part of it committed for later?"
+        ]
+      },
+      {
+        "quote": "valuing Anthropic at $380 billion post-money",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Anthropic",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "valuing Anthropic at $380 billion post-money"
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier valuation statements"
+            ]
+          }
+        ],
+        "questions": [
+          "Does the $380 billion post-money figure include the full previously announced Microsoft and NVIDIA investments or only the portion in this round?"
+        ]
+      },
+      {
+        "quote": "made Anthropic the market leader in enterprise AI and coding",
+        "type": "other",
+        "unit": "",
+        "subject": "Anthropic",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "made Anthropic the market leader in enterprise AI and coding"
+            ],
+            "missing": [
+              "the measure of market leadership (revenue, customers, usage)",
+              "the source of the ranking",
+              "the companies compared",
+              "the date of the measurement"
+            ]
+          }
+        ],
+        "questions": [
+          "By what measure, and according to which source, is Anthropic the market leader in enterprise AI and coding?"
+        ]
+      },
+      {
+        "quote": "It has been less than three years since Anthropic earned its first dollar in revenue",
+        "type": "financial",
+        "unit": "years",
+        "subject": "Anthropic",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "It has been less than three years since Anthropic earned its first dollar in revenue"
+            ],
+            "missing": [
+              "the date of the first revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "In which month did Anthropic record its first revenue?"
+        ]
+      },
+      {
+        "quote": "our run-rate revenue is $14 billion",
+        "type": "financial",
+        "unit": "$ run-rate revenue",
+        "subject": "Anthropic",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Today, our run-rate revenue is $14 billion"
+            ],
+            "missing": [
+              "how run-rate revenue is calculated",
+              "the period that is annualized",
+              "the exact date of the figure",
+              "whether the figure is gross or net of partner revenue shares"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of run-rate revenue and how it was calculated then"
+            ]
+          }
+        ],
+        "questions": [
+          "How is run-rate revenue calculated: which period is annualized, and as of what date?",
+          "Is the $14 billion counted before or after revenue shared with cloud partners?"
+        ]
+      },
+      {
+        "quote": "this figure growing over 10x annually in each of those past three years",
+        "type": "financial",
+        "unit": "x annually",
+        "subject": "Anthropic",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Today, our run-rate revenue is $14 billion, with this figure growing over 10x annually in each of those past three years",
+              "It has been less than three years since Anthropic earned its first dollar in revenue"
+            ],
+            "missing": [
+              "the run-rate revenue at the start and end of each year",
+              "the dates that bound each of the three years",
+              "how three full years of growth are counted when revenue began less than three years ago"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of run-rate revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the run-rate revenue at the start and end of each of the three years?",
+          "Which dates bound each of the three years, given that first revenue was less than three years ago?"
+        ]
+      },
+      {
+        "quote": "The number of customers spending over $100,000 annually on Claude (as represented by run-rate revenue) has grown 7x in the past year",
+        "type": "adoption",
+        "unit": "x",
+        "subject": "Claude",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "The number of customers spending over $100,000 annually on Claude (as represented by run-rate revenue) has grown 7x in the past year"
+            ],
+            "missing": [
+              "the number of such customers a year ago (base for the 7x figure)",
+              "the number of such customers today",
+              "how run-rate revenue per customer is calculated",
+              "whether a customer is an organization or an account"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of this customer count"
+            ]
+          }
+        ],
+        "questions": [
+          "How many customers were above $100,000 in run-rate revenue a year ago, and how many are today?",
+          "Is a customer counted as one organization or as one account?"
+        ]
+      },
+      {
+        "quote": "a dozen customers spent over $1 million with us on an annualized basis. Today that number exceeds 500",
+        "type": "adoption",
+        "unit": "customers",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Two years ago, a dozen customers spent over $1 million with us on an annualized basis. Today that number exceeds 500"
+            ],
+            "missing": [
+              "how spending is annualized",
+              "the exact dates of the two counts",
+              "whether a customer is an organization or an account"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "the earlier statement of the count from two years ago"
+            ]
+          }
+        ],
+        "questions": [
+          "How is a customer's spending annualized for the $1 million threshold: from one month, one quarter, or another period?",
+          "Is the same method used for the count two years ago and the count today?"
+        ]
+      },
+      {
+        "quote": "Eight of the Fortune 10 are now Claude customers",
+        "type": "adoption",
+        "unit": "of the Fortune 10",
+        "subject": "Claude",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Eight of the Fortune 10 are now Claude customers"
+            ],
+            "missing": [
+              "what counts as a customer (paying, minimum spend, direct or through a cloud platform)",
+              "which year's Fortune list is used",
+              "the scale of use inside each company"
+            ]
+          }
+        ],
+        "questions": [
+          "What qualifies a company as a Claude customer here: any paid account, or a company-wide contract?",
+          "Do the eight include companies that reach Claude only through a cloud platform?"
+        ]
+      },
+      {
+        "quote": "Claude Code’s run-rate revenue has grown to over $2.5 billion",
+        "type": "financial",
+        "unit": "$ run-rate revenue",
+        "subject": "Claude Code",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "Claude Code was made available to the general public in May 2025."
+            ],
+            "missing": [
+              "whether Claude Code revenue includes subscription plans that also cover other Claude products"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Today, Claude Code’s run-rate revenue has grown to over $2.5 billion"
+            ],
+            "missing": [
+              "how run-rate revenue is calculated",
+              "how subscription and API revenue are attributed to Claude Code",
+              "the exact date of the figure"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of Claude Code revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "Which revenue is attributed to Claude Code: how are subscriptions that cover several Claude products split?",
+          "Which period is annualized to reach the $2.5 billion run-rate?"
+        ]
+      },
+      {
+        "quote": "this figure has more than doubled since the beginning of 2026",
+        "type": "financial",
+        "unit": "",
+        "subject": "Claude Code",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Today, Claude Code’s run-rate revenue has grown to over $2.5 billion; this figure has more than doubled since the beginning of 2026"
+            ],
+            "missing": [
+              "the run-rate revenue at the beginning of 2026",
+              "the end date of the comparison",
+              "whether the same attribution method applies at both dates"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of Claude Code revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Claude Code's run-rate revenue at the beginning of 2026, calculated the same way as the $2.5 billion?"
+        ]
+      },
+      {
+        "quote": "The number of weekly active Claude Code users has also doubled since January 1",
+        "type": "adoption",
+        "unit": "weekly active users",
+        "subject": "Claude Code",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "The number of weekly active Claude Code users has also doubled since January 1"
+            ],
+            "missing": [
+              "the number of weekly active users on January 1",
+              "the number today",
+              "what action makes a user active",
+              "whether users are people, accounts or seats",
+              "the end date of the comparison"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of weekly active users"
+            ]
+          }
+        ],
+        "questions": [
+          "How many weekly active Claude Code users were there on January 1, and how many are there now?",
+          "What does a user have to do in a week to count as active, and is a user a person or an account?"
+        ]
+      },
+      {
+        "quote": "4% of all GitHub public commits worldwide were being authored by Claude Code—double the percentage from just one month prior",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Claude Code",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "A recent analysis estimated that 4% of all GitHub public commits worldwide were being authored by Claude Code—double the percentage from just one month prior"
+            ],
+            "missing": [
+              "who did the analysis",
+              "how a commit is attributed to Claude Code",
+              "the dates the two percentages cover",
+              "the size of the sample"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "A recent analysis estimated that 4% of all GitHub public commits worldwide were being authored by Claude Code"
+            ],
+            "missing": [
+              "the name or link of the analysis",
+              "the method and data",
+              "the margin of error of the estimate"
+            ]
+          }
+        ],
+        "questions": [
+          "Which analysis is this, and where is it published?",
+          "How does the analysis decide that a commit was authored by Claude Code, and over which dates?"
+        ]
+      },
+      {
+        "quote": "Business subscriptions to Claude Code have quadrupled since the start of 2026",
+        "type": "adoption",
+        "unit": "",
+        "subject": "Claude Code",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Business subscriptions to Claude Code have quadrupled since the start of 2026"
+            ],
+            "missing": [
+              "the number of business subscriptions at the start of 2026",
+              "the number today",
+              "whether a subscription is a seat or an organization",
+              "which plans count as business subscriptions",
+              "the end date of the comparison"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of business subscriptions"
+            ]
+          }
+        ],
+        "questions": [
+          "How many business subscriptions to Claude Code were there at the start of 2026, and how many now?",
+          "Is a business subscription one seat or one organization, and which plans are included?"
+        ]
+      },
+      {
+        "quote": "enterprise use has grown to represent over half of all Claude Code revenue",
+        "type": "financial",
+        "unit": "",
+        "subject": "Claude Code",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "enterprise use has grown to represent over half of all Claude Code revenue"
+            ],
+            "missing": [
+              "what counts as enterprise use",
+              "the period the share covers",
+              "the earlier share it grew from"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the enterprise share"
+            ]
+          }
+        ],
+        "questions": [
+          "Which customers or plans count as enterprise use, and over what period is the share measured?"
+        ]
+      },
+      {
+        "quote": "we launched more than thirty products and features",
+        "type": "other",
+        "unit": "products and features",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "In January alone, we launched more than thirty products and features, including Cowork, which brings Claude Code’s powerful engineering capabilities to a broader scope of knowledge work tasks"
+            ],
+            "missing": [
+              "the list of the launches",
+              "how many are new products and how many are features of existing products"
+            ]
+          }
+        ],
+        "questions": [
+          "Which launches make up the more than thirty, and how many of them are new products as opposed to features of existing ones?"
+        ]
+      },
+      {
+        "quote": "Cowork includes eleven open-source plugins",
+        "type": "other",
+        "unit": "open-source plugins",
+        "subject": "Cowork",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "Cowork, which brings Claude Code’s powerful engineering capabilities to a broader scope of knowledge work tasks"
+            ],
+            "missing": [
+              "what Cowork adds beyond Claude Code's existing capabilities"
+            ]
+          }
+        ],
+        "questions": [
+          "Where are the eleven plugins published, and under which licence?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 is the world’s leading model on GDPval-AA",
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "Our newest model—Opus 4.6, launched last week"
+            ],
+            "missing": []
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Opus 4.6 is the world’s leading model on GDPval-AA",
+              "which measures performance on economically valuable knowledge work tasks in finance, legal, and other domains"
+            ],
+            "missing": [
+              "the score",
+              "the models it was compared with and their scores",
+              "who ran the evaluation",
+              "the configuration used",
+              "code or a link to the results",
+              "results on other benchmarks"
+            ]
+          }
+        ],
+        "questions": [
+          "What did Opus 4.6 score on GDPval-AA, what did the next models score, and who ran the evaluation?",
+          "Where are the configuration and the full results published?"
+        ]
+      },
+      {
+        "quote": "Claude remains the only frontier AI model available to customers on all three of the world's largest cloud platforms",
+        "type": "other",
+        "unit": "",
+        "subject": "Claude",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Claude remains the only frontier AI model available to customers on all three of the world's largest cloud platforms: Amazon Web Services (Bedrock), Google Cloud (Vertex AI), and Microsoft Azure (Foundry)"
+            ],
+            "missing": [
+              "which models count as frontier AI models",
+              "the measure by which the three platforms are the largest",
+              "the date of the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "Which models does the comparison treat as frontier AI models?"
+        ]
+      },
+      {
+        "quote": "This diversity of platforms translates to better performance and greater resilience",
+        "type": "performance",
+        "unit": "",
+        "subject": "Claude",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "This diversity of platforms translates to better performance and greater resilience for the enterprise customers that depend on Claude for critical work"
+            ],
+            "missing": [
+              "what better performance is compared with",
+              "the performance measure",
+              "any measurement, configuration or data"
+            ]
+          }
+        ],
+        "questions": [
+          "Better performance and greater resilience compared with what, and measured how?"
+        ]
+      },
+      {
+        "quote": "Anthropic is the clear category leader in enterprise AI",
+        "type": "other",
+        "unit": "",
+        "subject": "Anthropic",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "Anthropic is the clear category leader in enterprise AI"
+            ],
+            "missing": [
+              "the measure of category leadership",
+              "the source of the ranking",
+              "the companies compared"
+            ]
+          }
+        ],
+        "questions": [
+          "On what measure does GIC base the statement that Anthropic is the category leader in enterprise AI?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "Anthropic",
+      "product": "Series G funding",
+      "kind": "Press release",
+      "publishedAt": "2026-02-12",
+      "paragraphCount": 14,
+      "title": "Anthropic raises 30 billion in Series G funding",
+      "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+      "capturedAt": "2026-12-05",
+      "sha256": "d935e214e33e35d7946a7294fc7da71fe236283694743568bdf274a3815ef497",
+      "chars": 5809
+    },
+    "claims": [
+      {
+        "quote": "We have raised $30 billion in Series G funding",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Anthropic",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We have raised $30 billion in Series G funding",
+                "found": true,
+                "paragraphs": [
+                  2,
+                  2
+                ]
+              },
+              {
+                "quote": "This round also includes a portion of the previously announced investments from Microsoft and NVIDIA.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "how much of the $30 billion is the previously announced Microsoft and NVIDIA investment",
+              "whether the amount is received or committed"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements about the Microsoft and NVIDIA investments"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $30 billion is the previously announced Microsoft and NVIDIA investment, and how much is new money?",
+          "Has the full $30 billion been received, or is part of it committed for later?"
+        ]
+      },
+      {
+        "quote": "valuing Anthropic at $380 billion post-money",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Anthropic",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "valuing Anthropic at $380 billion post-money",
+                "found": true,
+                "paragraphs": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier valuation statements"
+            ]
+          }
+        ],
+        "questions": [
+          "Does the $380 billion post-money figure include the full previously announced Microsoft and NVIDIA investments or only the portion in this round?"
+        ]
+      },
+      {
+        "quote": "made Anthropic the market leader in enterprise AI and coding",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Anthropic",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "made Anthropic the market leader in enterprise AI and coding",
+                "found": true,
+                "paragraphs": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "missing": [
+              "the measure of market leadership (revenue, customers, usage)",
+              "the source of the ranking",
+              "the companies compared",
+              "the date of the measurement"
+            ]
+          }
+        ],
+        "questions": [
+          "By what measure, and according to which source, is Anthropic the market leader in enterprise AI and coding?"
+        ]
+      },
+      {
+        "quote": "It has been less than three years since Anthropic earned its first dollar in revenue",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "financial",
+        "unit": "years",
+        "subject": "Anthropic",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "It has been less than three years since Anthropic earned its first dollar in revenue",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": [
+              "the date of the first revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "In which month did Anthropic record its first revenue?"
+        ]
+      },
+      {
+        "quote": "our run-rate revenue is $14 billion",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "financial",
+        "unit": "$ run-rate revenue",
+        "subject": "Anthropic",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Today, our run-rate revenue is $14 billion",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": [
+              "how run-rate revenue is calculated",
+              "the period that is annualized",
+              "the exact date of the figure",
+              "whether the figure is gross or net of partner revenue shares"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of run-rate revenue and how it was calculated then"
+            ]
+          }
+        ],
+        "questions": [
+          "How is run-rate revenue calculated: which period is annualized, and as of what date?",
+          "Is the $14 billion counted before or after revenue shared with cloud partners?"
+        ]
+      },
+      {
+        "quote": "this figure growing over 10x annually in each of those past three years",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "financial",
+        "unit": "x annually",
+        "subject": "Anthropic",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Today, our run-rate revenue is $14 billion, with this figure growing over 10x annually in each of those past three years",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              },
+              {
+                "quote": "It has been less than three years since Anthropic earned its first dollar in revenue",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": [
+              "the run-rate revenue at the start and end of each year",
+              "the dates that bound each of the three years",
+              "how three full years of growth are counted when revenue began less than three years ago"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of run-rate revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the run-rate revenue at the start and end of each of the three years?",
+          "Which dates bound each of the three years, given that first revenue was less than three years ago?"
+        ]
+      },
+      {
+        "quote": "The number of customers spending over $100,000 annually on Claude (as represented by run-rate revenue) has grown 7x in the past year",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "adoption",
+        "unit": "x",
+        "subject": "Claude",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The number of customers spending over $100,000 annually on Claude (as represented by run-rate revenue) has grown 7x in the past year",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "the number of such customers a year ago (base for the 7x figure)",
+              "the number of such customers today",
+              "how run-rate revenue per customer is calculated",
+              "whether a customer is an organization or an account"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of this customer count"
+            ]
+          }
+        ],
+        "questions": [
+          "How many customers were above $100,000 in run-rate revenue a year ago, and how many are today?",
+          "Is a customer counted as one organization or as one account?"
+        ]
+      },
+      {
+        "quote": "a dozen customers spent over $1 million with us on an annualized basis. Today that number exceeds 500",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "adoption",
+        "unit": "customers",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Two years ago, a dozen customers spent over $1 million with us on an annualized basis. Today that number exceeds 500",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "how spending is annualized",
+              "the exact dates of the two counts",
+              "whether a customer is an organization or an account"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "the earlier statement of the count from two years ago"
+            ]
+          }
+        ],
+        "questions": [
+          "How is a customer's spending annualized for the $1 million threshold: from one month, one quarter, or another period?",
+          "Is the same method used for the count two years ago and the count today?"
+        ]
+      },
+      {
+        "quote": "Eight of the Fortune 10 are now Claude customers",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "adoption",
+        "unit": "of the Fortune 10",
+        "subject": "Claude",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Eight of the Fortune 10 are now Claude customers",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "what counts as a customer (paying, minimum spend, direct or through a cloud platform)",
+              "which year's Fortune list is used",
+              "the scale of use inside each company"
+            ]
+          }
+        ],
+        "questions": [
+          "What qualifies a company as a Claude customer here: any paid account, or a company-wide contract?",
+          "Do the eight include companies that reach Claude only through a cloud platform?"
+        ]
+      },
+      {
+        "quote": "Claude Code’s run-rate revenue has grown to over $2.5 billion",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "$ run-rate revenue",
+        "subject": "Claude Code",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Claude Code was made available to the general public in May 2025.",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "whether Claude Code revenue includes subscription plans that also cover other Claude products"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Today, Claude Code’s run-rate revenue has grown to over $2.5 billion",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "how run-rate revenue is calculated",
+              "how subscription and API revenue are attributed to Claude Code",
+              "the exact date of the figure"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of Claude Code revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "Which revenue is attributed to Claude Code: how are subscriptions that cover several Claude products split?",
+          "Which period is annualized to reach the $2.5 billion run-rate?"
+        ]
+      },
+      {
+        "quote": "this figure has more than doubled since the beginning of 2026",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "Claude Code",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Today, Claude Code’s run-rate revenue has grown to over $2.5 billion; this figure has more than doubled since the beginning of 2026",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "the run-rate revenue at the beginning of 2026",
+              "the end date of the comparison",
+              "whether the same attribution method applies at both dates"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of Claude Code revenue"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Claude Code's run-rate revenue at the beginning of 2026, calculated the same way as the $2.5 billion?"
+        ]
+      },
+      {
+        "quote": "The number of weekly active Claude Code users has also doubled since January 1",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "adoption",
+        "unit": "weekly active users",
+        "subject": "Claude Code",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The number of weekly active Claude Code users has also doubled since January 1",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "the number of weekly active users on January 1",
+              "the number today",
+              "what action makes a user active",
+              "whether users are people, accounts or seats",
+              "the end date of the comparison"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of weekly active users"
+            ]
+          }
+        ],
+        "questions": [
+          "How many weekly active Claude Code users were there on January 1, and how many are there now?",
+          "What does a user have to do in a week to count as active, and is a user a person or an account?"
+        ]
+      },
+      {
+        "quote": "4% of all GitHub public commits worldwide were being authored by Claude Code—double the percentage from just one month prior",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Claude Code",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "A recent analysis estimated that 4% of all GitHub public commits worldwide were being authored by Claude Code—double the percentage from just one month prior",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "who did the analysis",
+              "how a commit is attributed to Claude Code",
+              "the dates the two percentages cover",
+              "the size of the sample"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "A recent analysis estimated that 4% of all GitHub public commits worldwide were being authored by Claude Code",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "the name or link of the analysis",
+              "the method and data",
+              "the margin of error of the estimate"
+            ]
+          }
+        ],
+        "questions": [
+          "Which analysis is this, and where is it published?",
+          "How does the analysis decide that a commit was authored by Claude Code, and over which dates?"
+        ]
+      },
+      {
+        "quote": "Business subscriptions to Claude Code have quadrupled since the start of 2026",
+        "paragraphs": [
+          8,
+          8
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "Claude Code",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Business subscriptions to Claude Code have quadrupled since the start of 2026",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": [
+              "the number of business subscriptions at the start of 2026",
+              "the number today",
+              "whether a subscription is a seat or an organization",
+              "which plans count as business subscriptions",
+              "the end date of the comparison"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of business subscriptions"
+            ]
+          }
+        ],
+        "questions": [
+          "How many business subscriptions to Claude Code were there at the start of 2026, and how many now?",
+          "Is a business subscription one seat or one organization, and which plans are included?"
+        ]
+      },
+      {
+        "quote": "enterprise use has grown to represent over half of all Claude Code revenue",
+        "paragraphs": [
+          8,
+          8
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "Claude Code",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "enterprise use has grown to represent over half of all Claude Code revenue",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": [
+              "what counts as enterprise use",
+              "the period the share covers",
+              "the earlier share it grew from"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the enterprise share"
+            ]
+          }
+        ],
+        "questions": [
+          "Which customers or plans count as enterprise use, and over what period is the share measured?"
+        ]
+      },
+      {
+        "quote": "we launched more than thirty products and features",
+        "paragraphs": [
+          9,
+          9
+        ],
+        "type": "other",
+        "unit": "products and features",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In January alone, we launched more than thirty products and features, including Cowork, which brings Claude Code’s powerful engineering capabilities to a broader scope of knowledge work tasks",
+                "found": true,
+                "paragraphs": [
+                  9,
+                  9
+                ]
+              }
+            ],
+            "missing": [
+              "the list of the launches",
+              "how many are new products and how many are features of existing products"
+            ]
+          }
+        ],
+        "questions": [
+          "Which launches make up the more than thirty, and how many of them are new products as opposed to features of existing ones?"
+        ]
+      },
+      {
+        "quote": "Cowork includes eleven open-source plugins",
+        "paragraphs": [
+          9,
+          9
+        ],
+        "type": "other",
+        "unit": "open-source plugins",
+        "subject": "Cowork",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Cowork, which brings Claude Code’s powerful engineering capabilities to a broader scope of knowledge work tasks",
+                "found": true,
+                "paragraphs": [
+                  9,
+                  9
+                ]
+              }
+            ],
+            "missing": [
+              "what Cowork adds beyond Claude Code's existing capabilities"
+            ]
+          }
+        ],
+        "questions": [
+          "Where are the eleven plugins published, and under which licence?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 is the world’s leading model on GDPval-AA",
+        "paragraphs": [
+          11,
+          11
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Our newest model—Opus 4.6, launched last week",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Opus 4.6 is the world’s leading model on GDPval-AA",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              },
+              {
+                "quote": "which measures performance on economically valuable knowledge work tasks in finance, legal, and other domains",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              }
+            ],
+            "missing": [
+              "the score",
+              "the models it was compared with and their scores",
+              "who ran the evaluation",
+              "the configuration used",
+              "code or a link to the results",
+              "results on other benchmarks"
+            ]
+          }
+        ],
+        "questions": [
+          "What did Opus 4.6 score on GDPval-AA, what did the next models score, and who ran the evaluation?",
+          "Where are the configuration and the full results published?"
+        ]
+      },
+      {
+        "quote": "Claude remains the only frontier AI model available to customers on all three of the world's largest cloud platforms",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Claude",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Claude remains the only frontier AI model available to customers on all three of the world's largest cloud platforms: Amazon Web Services (Bedrock), Google Cloud (Vertex AI), and Microsoft Azure (Foundry)",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "which models count as frontier AI models",
+              "the measure by which the three platforms are the largest",
+              "the date of the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "Which models does the comparison treat as frontier AI models?"
+        ]
+      },
+      {
+        "quote": "This diversity of platforms translates to better performance and greater resilience",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Claude",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "This diversity of platforms translates to better performance and greater resilience for the enterprise customers that depend on Claude for critical work",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "what better performance is compared with",
+              "the performance measure",
+              "any measurement, configuration or data"
+            ]
+          }
+        ],
+        "questions": [
+          "Better performance and greater resilience compared with what, and measured how?"
+        ]
+      },
+      {
+        "quote": "Anthropic is the clear category leader in enterprise AI",
+        "paragraphs": [
+          12,
+          12
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Anthropic",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Anthropic is the clear category leader in enterprise AI",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              }
+            ],
+            "missing": [
+              "the measure of category leadership",
+              "the source of the ranking",
+              "the companies compared"
+            ]
+          }
+        ],
+        "questions": [
+          "On what measure does GIC base the statement that Anthropic is the category leader in enterprise AI?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 48,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:14.715Z",
+      "inputSha256": "d935e214e33e35d7946a7294fc7da71fe236283694743568bdf274a3815ef497",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

@@ -1,0 +1,2608 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "nvidia-announces-financial-results-for-third-quarter-fiscal---claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "Revenue of $115.8 billion, up 103% from a year ago",
+        "type": "financial",
+        "unit": "$ billion; % from a year ago",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago",
+              "Revenue | $115.8 | $96.2 | $57.0 | 20 % | 103 %"
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of how revenue was scoped"
+            ]
+          }
+        ],
+        "questions": [
+          "Is third-quarter revenue reported on the same basis as the year-ago quarter it is compared with?"
+        ]
+      },
+      {
+        "quote": "$115.8 billion, up 20% from the previous quarter",
+        "type": "financial",
+        "unit": "% from the previous quarter",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Revenue | $115.8 | $96.2 | $57.0 | 20 % | 103 %",
+              "*Q/Q and Y/Y calculated based on $ in millions"
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of how revenue was scoped"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the previous quarter's revenue stated on the same basis as this quarter's?"
+        ]
+      },
+      {
+        "quote": "Data Center revenue of $107.6 billion, up 110% from a year ago",
+        "type": "financial",
+        "unit": "$ billion; % from a year ago",
+        "subject": "Data Center",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Third-quarter revenue was $107.6 billion, up 21% from the previous quarter and up 110% from a year ago."
+            ],
+            "missing": [
+              "year-ago Data Center revenue in dollars",
+              "which products and services are counted in Data Center"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of what Data Center included"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Data Center revenue in the year-ago quarter, in dollars?",
+          "Which products and services are counted in Data Center revenue, and has that list changed since a year ago?"
+        ]
+      },
+      {
+        "quote": "Third-quarter revenue was $107.6 billion, up 21% from the previous quarter",
+        "type": "financial",
+        "unit": "% from the previous quarter",
+        "subject": "Data Center",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Third-quarter revenue was $107.6 billion, up 21% from the previous quarter and up 110% from a year ago."
+            ],
+            "missing": [
+              "previous-quarter Data Center revenue in dollars",
+              "which products and services are counted in Data Center"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of what Data Center included"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Data Center revenue in the previous quarter, in dollars?"
+        ]
+      },
+      {
+        "quote": "Vera Rubin NVL72, the most versatile and advanced computing platform ever built",
+        "type": "performance",
+        "unit": "",
+        "subject": "Vera Rubin NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Vera Rubin NVL72, the most versatile and advanced computing platform ever built, has shipped"
+            ],
+            "missing": [
+              "measure of versatile and advanced",
+              "platforms it was compared with",
+              "test configuration",
+              "results"
+            ]
+          }
+        ],
+        "questions": [
+          "By what measure is Vera Rubin NVL72 the most versatile and advanced computing platform, and which platforms was it compared with?"
+        ]
+      },
+      {
+        "quote": "GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively",
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively.",
+              "Gross margin | 74.9 % | 75.0 % | 73.5 % | (0.1) pts | 1.4 pts"
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items are excluded from the non-GAAP gross margin?"
+        ]
+      },
+      {
+        "quote": "Gross margin | 74.8 % | 75.0 % | 73.4 % | (0.2) pts | 1.4 pts",
+        "type": "financial",
+        "unit": "%; pts",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Gross margin | 74.8 % | 75.0 % | 73.4 % | (0.2) pts | 1.4 pts",
+              "($ in billions, except earnings per share) | Q3 FY27 | Q2 FY27 | Q3 FY26 | Q/Q* | Y/Y*"
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements"
+            ]
+          }
+        ],
+        "questions": [
+          "Is GAAP gross margin calculated the same way in all three quarters shown?"
+        ]
+      },
+      {
+        "quote": "GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively",
+        "type": "financial",
+        "unit": "$ per diluted share",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively.",
+              "Diluted earnings per share | $2.70 | $2.46 | $1.30 | 10 % | 108 %",
+              "Diluted earnings per share | $2.68 | $2.22 | $1.27 | 21 % | 111 %"
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes",
+              "diluted share count"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items account for the difference between GAAP and non-GAAP earnings per diluted share?"
+        ]
+      },
+      {
+        "quote": "approved an increase of $150 billion to the company’s share repurchase authorization",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "In September 2026, NVIDIA’s Board of Directors approved an increase of $150 billion to the company’s share repurchase authorization, without expiration."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What was the total share repurchase authorization before the $150 billion increase?"
+        ]
+      },
+      {
+        "quote": "NVIDIA returned $28.1 billion to shareholders in the form of shares repurchased and cash dividends",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "During the third quarter of fiscal 2027, NVIDIA returned $28.1 billion to shareholders in the form of shares repurchased and cash dividends."
+            ],
+            "missing": [
+              "split between share repurchases and cash dividends"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $28.1 billion was share repurchases and how much was cash dividends?"
+        ]
+      },
+      {
+        "quote": "approximately $227.3 billion remaining under its share repurchase authorization",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "As of the end of the third quarter, the company had approximately $227.3 billion remaining under its share repurchase authorization."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Does the $227.3 billion remaining include the full $150 billion increase approved in September 2026?"
+        ]
+      },
+      {
+        "quote": "quarterly cash dividend of $0.25 per share",
+        "type": "financial",
+        "unit": "$ per share",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "NVIDIA will pay its next quarterly cash dividend of $0.25 per share on December 23, 2026, to all shareholders of record on December 2, 2026."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Is the $0.25 per share dividend unchanged from the previous quarter?"
+        ]
+      },
+      {
+        "quote": "Operating expenses | $9.2 | $8.4 | $5.8 | 9 % | 57 %",
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Operating expenses | $9.2 | $8.4 | $5.8 | 9 % | 57 %",
+              "($ in billions, except earnings per share) | Q3 FY27 | Q2 FY27 | Q3 FY26 | Q/Q* | Y/Y*",
+              "*Q/Q and Y/Y calculated based on $ in millions"
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements"
+            ]
+          }
+        ],
+        "questions": [
+          "What drove the 57% year-over-year increase in GAAP operating expenses?"
+        ]
+      },
+      {
+        "quote": "Operating income | $77.5 | $63.7 | $36.0 | 22 % | 115 %",
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Operating income | $77.5 | $63.7 | $36.0 | 22 % | 115 %",
+              "*Q/Q and Y/Y calculated based on $ in millions"
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements"
+            ]
+          }
+        ],
+        "questions": [
+          "Is GAAP operating income stated on the same basis in all three quarters shown?"
+        ]
+      },
+      {
+        "quote": "Net income | $65.3 | $59.7 | $31.9 | 9 % | 105 %",
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Net income | $65.3 | $59.7 | $31.9 | 9 % | 105 %",
+              "*Q/Q and Y/Y calculated based on $ in millions"
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements"
+            ]
+          }
+        ],
+        "questions": [
+          "Why did GAAP net income rise 9% from the previous quarter while GAAP operating income rose 22%?"
+        ]
+      },
+      {
+        "quote": "Diluted earnings per share | $2.70 | $2.46 | $1.30 | 10 % | 108 %",
+        "type": "financial",
+        "unit": "$ per share; %",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Diluted earnings per share | $2.70 | $2.46 | $1.30 | 10 % | 108 %"
+            ],
+            "missing": [
+              "diluted share count in each quarter"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the diluted share count in each of the three quarters shown?"
+        ]
+      },
+      {
+        "quote": "Operating expenses | $8.8 | $8.2 | $5.8 | 7 % | 52 %",
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Operating expenses | $8.8 | $8.2 | $5.8 | 7 % | 52 %",
+              "*Q/Q and Y/Y calculated based on $ in millions"
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items are excluded from non-GAAP operating expenses?"
+        ]
+      },
+      {
+        "quote": "Operating income | $77.9 | $64.0 | $36.1 | 22 % | 116 %",
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Operating income | $77.9 | $64.0 | $36.1 | 22 % | 116 %"
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items are excluded from non-GAAP operating income?"
+        ]
+      },
+      {
+        "quote": "Net income | $64.9 | $54.0 | $31.0 | 20 % | 109 %",
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Net income | $64.9 | $54.0 | $31.0 | 20 % | 109 %"
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items account for the difference between GAAP net income of $65.3 billion and non-GAAP net income of $64.9 billion?"
+        ]
+      },
+      {
+        "quote": "Diluted earnings per share | $2.68 | $2.22 | $1.27 | 21 % | 111 %",
+        "type": "financial",
+        "unit": "$ per share; %",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Diluted earnings per share | $2.68 | $2.22 | $1.27 | 21 % | 111 %"
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes",
+              "diluted share count in each quarter"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items are excluded from non-GAAP diluted earnings per share?"
+        ]
+      },
+      {
+        "quote": "Revenue is expected to be $130.0 billion, plus or minus 3%",
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "NVIDIA’s outlook for the fourth quarter of fiscal 2027, which includes an additional week, is as follows:",
+              "NVIDIA is not assuming any Data Center compute revenue from China in its outlook."
+            ],
+            "missing": [
+              "how much of the expected revenue the additional week contributes",
+              "split of the expected revenue by business line"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier outlook statements"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $130.0 billion outlook comes from the additional week in the fourth quarter?",
+          "How much Data Center compute revenue from China was included in the third-quarter revenue the outlook will be compared with?"
+        ]
+      },
+      {
+        "quote": "GAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%",
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "GAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%."
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes",
+              "assumptions behind the expected range"
+            ]
+          }
+        ],
+        "questions": [
+          "What accounts for the expected gross margin of 71.0% to 72.0% compared with 74.8% this quarter?"
+        ]
+      },
+      {
+        "quote": "operating expenses are expected to be approximately $11.0 billion and $10.7 billion, respectively",
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "GAAP and non-GAAP operating expenses are expected to be approximately $11.0 billion and $10.7 billion, respectively."
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes",
+              "effect of the additional week"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the expected increase in operating expenses is due to the additional week in the quarter?"
+        ]
+      },
+      {
+        "quote": "GAAP and non-GAAP tax rates to be between 16.0% and 18.0%",
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "For the full year fiscal 2027, NVIDIA expects GAAP and non-GAAP tax rates to be between 16.0% and 18.0%, excluding any discrete items and material changes to NVIDIA’s tax environment."
+            ],
+            "missing": [
+              "which discrete items are excluded",
+              "size of the excluded items"
+            ]
+          }
+        ],
+        "questions": [
+          "Which discrete items are excluded from the expected tax rate, and how large are they?"
+        ]
+      },
+      {
+        "quote": "the fastest product ramp in the company’s history",
+        "type": "other",
+        "unit": "",
+        "subject": "NVIDIA Vera Rubin NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "Ramped production and began shipping NVIDIA Vera Rubin NVL72 — the fastest product ramp in the company’s history"
+            ],
+            "missing": [
+              "what is measured as ramp (units, revenue or time)",
+              "time window",
+              "which earlier product ramps it is compared with",
+              "number of racks shipped"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements about product ramps"
+            ]
+          }
+        ],
+        "questions": [
+          "How is the speed of a product ramp measured: units shipped, revenue, or time to a given volume?",
+          "How many Vera Rubin NVL72 racks shipped in the quarter, and what was the previous fastest ramp?"
+        ]
+      },
+      {
+        "quote": "combining NVIDIA’s first fully custom data center CPU with the gold standard for HPC networking to drive extreme efficiency and throughput",
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA Vera CPU rack-scale platform",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "combining NVIDIA’s first fully custom data center CPU with the gold standard for HPC networking to drive extreme efficiency and throughput for scientific modeling, simulation and agentic science"
+            ],
+            "missing": [
+              "efficiency and throughput figures",
+              "what the platform was compared with",
+              "test configuration",
+              "which networking product is meant"
+            ]
+          }
+        ],
+        "questions": [
+          "What efficiency and throughput results were measured for the Vera CPU rack-scale platform, on which workloads and against which systems?"
+        ]
+      },
+      {
+        "quote": "to reduce AI factory power requirements and enable near-zero facility cooling water consumption",
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA DSX™",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Announced European ecosystem adoption of NVIDIA DSX™ to reduce AI factory power requirements and enable near-zero facility cooling water consumption."
+            ],
+            "missing": [
+              "size of the power reduction",
+              "baseline it is compared with",
+              "water consumption figure meant by near-zero",
+              "sites or configuration measured"
+            ]
+          }
+        ],
+        "questions": [
+          "By how much does NVIDIA DSX reduce power requirements, compared with what baseline, and what water consumption figure counts as near-zero?"
+        ]
+      },
+      {
+        "quote": "NVIDIA swept every MLPerf Training and Endpoints benchmark",
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Announced that NVIDIA swept every MLPerf Training and Endpoints benchmark, and Vera Rubin NVL72 demonstrated leading inference performance in its MLPerf Inference preview debut."
+            ],
+            "missing": [
+              "benchmark round and date",
+              "scores",
+              "systems and configurations submitted",
+              "who else submitted",
+              "code or a link to the results"
+            ]
+          }
+        ],
+        "questions": [
+          "Which MLPerf round do these results come from, and where are the scores and system configurations published?",
+          "Which other companies submitted results in each benchmark NVIDIA is said to have swept?"
+        ]
+      },
+      {
+        "quote": "Vera Rubin NVL72 demonstrated leading inference performance in its MLPerf Inference preview debut",
+        "type": "performance",
+        "unit": "",
+        "subject": "Vera Rubin NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Vera Rubin NVL72 demonstrated leading inference performance in its MLPerf Inference preview debut"
+            ],
+            "missing": [
+              "scores",
+              "which tests it led and which it did not",
+              "systems it was compared with",
+              "configuration",
+              "what preview means for the submission"
+            ]
+          }
+        ],
+        "questions": [
+          "In which MLPerf Inference tests did Vera Rubin NVL72 lead, by how much, and against which systems?",
+          "What does the preview status of the submission mean for whether the system tested is the one being shipped?"
+        ]
+      },
+      {
+        "quote": "a planned buildout of up to 2 gigawatts by 2027",
+        "type": "other",
+        "unit": "gigawatts",
+        "subject": "NVIDIA DSX AI factories",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Announced collaboration with Australia’s data center ecosystem on infrastructure supporting a planned buildout of up to 2 gigawatts by 2027 for NVIDIA DSX AI factories."
+            ],
+            "missing": [
+              "how much of the 2 gigawatts is committed rather than planned",
+              "who is building and paying for it",
+              "whether gigawatts refers to power capacity of the sites or of the computing equipment",
+              "capacity in place today"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the up to 2 gigawatts is under contract today, and who is building it?",
+          "Does the 2 gigawatt figure refer to total site power or to the computing equipment alone?"
+        ]
+      },
+      {
+        "quote": "designed to increase bandwidth density and power efficiency",
+        "type": "performance",
+        "unit": "",
+        "subject": "USFP",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Announced plans with Cisco for USFP, a new optical-module form factor designed to increase bandwidth density and power efficiency for next-generation AI factory networks."
+            ],
+            "missing": [
+              "size of the increase",
+              "form factor it is compared with",
+              "measured results"
+            ]
+          }
+        ],
+        "questions": [
+          "How much more bandwidth density and power efficiency is USFP designed to deliver, and compared with which existing form factor?"
+        ]
+      },
+      {
+        "quote": "ran a record simulation of a fault-tolerant quantum processor",
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA CUDA-Q™",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "ran a record simulation of a fault-tolerant quantum processor on JUPITER at the Jülich Supercomputing Centre"
+            ],
+            "missing": [
+              "what the record measures",
+              "size of the simulation",
+              "previous record",
+              "configuration and code"
+            ]
+          }
+        ],
+        "questions": [
+          "What measure makes the simulation a record, what was its size, and what was the previous record?"
+        ]
+      },
+      {
+        "quote": "Third-quarter Edge Computing revenue was $8.2 billion, up 14% from the previous quarter and up 42% from a year ago.",
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "Edge Computing",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Third-quarter Edge Computing revenue was $8.2 billion, up 14% from the previous quarter and up 42% from a year ago."
+            ],
+            "missing": [
+              "previous-quarter and year-ago Edge Computing revenue in dollars",
+              "which products are counted in Edge Computing"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of what Edge Computing included"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products are counted in Edge Computing revenue?",
+          "Were the previous-quarter and year-ago figures used for the 14% and 42% growth rates calculated with the same product list?"
+        ]
+      },
+      {
+        "quote": "bringing near-frontier AI capabilities to desktops at a more accessible price point",
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA DGX Spark™ 64GB model",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "Expanded the NVIDIA local AI lineup with a new NVIDIA DGX Spark™ 64GB model"
+            ],
+            "missing": [
+              "how the 64GB model differs from the existing lineup"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "bringing near-frontier AI capabilities to desktops at a more accessible price point"
+            ],
+            "missing": [
+              "what near-frontier is measured against",
+              "benchmark or test results",
+              "price",
+              "what the price is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the price of the DGX Spark 64GB model, and which product is it more accessible than?",
+          "Which models and tests are behind the description near-frontier?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "NVIDIA",
+      "product": "NVIDIA Q3 fiscal 2027 results",
+      "kind": "Earnings release",
+      "publishedAt": "2026-11-17",
+      "paragraphCount": 68,
+      "title": "NVIDIA announces financial results for third quarter fiscal 2027",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+      "capturedAt": "2026-12-05",
+      "sha256": "2717affe3137bba1ef211048b64bf68e3f079922cdac4e600d6ac5822be49b93",
+      "chars": 9610
+    },
+    "claims": [
+      {
+        "quote": "Revenue of $115.8 billion, up 103% from a year ago",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "financial",
+        "unit": "$ billion; % from a year ago",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              },
+              {
+                "quote": "Revenue | $115.8 | $96.2 | $57.0 | 20 % | 103 %",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of how revenue was scoped"
+            ]
+          }
+        ],
+        "questions": [
+          "Is third-quarter revenue reported on the same basis as the year-ago quarter it is compared with?"
+        ]
+      },
+      {
+        "quote": "$115.8 billion, up 20% from the previous quarter",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "financial",
+        "unit": "% from the previous quarter",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Revenue | $115.8 | $96.2 | $57.0 | 20 % | 103 %",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              },
+              {
+                "quote": "*Q/Q and Y/Y calculated based on $ in millions",
+                "found": true,
+                "paragraphs": [
+                  18,
+                  18
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of how revenue was scoped"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the previous quarter's revenue stated on the same basis as this quarter's?"
+        ]
+      },
+      {
+        "quote": "Data Center revenue of $107.6 billion, up 110% from a year ago",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "financial",
+        "unit": "$ billion; % from a year ago",
+        "subject": "Data Center",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Third-quarter revenue was $107.6 billion, up 21% from the previous quarter and up 110% from a year ago.",
+                "found": true,
+                "paragraphs": [
+                  36,
+                  36
+                ]
+              }
+            ],
+            "missing": [
+              "year-ago Data Center revenue in dollars",
+              "which products and services are counted in Data Center"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of what Data Center included"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Data Center revenue in the year-ago quarter, in dollars?",
+          "Which products and services are counted in Data Center revenue, and has that list changed since a year ago?"
+        ]
+      },
+      {
+        "quote": "Third-quarter revenue was $107.6 billion, up 21% from the previous quarter",
+        "paragraphs": [
+          36,
+          36
+        ],
+        "type": "financial",
+        "unit": "% from the previous quarter",
+        "subject": "Data Center",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Third-quarter revenue was $107.6 billion, up 21% from the previous quarter and up 110% from a year ago.",
+                "found": true,
+                "paragraphs": [
+                  36,
+                  36
+                ]
+              }
+            ],
+            "missing": [
+              "previous-quarter Data Center revenue in dollars",
+              "which products and services are counted in Data Center"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of what Data Center included"
+            ]
+          }
+        ],
+        "questions": [
+          "What was Data Center revenue in the previous quarter, in dollars?"
+        ]
+      },
+      {
+        "quote": "Vera Rubin NVL72, the most versatile and advanced computing platform ever built",
+        "paragraphs": [
+          4,
+          4
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Vera Rubin NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Vera Rubin NVL72, the most versatile and advanced computing platform ever built, has shipped",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "measure of versatile and advanced",
+              "platforms it was compared with",
+              "test configuration",
+              "results"
+            ]
+          }
+        ],
+        "questions": [
+          "By what measure is Vera Rubin NVL72 the most versatile and advanced computing platform, and which platforms was it compared with?"
+        ]
+      },
+      {
+        "quote": "GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively.",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              },
+              {
+                "quote": "Gross margin | 74.9 % | 75.0 % | 73.5 % | (0.1) pts | 1.4 pts",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items are excluded from the non-GAAP gross margin?"
+        ]
+      },
+      {
+        "quote": "Gross margin | 74.8 % | 75.0 % | 73.4 % | (0.2) pts | 1.4 pts",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "financial",
+        "unit": "%; pts",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Gross margin | 74.8 % | 75.0 % | 73.4 % | (0.2) pts | 1.4 pts",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              },
+              {
+                "quote": "($ in billions, except earnings per share) | Q3 FY27 | Q2 FY27 | Q3 FY26 | Q/Q* | Y/Y*",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements"
+            ]
+          }
+        ],
+        "questions": [
+          "Is GAAP gross margin calculated the same way in all three quarters shown?"
+        ]
+      },
+      {
+        "quote": "GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "financial",
+        "unit": "$ per diluted share",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively.",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              },
+              {
+                "quote": "Diluted earnings per share | $2.70 | $2.46 | $1.30 | 10 % | 108 %",
+                "found": true,
+                "paragraphs": [
+                  17,
+                  17
+                ]
+              },
+              {
+                "quote": "Diluted earnings per share | $2.68 | $2.22 | $1.27 | 21 % | 111 %",
+                "found": true,
+                "paragraphs": [
+                  26,
+                  26
+                ]
+              }
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes",
+              "diluted share count"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items account for the difference between GAAP and non-GAAP earnings per diluted share?"
+        ]
+      },
+      {
+        "quote": "approved an increase of $150 billion to the company’s share repurchase authorization",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In September 2026, NVIDIA’s Board of Directors approved an increase of $150 billion to the company’s share repurchase authorization, without expiration.",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What was the total share repurchase authorization before the $150 billion increase?"
+        ]
+      },
+      {
+        "quote": "NVIDIA returned $28.1 billion to shareholders in the form of shares repurchased and cash dividends",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "During the third quarter of fiscal 2027, NVIDIA returned $28.1 billion to shareholders in the form of shares repurchased and cash dividends.",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "split between share repurchases and cash dividends"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $28.1 billion was share repurchases and how much was cash dividends?"
+        ]
+      },
+      {
+        "quote": "approximately $227.3 billion remaining under its share repurchase authorization",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "As of the end of the third quarter, the company had approximately $227.3 billion remaining under its share repurchase authorization.",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Does the $227.3 billion remaining include the full $150 billion increase approved in September 2026?"
+        ]
+      },
+      {
+        "quote": "quarterly cash dividend of $0.25 per share",
+        "paragraphs": [
+          8,
+          8
+        ],
+        "type": "financial",
+        "unit": "$ per share",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "NVIDIA will pay its next quarterly cash dividend of $0.25 per share on December 23, 2026, to all shareholders of record on December 2, 2026.",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Is the $0.25 per share dividend unchanged from the previous quarter?"
+        ]
+      },
+      {
+        "quote": "Operating expenses | $9.2 | $8.4 | $5.8 | 9 % | 57 %",
+        "paragraphs": [
+          14,
+          14
+        ],
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Operating expenses | $9.2 | $8.4 | $5.8 | 9 % | 57 %",
+                "found": true,
+                "paragraphs": [
+                  14,
+                  14
+                ]
+              },
+              {
+                "quote": "($ in billions, except earnings per share) | Q3 FY27 | Q2 FY27 | Q3 FY26 | Q/Q* | Y/Y*",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              },
+              {
+                "quote": "*Q/Q and Y/Y calculated based on $ in millions",
+                "found": true,
+                "paragraphs": [
+                  18,
+                  18
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements"
+            ]
+          }
+        ],
+        "questions": [
+          "What drove the 57% year-over-year increase in GAAP operating expenses?"
+        ]
+      },
+      {
+        "quote": "Operating income | $77.5 | $63.7 | $36.0 | 22 % | 115 %",
+        "paragraphs": [
+          15,
+          15
+        ],
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Operating income | $77.5 | $63.7 | $36.0 | 22 % | 115 %",
+                "found": true,
+                "paragraphs": [
+                  15,
+                  15
+                ]
+              },
+              {
+                "quote": "*Q/Q and Y/Y calculated based on $ in millions",
+                "found": true,
+                "paragraphs": [
+                  18,
+                  18
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements"
+            ]
+          }
+        ],
+        "questions": [
+          "Is GAAP operating income stated on the same basis in all three quarters shown?"
+        ]
+      },
+      {
+        "quote": "Net income | $65.3 | $59.7 | $31.9 | 9 % | 105 %",
+        "paragraphs": [
+          16,
+          16
+        ],
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Net income | $65.3 | $59.7 | $31.9 | 9 % | 105 %",
+                "found": true,
+                "paragraphs": [
+                  16,
+                  16
+                ]
+              },
+              {
+                "quote": "*Q/Q and Y/Y calculated based on $ in millions",
+                "found": true,
+                "paragraphs": [
+                  18,
+                  18
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements"
+            ]
+          }
+        ],
+        "questions": [
+          "Why did GAAP net income rise 9% from the previous quarter while GAAP operating income rose 22%?"
+        ]
+      },
+      {
+        "quote": "Diluted earnings per share | $2.70 | $2.46 | $1.30 | 10 % | 108 %",
+        "paragraphs": [
+          17,
+          17
+        ],
+        "type": "financial",
+        "unit": "$ per share; %",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Diluted earnings per share | $2.70 | $2.46 | $1.30 | 10 % | 108 %",
+                "found": true,
+                "paragraphs": [
+                  17,
+                  17
+                ]
+              }
+            ],
+            "missing": [
+              "diluted share count in each quarter"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the diluted share count in each of the three quarters shown?"
+        ]
+      },
+      {
+        "quote": "Operating expenses | $8.8 | $8.2 | $5.8 | 7 % | 52 %",
+        "paragraphs": [
+          23,
+          23
+        ],
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Operating expenses | $8.8 | $8.2 | $5.8 | 7 % | 52 %",
+                "found": true,
+                "paragraphs": [
+                  23,
+                  23
+                ]
+              },
+              {
+                "quote": "*Q/Q and Y/Y calculated based on $ in millions",
+                "found": true,
+                "paragraphs": [
+                  18,
+                  18
+                ]
+              }
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items are excluded from non-GAAP operating expenses?"
+        ]
+      },
+      {
+        "quote": "Operating income | $77.9 | $64.0 | $36.1 | 22 % | 116 %",
+        "paragraphs": [
+          24,
+          24
+        ],
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Operating income | $77.9 | $64.0 | $36.1 | 22 % | 116 %",
+                "found": true,
+                "paragraphs": [
+                  24,
+                  24
+                ]
+              }
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items are excluded from non-GAAP operating income?"
+        ]
+      },
+      {
+        "quote": "Net income | $64.9 | $54.0 | $31.0 | 20 % | 109 %",
+        "paragraphs": [
+          25,
+          25
+        ],
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Net income | $64.9 | $54.0 | $31.0 | 20 % | 109 %",
+                "found": true,
+                "paragraphs": [
+                  25,
+                  25
+                ]
+              }
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items account for the difference between GAAP net income of $65.3 billion and non-GAAP net income of $64.9 billion?"
+        ]
+      },
+      {
+        "quote": "Diluted earnings per share | $2.68 | $2.22 | $1.27 | 21 % | 111 %",
+        "paragraphs": [
+          26,
+          26
+        ],
+        "type": "financial",
+        "unit": "$ per share; %",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Diluted earnings per share | $2.68 | $2.22 | $1.27 | 21 % | 111 %",
+                "found": true,
+                "paragraphs": [
+                  26,
+                  26
+                ]
+              }
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes",
+              "diluted share count in each quarter"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the non-GAAP definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Which items are excluded from non-GAAP diluted earnings per share?"
+        ]
+      },
+      {
+        "quote": "Revenue is expected to be $130.0 billion, plus or minus 3%",
+        "paragraphs": [
+          30,
+          30
+        ],
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "NVIDIA’s outlook for the fourth quarter of fiscal 2027, which includes an additional week, is as follows:",
+                "found": true,
+                "paragraphs": [
+                  29,
+                  29
+                ]
+              },
+              {
+                "quote": "NVIDIA is not assuming any Data Center compute revenue from China in its outlook.",
+                "found": true,
+                "paragraphs": [
+                  30,
+                  30
+                ]
+              }
+            ],
+            "missing": [
+              "how much of the expected revenue the additional week contributes",
+              "split of the expected revenue by business line"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier outlook statements"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the $130.0 billion outlook comes from the additional week in the fourth quarter?",
+          "How much Data Center compute revenue from China was included in the third-quarter revenue the outlook will be compared with?"
+        ]
+      },
+      {
+        "quote": "GAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%",
+        "paragraphs": [
+          31,
+          31
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GAAP and non-GAAP gross margins are expected to be between 71.0% and 72.0%.",
+                "found": true,
+                "paragraphs": [
+                  31,
+                  31
+                ]
+              }
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes",
+              "assumptions behind the expected range"
+            ]
+          }
+        ],
+        "questions": [
+          "What accounts for the expected gross margin of 71.0% to 72.0% compared with 74.8% this quarter?"
+        ]
+      },
+      {
+        "quote": "operating expenses are expected to be approximately $11.0 billion and $10.7 billion, respectively",
+        "paragraphs": [
+          32,
+          32
+        ],
+        "type": "financial",
+        "unit": "$ billion",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GAAP and non-GAAP operating expenses are expected to be approximately $11.0 billion and $10.7 billion, respectively.",
+                "found": true,
+                "paragraphs": [
+                  32,
+                  32
+                ]
+              }
+            ],
+            "missing": [
+              "what the non-GAAP figure excludes",
+              "effect of the additional week"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the expected increase in operating expenses is due to the additional week in the quarter?"
+        ]
+      },
+      {
+        "quote": "GAAP and non-GAAP tax rates to be between 16.0% and 18.0%",
+        "paragraphs": [
+          33,
+          33
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "For the full year fiscal 2027, NVIDIA expects GAAP and non-GAAP tax rates to be between 16.0% and 18.0%, excluding any discrete items and material changes to NVIDIA’s tax environment.",
+                "found": true,
+                "paragraphs": [
+                  33,
+                  33
+                ]
+              }
+            ],
+            "missing": [
+              "which discrete items are excluded",
+              "size of the excluded items"
+            ]
+          }
+        ],
+        "questions": [
+          "Which discrete items are excluded from the expected tax rate, and how large are they?"
+        ]
+      },
+      {
+        "quote": "the fastest product ramp in the company’s history",
+        "paragraphs": [
+          37,
+          37
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "NVIDIA Vera Rubin NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Ramped production and began shipping NVIDIA Vera Rubin NVL72 — the fastest product ramp in the company’s history",
+                "found": true,
+                "paragraphs": [
+                  37,
+                  37
+                ]
+              }
+            ],
+            "missing": [
+              "what is measured as ramp (units, revenue or time)",
+              "time window",
+              "which earlier product ramps it is compared with",
+              "number of racks shipped"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements about product ramps"
+            ]
+          }
+        ],
+        "questions": [
+          "How is the speed of a product ramp measured: units shipped, revenue, or time to a given volume?",
+          "How many Vera Rubin NVL72 racks shipped in the quarter, and what was the previous fastest ramp?"
+        ]
+      },
+      {
+        "quote": "combining NVIDIA’s first fully custom data center CPU with the gold standard for HPC networking to drive extreme efficiency and throughput",
+        "paragraphs": [
+          42,
+          42
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA Vera CPU rack-scale platform",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "combining NVIDIA’s first fully custom data center CPU with the gold standard for HPC networking to drive extreme efficiency and throughput for scientific modeling, simulation and agentic science",
+                "found": true,
+                "paragraphs": [
+                  42,
+                  42
+                ]
+              }
+            ],
+            "missing": [
+              "efficiency and throughput figures",
+              "what the platform was compared with",
+              "test configuration",
+              "which networking product is meant"
+            ]
+          }
+        ],
+        "questions": [
+          "What efficiency and throughput results were measured for the Vera CPU rack-scale platform, on which workloads and against which systems?"
+        ]
+      },
+      {
+        "quote": "to reduce AI factory power requirements and enable near-zero facility cooling water consumption",
+        "paragraphs": [
+          46,
+          46
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA DSX™",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Announced European ecosystem adoption of NVIDIA DSX™ to reduce AI factory power requirements and enable near-zero facility cooling water consumption.",
+                "found": true,
+                "paragraphs": [
+                  46,
+                  46
+                ]
+              }
+            ],
+            "missing": [
+              "size of the power reduction",
+              "baseline it is compared with",
+              "water consumption figure meant by near-zero",
+              "sites or configuration measured"
+            ]
+          }
+        ],
+        "questions": [
+          "By how much does NVIDIA DSX reduce power requirements, compared with what baseline, and what water consumption figure counts as near-zero?"
+        ]
+      },
+      {
+        "quote": "NVIDIA swept every MLPerf Training and Endpoints benchmark",
+        "paragraphs": [
+          47,
+          47
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Announced that NVIDIA swept every MLPerf Training and Endpoints benchmark, and Vera Rubin NVL72 demonstrated leading inference performance in its MLPerf Inference preview debut.",
+                "found": true,
+                "paragraphs": [
+                  47,
+                  47
+                ]
+              }
+            ],
+            "missing": [
+              "benchmark round and date",
+              "scores",
+              "systems and configurations submitted",
+              "who else submitted",
+              "code or a link to the results"
+            ]
+          }
+        ],
+        "questions": [
+          "Which MLPerf round do these results come from, and where are the scores and system configurations published?",
+          "Which other companies submitted results in each benchmark NVIDIA is said to have swept?"
+        ]
+      },
+      {
+        "quote": "Vera Rubin NVL72 demonstrated leading inference performance in its MLPerf Inference preview debut",
+        "paragraphs": [
+          47,
+          47
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Vera Rubin NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Vera Rubin NVL72 demonstrated leading inference performance in its MLPerf Inference preview debut",
+                "found": true,
+                "paragraphs": [
+                  47,
+                  47
+                ]
+              }
+            ],
+            "missing": [
+              "scores",
+              "which tests it led and which it did not",
+              "systems it was compared with",
+              "configuration",
+              "what preview means for the submission"
+            ]
+          }
+        ],
+        "questions": [
+          "In which MLPerf Inference tests did Vera Rubin NVL72 lead, by how much, and against which systems?",
+          "What does the preview status of the submission mean for whether the system tested is the one being shipped?"
+        ]
+      },
+      {
+        "quote": "a planned buildout of up to 2 gigawatts by 2027",
+        "paragraphs": [
+          53,
+          53
+        ],
+        "type": "other",
+        "unit": "gigawatts",
+        "subject": "NVIDIA DSX AI factories",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Announced collaboration with Australia’s data center ecosystem on infrastructure supporting a planned buildout of up to 2 gigawatts by 2027 for NVIDIA DSX AI factories.",
+                "found": true,
+                "paragraphs": [
+                  53,
+                  53
+                ]
+              }
+            ],
+            "missing": [
+              "how much of the 2 gigawatts is committed rather than planned",
+              "who is building and paying for it",
+              "whether gigawatts refers to power capacity of the sites or of the computing equipment",
+              "capacity in place today"
+            ]
+          }
+        ],
+        "questions": [
+          "How much of the up to 2 gigawatts is under contract today, and who is building it?",
+          "Does the 2 gigawatt figure refer to total site power or to the computing equipment alone?"
+        ]
+      },
+      {
+        "quote": "designed to increase bandwidth density and power efficiency",
+        "paragraphs": [
+          52,
+          52
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "USFP",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Announced plans with Cisco for USFP, a new optical-module form factor designed to increase bandwidth density and power efficiency for next-generation AI factory networks.",
+                "found": true,
+                "paragraphs": [
+                  52,
+                  52
+                ]
+              }
+            ],
+            "missing": [
+              "size of the increase",
+              "form factor it is compared with",
+              "measured results"
+            ]
+          }
+        ],
+        "questions": [
+          "How much more bandwidth density and power efficiency is USFP designed to deliver, and compared with which existing form factor?"
+        ]
+      },
+      {
+        "quote": "ran a record simulation of a fault-tolerant quantum processor",
+        "paragraphs": [
+          57,
+          57
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA CUDA-Q™",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "ran a record simulation of a fault-tolerant quantum processor on JUPITER at the Jülich Supercomputing Centre",
+                "found": true,
+                "paragraphs": [
+                  57,
+                  57
+                ]
+              }
+            ],
+            "missing": [
+              "what the record measures",
+              "size of the simulation",
+              "previous record",
+              "configuration and code"
+            ]
+          }
+        ],
+        "questions": [
+          "What measure makes the simulation a record, what was its size, and what was the previous record?"
+        ]
+      },
+      {
+        "quote": "Third-quarter Edge Computing revenue was $8.2 billion, up 14% from the previous quarter and up 42% from a year ago.",
+        "paragraphs": [
+          59,
+          59
+        ],
+        "type": "financial",
+        "unit": "$ billion; %",
+        "subject": "Edge Computing",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Third-quarter Edge Computing revenue was $8.2 billion, up 14% from the previous quarter and up 42% from a year ago.",
+                "found": true,
+                "paragraphs": [
+                  59,
+                  59
+                ]
+              }
+            ],
+            "missing": [
+              "previous-quarter and year-ago Edge Computing revenue in dollars",
+              "which products are counted in Edge Computing"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of what Edge Computing included"
+            ]
+          }
+        ],
+        "questions": [
+          "Which products are counted in Edge Computing revenue?",
+          "Were the previous-quarter and year-ago figures used for the 14% and 42% growth rates calculated with the same product list?"
+        ]
+      },
+      {
+        "quote": "bringing near-frontier AI capabilities to desktops at a more accessible price point",
+        "paragraphs": [
+          62,
+          62
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA DGX Spark™ 64GB model",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Expanded the NVIDIA local AI lineup with a new NVIDIA DGX Spark™ 64GB model",
+                "found": true,
+                "paragraphs": [
+                  62,
+                  62
+                ]
+              }
+            ],
+            "missing": [
+              "how the 64GB model differs from the existing lineup"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "bringing near-frontier AI capabilities to desktops at a more accessible price point",
+                "found": true,
+                "paragraphs": [
+                  62,
+                  62
+                ]
+              }
+            ],
+            "missing": [
+              "what near-frontier is measured against",
+              "benchmark or test results",
+              "price",
+              "what the price is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the price of the DGX Spark 64GB model, and which product is it more accessible than?",
+          "Which models and tests are behind the description near-frontier?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 81,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:17.223Z",
+      "inputSha256": "2717affe3137bba1ef211048b64bf68e3f079922cdac4e600d6ac5822be49b93",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+Quillon Labs reports third quarter results
+
+Quillon Labs today announced results for the quarter ended September 30.
+
+Total revenue was $1.84 billion, up 22% from the same quarter last year.
+
+AI revenue reached an annual run rate of $2.1 billion. AI seats grew 60% from the prior quarter to 9.6 million. Starting this quarter, AI seats include all Workspace Plus seats, because Assist is now included in the Workspace Plus plan at no additional charge. Under the previous definition, which counted only seats with a separately purchased Assist add-on, AI seats would have been 6.3 million.
+
+We ended the quarter with 1.2 million paying organizations. We count an organization as paying if it had at least one paid seat on September 30; free trials and education accounts are excluded.
+
+API usage more than tripled year over year.
+
+Capital expenditure was $610 million in the quarter, primarily for data center capacity. We expect capital expenditure to increase meaningfully next year.
+
+"Customers are choosing Quillon for AI at a record pace," said the company's chief executive.

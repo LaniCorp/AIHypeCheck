@@ -1,0 +1,3498 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "introducing-gpt-5-5--claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "our smartest and most intuitive to use model yet",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "GPT‑5.5 was co-designed for, trained with, and served on NVIDIA GB200 and GB300 NVL72 systems."
+            ],
+            "missing": [
+              "how the model differs in architecture or training from GPT‑5.4"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "We’re releasing GPT‑5.5, our smartest and most intuitive to use model yet"
+            ],
+            "missing": [
+              "which measure defines smartest",
+              "how intuitive to use was measured"
+            ]
+          }
+        ],
+        "questions": [
+          "Which measurement is the basis for calling GPT‑5.5 the smartest and most intuitive model, and where are the results?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 matches GPT‑5.4 per-token latency in real-world serving",
+        "type": "performance",
+        "unit": "per-token latency",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "GPT‑5.5 matches GPT‑5.4 per-token latency in real-world serving"
+            ],
+            "missing": [
+              "latency figures for either model",
+              "measurement conditions and time window",
+              "which products or traffic were measured"
+            ]
+          }
+        ],
+        "questions": [
+          "What are the measured per-token latency figures for GPT‑5.5 and GPT‑5.4, and under what serving conditions were they taken?"
+        ]
+      },
+      {
+        "quote": "It also uses significantly fewer tokens to complete the same Codex tasks",
+        "type": "performance",
+        "unit": "tokens",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "It also uses significantly fewer tokens to complete the same Codex tasks"
+            ],
+            "missing": [
+              "token counts",
+              "which Codex tasks",
+              "the model compared against in this sentence"
+            ]
+          }
+        ],
+        "questions": [
+          "How many tokens did GPT‑5.5 and the comparison model use on which set of Codex tasks?"
+        ]
+      },
+      {
+        "quote": "nearly 200 trusted early-access partners",
+        "type": "adoption",
+        "unit": "trusted early-access partners",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "collected feedback on real use cases from nearly 200 trusted early-access partners before release"
+            ],
+            "missing": [
+              "how partners were selected",
+              "whether partners applied or were invited"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "collected feedback on real use cases from nearly 200 trusted early-access partners before release"
+            ],
+            "missing": [
+              "exact count",
+              "whether a partner is an organization or a person",
+              "time window of early access"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What is the exact number of early-access partners, and is each partner an organization or an individual?",
+          "How were the partners chosen and over what period did they have access?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 delivers state-of-the-art intelligence at half the cost of competitive frontier coding models",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "On Artificial Analysis's Coding Index, GPT‑5.5 delivers state-of-the-art intelligence at half the cost of competitive frontier coding models."
+            ],
+            "missing": [
+              "which models are the comparison",
+              "what cost is counted (price per token or cost to run the index)",
+              "the index scores"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "is a weighted average of 10 evals ran by an external party: AA-LCR, AA-Omniscience, CritPt, GDPval-AA, GPQA Diamond, Humanity’s Last Exam, IFBench, SciCode, Terminal-Bench Hard, τ²-Bench Telecom."
+            ],
+            "missing": [
+              "the Coding Index score and cost figures",
+              "definition of the Coding Index (the text defines the Intelligence Index)",
+              "configuration used"
+            ]
+          }
+        ],
+        "questions": [
+          "Which models does 'competitive frontier coding models' refer to, and what were the cost and score figures for each?",
+          "Is the cost the list price per token or the total cost of running the index?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 is our strongest agentic coding model to date",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Across all three evals, GPT‑5.5 improves on GPT‑5.4’s scores while using fewer tokens.",
+              "SWE-Bench Pro (Public) *",
+              "Terminal-Bench 2.0",
+              "Expert-SWE (Internal)"
+            ],
+            "missing": [
+              "code or harness for the evals",
+              "token counts"
+            ]
+          }
+        ],
+        "questions": [
+          "Are the harness and settings for the three coding evals published so the scores can be rerun?"
+        ]
+      },
+      {
+        "quote": "it achieves a state-of-the-art accuracy of 82.7%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Terminal-Bench 2.0",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases.",
+              "75.1%",
+              "69.4%"
+            ],
+            "missing": [
+              "harness and code",
+              "number of runs",
+              "how competitor scores were obtained"
+            ]
+          }
+        ],
+        "questions": [
+          "Which harness and how many runs produced the 82.7% score, and who ran the competitor models?"
+        ]
+      },
+      {
+        "quote": "it reaches 58.6%, solving more tasks end-to-end in a single pass than previous models",
+        "type": "performance",
+        "unit": "%",
+        "subject": "SWE-Bench Pro",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "SWE-Bench Pro (Public) *",
+              "57.7%",
+              "64.3%",
+              "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases."
+            ],
+            "missing": [
+              "which models count as previous models",
+              "harness and code",
+              "number of runs"
+            ]
+          }
+        ],
+        "questions": [
+          "Does 'previous models' mean earlier models from the same company only, given the table lists a 64.3% score for another model?"
+        ]
+      },
+      {
+        "quote": "a median estimated human completion time of 20 hours",
+        "type": "other",
+        "unit": "hours",
+        "subject": "Expert-SWE",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "On Expert-SWE, our internal frontier eval for long-horizon coding tasks with a median estimated human completion time of 20 hours, GPT‑5.5 also outperforms GPT‑5.4.",
+              "Expert-SWE (Internal)"
+            ],
+            "missing": [
+              "the tasks",
+              "who estimated completion time and how",
+              "number of tasks"
+            ]
+          }
+        ],
+        "questions": [
+          "How many tasks are in Expert-SWE, who estimated the human completion times, and will the eval be released?"
+        ]
+      },
+      {
+        "quote": "73.1%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Expert-SWE (Internal)",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Expert-SWE (Internal)",
+              "our internal frontier eval for long-horizon coding tasks"
+            ],
+            "missing": [
+              "public access to the eval",
+              "scoring method",
+              "results for models from other companies"
+            ]
+          }
+        ],
+        "questions": [
+          "What does the Expert-SWE percentage measure, and can outside parties run the eval?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 improves on GPT‑5.4’s scores while using fewer tokens",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Across all three evals, GPT‑5.5 improves on GPT‑5.4’s scores while using fewer tokens.",
+              "58.6%",
+              "57.7%"
+            ],
+            "missing": [
+              "token counts for either model",
+              "code and configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "How many tokens did each model use on each of the three evals?"
+        ]
+      },
+      {
+        "quote": "resolving the work in one shot in about 20 minutes",
+        "type": "performance",
+        "unit": "minutes",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "merged a branch with hundreds of frontend and refactor changes into a main branch that had also changed substantially, resolving the work in one shot in about 20 minutes"
+            ],
+            "missing": [
+              "the repository and branches",
+              "exact number of changes",
+              "how correctness of the merge was checked"
+            ]
+          }
+        ],
+        "questions": [
+          "How many changes were in the merged branch, and how was the result of the merge verified?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 was noticeably stronger than GPT‑5.4 and Claude Opus 4.7 at reasoning and autonomy",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Senior engineers who tested the model said GPT‑5.5 was noticeably stronger than GPT‑5.4 and Claude Opus 4.7 at reasoning and autonomy"
+            ],
+            "missing": [
+              "number of engineers",
+              "who employs them",
+              "tasks and method of comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "How many engineers gave this assessment, where do they work, and on what tasks were the three models compared?"
+        ]
+      },
+      {
+        "quote": "returned to a 12-diff stack that was nearly complete",
+        "type": "performance",
+        "unit": "diffs",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "an engineer asked it to re-architect a comment system in a collaborative markdown editor and returned to a 12-diff stack that was nearly complete"
+            ],
+            "missing": [
+              "the prompt and codebase",
+              "what 'nearly complete' means",
+              "elapsed time"
+            ]
+          }
+        ],
+        "questions": [
+          "What remained to be done on the 12-diff stack, and how long did the model work on it?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 is better than GPT‑5.4 at generating documents, spreadsheets, and slide presentations",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "In Codex, GPT‑5.5 is better than GPT‑5.4 at generating documents, spreadsheets, and slide presentations."
+            ],
+            "missing": [
+              "the measure used",
+              "scores",
+              "test set"
+            ]
+          }
+        ],
+        "questions": [
+          "What measurement shows GPT‑5.5 is better at documents, spreadsheets and slides, and what were the scores?"
+        ]
+      },
+      {
+        "quote": "more than 85% of the company uses Codex every week",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Codex",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "Today, more than 85% of the company uses Codex every week across functions including software engineering, finance, communications, marketing, data science, and product management."
+            ],
+            "missing": [
+              "whether use of Codex is required or expected of employees",
+              "whether Codex is built into internal tools by default"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Today, more than 85% of the company uses Codex every week"
+            ],
+            "missing": [
+              "headcount the percentage is taken from",
+              "what counts as using Codex",
+              "whether the figure is one week or an average"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What counts as 'using Codex' in a week, and what headcount is the 85% taken from?",
+          "Is Codex use required or built into default internal tools at the company?"
+        ]
+      },
+      {
+        "quote": "review 24,771 K-1 tax forms totaling 71,637 pages",
+        "type": "other",
+        "unit": "K-1 tax forms",
+        "subject": "Codex",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In Finance, the team used Codex to review 24,771 K-1 tax forms totaling 71,637 pages"
+            ],
+            "missing": [
+              "what the review consisted of",
+              "which model was used",
+              "how review accuracy was checked"
+            ]
+          }
+        ],
+        "questions": [
+          "What did the review of the forms consist of, and how was its accuracy checked?"
+        ]
+      },
+      {
+        "quote": "helped the team accelerate the task by two weeks compared to the prior year",
+        "type": "performance",
+        "unit": "weeks",
+        "subject": "Codex",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "using a workflow that excluded personal information and helped the team accelerate the task by two weeks compared to the prior year"
+            ],
+            "missing": [
+              "how long the task took in the prior year",
+              "whether the number of forms and staff were the same in both years"
+            ]
+          }
+        ],
+        "questions": [
+          "How long did the task take in the prior year and this year, and were the volume of forms and the team size comparable?"
+        ]
+      },
+      {
+        "quote": "saving 5-10 hours a week",
+        "type": "performance",
+        "unit": "hours a week",
+        "subject": "",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "On the Go-to-Market team, an employee automated generating weekly business reports, saving 5-10 hours a week."
+            ],
+            "missing": [
+              "how the saved time was measured",
+              "which product or model was used",
+              "whether the figure is for one employee or a team"
+            ]
+          }
+        ],
+        "questions": [
+          "How were the 5-10 hours measured, and do they apply to one employee or to a team?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 scores 84.9%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "GDPval",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "GDPval (wins or ties)",
+              "which tests agents’ abilities to produce well-specified knowledge work across 44 occupations, GPT‑5.5 scores 84.9%",
+              "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases."
+            ],
+            "missing": [
+              "who or what the wins or ties are against",
+              "who judged the outputs",
+              "code and task set"
+            ]
+          }
+        ],
+        "questions": [
+          "In 'wins or ties', what is the model compared against, and who judges the comparison?"
+        ]
+      },
+      {
+        "quote": "it reaches 78.7%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "OSWorld-Verified",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "On OSWorld-Verified, which measures whether a model can operate real computer environments on its own, it reaches 78.7%.",
+              "78.0%",
+              "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases."
+            ],
+            "missing": [
+              "harness and code",
+              "number of runs",
+              "source of the competitor score"
+            ]
+          }
+        ],
+        "questions": [
+          "What harness produced the 78.7% score, and where does the 78.0% score for the other model come from?"
+        ]
+      },
+      {
+        "quote": "it reaches 98.0% without prompt tuning",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Tau2-bench Telecom",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Tau2-bench Telecom was run without prompt tuning (and GPT‑4.1 as user model).",
+              "*** Tau2-bench telecom: results for 5.5 and 5.4 with original prompts i.e no prompt adjustment. This omits results from other labs that were evaluated with prompt adjustments.",
+              "92.8%"
+            ],
+            "missing": [
+              "results from other labs",
+              "code",
+              "number of runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What do other labs' models score on Tau2-bench Telecom with the original prompts?"
+        ]
+      },
+      {
+        "quote": "60.0% on FinanceAgent, 88.5% on internal investment-banking modeling tasks, and 54.1% on OfficeQA Pro",
+        "type": "performance",
+        "unit": "%",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "FinanceAgent v1.1",
+              "64.4%",
+              "Investment Banking Modeling Tasks (Internal)",
+              "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases."
+            ],
+            "missing": [
+              "the internal investment-banking tasks",
+              "scoring method",
+              "code"
+            ]
+          }
+        ],
+        "questions": [
+          "What are the internal investment-banking modeling tasks and how are they scored?"
+        ]
+      },
+      {
+        "quote": "testers found GPT‑5.5 Pro’s responses significantly more comprehensive, well-structured, accurate, relevant, and useful",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5 Pro",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Compared to GPT‑5.4 Pro, testers found GPT‑5.5 Pro’s responses significantly more comprehensive, well-structured, accurate, relevant, and useful"
+            ],
+            "missing": [
+              "number of testers",
+              "rating method",
+              "scores"
+            ]
+          }
+        ],
+        "questions": [
+          "How many testers rated the responses, by what method, and what were the ratings?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 is better at persisting across that loop than other models",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "GPT‑5.5 is better at persisting across that loop than other models."
+            ],
+            "missing": [
+              "which other models",
+              "the measure of persistence"
+            ]
+          }
+        ],
+        "questions": [
+          "Which models were compared, and what measurement shows GPT‑5.5 persists better?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 shows a clear improvement over GPT‑5.4 on GeneBench",
+        "type": "performance",
+        "unit": "",
+        "subject": "GeneBench",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "25.0%",
+              "19.0%",
+              "a new eval focusing on multi-stage scientific data analysis in genetics and quantitative biology"
+            ],
+            "missing": [
+              "scores for models from other companies",
+              "configuration and code",
+              "who built the eval"
+            ]
+          }
+        ],
+        "questions": [
+          "Who built GeneBench, and how do models from other companies score on it?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 achieved leading performance among models with published scores",
+        "type": "performance",
+        "unit": "",
+        "subject": "BixBench",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "a benchmark designed around real-world bioinformatics and data analysis, GPT‑5.5 achieved leading performance among models with published scores",
+              "80.5%",
+              "74.0%"
+            ],
+            "missing": [
+              "the published scores of other models",
+              "which models have published scores",
+              "configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Which other models have published BixBench scores, and what are they?"
+        ]
+      },
+      {
+        "quote": "a gene-expression dataset with 62 samples and nearly 28,000 genes",
+        "type": "other",
+        "unit": "samples",
+        "subject": "GPT‑5.5 Pro",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "work he said would have taken his team months"
+            ],
+            "missing": [
+              "the dataset and report",
+              "how long the model took",
+              "how the report's findings were checked"
+            ]
+          }
+        ],
+        "questions": [
+          "How long did the analysis take with GPT‑5.5 Pro, and have the report's findings been independently checked?"
+        ]
+      },
+      {
+        "quote": "build an algebraic-geometry app from a single prompt in 11 minutes",
+        "type": "performance",
+        "unit": "minutes",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Make an app which draws two quadratic surfaces and colors in red the intersection curve. Use computational Riemann-Roch theorem to convert this into Weierstrass curve.",
+              "used GPT‑5.5 in Codex to build an algebraic-geometry app from a single prompt in 11 minutes"
+            ],
+            "missing": [
+              "the resulting code",
+              "Codex settings used",
+              "whether the output was correct on the first run"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the resulting app's code available, and which Codex settings were used for the 11-minute run?"
+        ]
+      },
+      {
+        "quote": "increasing token generation speeds by over 20%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Codex",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Before GPT‑5.5, we split requests on an accelerator into a fixed number of chunks to balance work across computing cores",
+              "The effort had an outsized impact, increasing token generation speeds by over 20%."
+            ],
+            "missing": [
+              "baseline speed",
+              "which models and hardware the 20% applies to",
+              "measurement window"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Codex analyzed weeks’ worth of production traffic patterns and wrote custom heuristic algorithms to optimally partition and balance work."
+            ],
+            "missing": [
+              "the heuristics",
+              "before and after speed figures"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the token generation speeds before and after the change, and on which models and hardware?"
+        ]
+      },
+      {
+        "quote": "We are deploying industry-leading safeguards for this level of cyber capability",
+        "type": "other",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "We are deploying industry-leading safeguards for this level of cyber capability."
+            ],
+            "missing": [
+              "what the safeguards were compared against",
+              "the measure used for the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "Against which other companies' safeguards was the comparison made, and on what measure?"
+        ]
+      },
+      {
+        "quote": "its cybersecurity capabilities are a step up compared to GPT‑5.4",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Capture-the-Flags challenge tasks (Internal)****",
+              "88.1%",
+              "83.7%",
+              "**** An expansion of the hardest CTFs used in system cards with additional hard challenges."
+            ],
+            "missing": [
+              "the internal challenge tasks",
+              "code and configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Which challenges make up the internal Capture-the-Flags set, and can outside parties run them?"
+        ]
+      },
+      {
+        "quote": "with a 400K context window",
+        "type": "other",
+        "unit": "context window",
+        "subject": "Codex",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "In Codex, GPT‑5.5 is available for Plus, Pro, Business, Enterprise, Edu, and Go plans with a 400K context window.",
+              "with a 1M context window"
+            ],
+            "missing": [
+              "the unit behind 400K",
+              "why the Codex and API figures differ"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 400K figure in tokens, and why does it differ from the 1M figure given for the API?"
+        ]
+      },
+      {
+        "quote": "generating tokens 1.5x faster for 2.5x the cost",
+        "type": "performance",
+        "unit": "x",
+        "subject": "Fast mode",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "GPT‑5.5 is also available in Fast mode, generating tokens 1.5x faster for 2.5x the cost."
+            ],
+            "missing": [
+              "base speed the 1.5x is measured against",
+              "base cost the 2.5x is measured against",
+              "whether cost means usage allowance or money"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "GPT‑5.5 is also available in Fast mode, generating tokens 1.5x faster for 2.5x the cost."
+            ],
+            "missing": [
+              "speed figures",
+              "measurement conditions"
+            ]
+          }
+        ],
+        "questions": [
+          "What speed and cost is Fast mode compared against, and is the 2.5x counted in money or in plan usage?"
+        ]
+      },
+      {
+        "quote": "$5 per 1M input tokens and $30 per 1M output tokens",
+        "type": "financial",
+        "unit": "$ per 1M tokens",
+        "subject": "gpt-5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "For API developers, gpt-5.5 will soon be available in the Responses and Chat Completions APIs at $5 per 1M input tokens and $30 per 1M output tokens, with a 1M context window."
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Does the price change with prompt length or cached input?"
+        ]
+      },
+      {
+        "quote": "Batch and Flex pricing are available at half the standard API rate, while Priority processing is available at 2.5x the standard rate",
+        "type": "financial",
+        "unit": "x",
+        "subject": "gpt-5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Batch and Flex pricing are available at half the standard API rate, while Priority processing is available at 2.5x the standard rate.",
+              "$5 per 1M input tokens and $30 per 1M output tokens"
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Do the Batch, Flex and Priority multipliers also apply to gpt-5.5-pro?"
+        ]
+      },
+      {
+        "quote": "priced at $30 per 1M input tokens and $180 per 1M output tokens",
+        "type": "financial",
+        "unit": "$ per 1M tokens",
+        "subject": "gpt-5.5-pro",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "We will also release gpt-5.5-pro in the API for even higher accuracy, priced at $30 per 1M input tokens and $180 per 1M output tokens."
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "When will gpt-5.5-pro be available in the API at this price?"
+        ]
+      },
+      {
+        "quote": "While GPT‑5.5 is priced higher than GPT‑5.4, it is both more intelligent and much more token efficient",
+        "type": "financial",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "While GPT‑5.5 is priced higher than GPT‑5.4, it is both more intelligent and much more token efficient.",
+              "$5 per 1M input tokens and $30 per 1M output tokens"
+            ],
+            "missing": [
+              "GPT‑5.4 price",
+              "token counts behind 'much more token efficient'",
+              "net cost per task"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the GPT‑5.4 price, and what does a typical task cost on each model once token use is counted?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 delivers better results with fewer tokens than GPT‑5.4 for most users",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "In Codex, we have carefully tuned the experience so GPT‑5.5 delivers better results with fewer tokens than GPT‑5.4 for most users"
+            ],
+            "missing": [
+              "share of users meant by 'most'",
+              "how 'better results' was measured",
+              "token counts"
+            ]
+          }
+        ],
+        "questions": [
+          "What share of users is 'most', and how were results and token use measured?"
+        ]
+      },
+      {
+        "quote": "75.3%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "MCP Atlas",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "** MCP Atlas: results from Scale AI after the latest 2026 April update.",
+              "79.1%",
+              "78.2%"
+            ],
+            "missing": [
+              "configuration used by the external party",
+              "code"
+            ]
+          }
+        ],
+        "questions": [
+          "What settings were used for each model in the externally run MCP Atlas results?"
+        ]
+      },
+      {
+        "quote": "85.0%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "ARC-AGI-2 (Verified)",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "ARC-AGI-2 (Verified)",
+              "73.3%",
+              "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases."
+            ],
+            "missing": [
+              "who verified the score",
+              "cost per task",
+              "code"
+            ]
+          }
+        ],
+        "questions": [
+          "Who verified the ARC-AGI-2 score and at what cost per task was it reached?"
+        ]
+      },
+      {
+        "quote": "35.4%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "FrontierMath Tier 4",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "FrontierMath Tier 4",
+              "39.6%",
+              "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases."
+            ],
+            "missing": [
+              "who ran the eval",
+              "number of problems",
+              "code"
+            ]
+          }
+        ],
+        "questions": [
+          "Who ran the FrontierMath evaluations for each model, and how many problems are in Tier 4?"
+        ]
+      },
+      {
+        "quote": "45.4%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Graphwalks BFS 1mil f1",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Graphwalks BFS 1mil f1",
+              "41.2% (Opus 4.6)",
+              "9.4%"
+            ],
+            "missing": [
+              "why the comparison is an older model version than the column heading",
+              "code and configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Why is the 1mil Graphwalks comparison for a different model version than the one named in the column heading?"
+        ]
+      },
+      {
+        "quote": "41.4%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Humanity's Last Exam (no tools)",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Humanity's Last Exam (no tools)",
+              "46.9%",
+              "44.4%",
+              "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases."
+            ],
+            "missing": [
+              "settings used for the other companies' models",
+              "code"
+            ]
+          }
+        ],
+        "questions": [
+          "What settings were used for the other companies' models on Humanity's Last Exam?"
+        ]
+      },
+      {
+        "quote": "83.1%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "OpenAI MRCR v2 8-needle 64K-128K",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "OpenAI MRCR v2 8-needle 64K-128K",
+              "86.0%",
+              "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases."
+            ],
+            "missing": [
+              "code",
+              "number of runs",
+              "scores for other companies' models in most length ranges"
+            ]
+          }
+        ],
+        "questions": [
+          "How many runs produced each MRCR score, and is the test code published?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "OpenAI",
+      "product": "GPT-5.5",
+      "kind": "Blog post",
+      "publishedAt": "2026-04-23",
+      "paragraphCount": 479,
+      "title": "Introducing GPT-5.5",
+      "url": "https://openai.com/index/introducing-gpt-5-5/",
+      "capturedAt": "2026-12-05",
+      "sha256": "3c5e13eb17ffde10e05828d89470e7da18e78e16c2ebbb7f8e16b5b2447587ab",
+      "chars": 25418
+    },
+    "claims": [
+      {
+        "quote": "our smartest and most intuitive to use model yet",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GPT‑5.5 was co-designed for, trained with, and served on NVIDIA GB200 and GB300 NVL72 systems.",
+                "found": true,
+                "paragraphs": [
+                  131,
+                  131
+                ]
+              }
+            ],
+            "missing": [
+              "how the model differs in architecture or training from GPT‑5.4"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We’re releasing GPT‑5.5, our smartest and most intuitive to use model yet",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "which measure defines smartest",
+              "how intuitive to use was measured"
+            ]
+          }
+        ],
+        "questions": [
+          "Which measurement is the basis for calling GPT‑5.5 the smartest and most intuitive model, and where are the results?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 matches GPT‑5.4 per-token latency in real-world serving",
+        "paragraphs": [
+          8,
+          8
+        ],
+        "type": "performance",
+        "unit": "per-token latency",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GPT‑5.5 matches GPT‑5.4 per-token latency in real-world serving",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": [
+              "latency figures for either model",
+              "measurement conditions and time window",
+              "which products or traffic were measured"
+            ]
+          }
+        ],
+        "questions": [
+          "What are the measured per-token latency figures for GPT‑5.5 and GPT‑5.4, and under what serving conditions were they taken?"
+        ]
+      },
+      {
+        "quote": "It also uses significantly fewer tokens to complete the same Codex tasks",
+        "paragraphs": [
+          8,
+          8
+        ],
+        "type": "performance",
+        "unit": "tokens",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "It also uses significantly fewer tokens to complete the same Codex tasks",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": [
+              "token counts",
+              "which Codex tasks",
+              "the model compared against in this sentence"
+            ]
+          }
+        ],
+        "questions": [
+          "How many tokens did GPT‑5.5 and the comparison model use on which set of Codex tasks?"
+        ]
+      },
+      {
+        "quote": "nearly 200 trusted early-access partners",
+        "paragraphs": [
+          9,
+          9
+        ],
+        "type": "adoption",
+        "unit": "trusted early-access partners",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "collected feedback on real use cases from nearly 200 trusted early-access partners before release",
+                "found": true,
+                "paragraphs": [
+                  9,
+                  9
+                ]
+              }
+            ],
+            "missing": [
+              "how partners were selected",
+              "whether partners applied or were invited"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "collected feedback on real use cases from nearly 200 trusted early-access partners before release",
+                "found": true,
+                "paragraphs": [
+                  9,
+                  9
+                ]
+              }
+            ],
+            "missing": [
+              "exact count",
+              "whether a partner is an organization or a person",
+              "time window of early access"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What is the exact number of early-access partners, and is each partner an organization or an individual?",
+          "How were the partners chosen and over what period did they have access?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 delivers state-of-the-art intelligence at half the cost of competitive frontier coding models",
+        "paragraphs": [
+          82,
+          82
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On Artificial Analysis's Coding Index, GPT‑5.5 delivers state-of-the-art intelligence at half the cost of competitive frontier coding models.",
+                "found": true,
+                "paragraphs": [
+                  82,
+                  82
+                ]
+              }
+            ],
+            "missing": [
+              "which models are the comparison",
+              "what cost is counted (price per token or cost to run the index)",
+              "the index scores"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "is a weighted average of 10 evals ran by an external party: AA-LCR, AA-Omniscience, CritPt, GDPval-AA, GPQA Diamond, Humanity’s Last Exam, IFBench, SciCode, Terminal-Bench Hard, τ²-Bench Telecom.",
+                "found": true,
+                "paragraphs": [
+                  83,
+                  83
+                ]
+              }
+            ],
+            "missing": [
+              "the Coding Index score and cost figures",
+              "definition of the Coding Index (the text defines the Intelligence Index)",
+              "configuration used"
+            ]
+          }
+        ],
+        "questions": [
+          "Which models does 'competitive frontier coding models' refer to, and what were the cost and score figures for each?",
+          "Is the cost the list price per token or the total cost of running the index?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 is our strongest agentic coding model to date",
+        "paragraphs": [
+          85,
+          85
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Across all three evals, GPT‑5.5 improves on GPT‑5.4’s scores while using fewer tokens.",
+                "found": true,
+                "paragraphs": [
+                  86,
+                  86
+                ]
+              },
+              {
+                "quote": "SWE-Bench Pro (Public) *",
+                "found": true,
+                "paragraphs": [
+                  159,
+                  159
+                ]
+              },
+              {
+                "quote": "Terminal-Bench 2.0",
+                "found": true,
+                "paragraphs": [
+                  17,
+                  17
+                ]
+              },
+              {
+                "quote": "Expert-SWE (Internal)",
+                "found": true,
+                "paragraphs": [
+                  24,
+                  24
+                ]
+              }
+            ],
+            "missing": [
+              "code or harness for the evals",
+              "token counts"
+            ]
+          }
+        ],
+        "questions": [
+          "Are the harness and settings for the three coding evals published so the scores can be rerun?"
+        ]
+      },
+      {
+        "quote": "it achieves a state-of-the-art accuracy of 82.7%",
+        "paragraphs": [
+          85,
+          85
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Terminal-Bench 2.0",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases.",
+                "found": true,
+                "paragraphs": [
+                  479,
+                  479
+                ]
+              },
+              {
+                "quote": "75.1%",
+                "found": true,
+                "paragraphs": [
+                  19,
+                  19
+                ]
+              },
+              {
+                "quote": "69.4%",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "harness and code",
+              "number of runs",
+              "how competitor scores were obtained"
+            ]
+          }
+        ],
+        "questions": [
+          "Which harness and how many runs produced the 82.7% score, and who ran the competitor models?"
+        ]
+      },
+      {
+        "quote": "it reaches 58.6%, solving more tasks end-to-end in a single pass than previous models",
+        "paragraphs": [
+          85,
+          85
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "SWE-Bench Pro",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "SWE-Bench Pro (Public) *",
+                "found": true,
+                "paragraphs": [
+                  159,
+                  159
+                ]
+              },
+              {
+                "quote": "57.7%",
+                "found": true,
+                "paragraphs": [
+                  161,
+                  161
+                ]
+              },
+              {
+                "quote": "64.3%",
+                "found": true,
+                "paragraphs": [
+                  164,
+                  164
+                ]
+              },
+              {
+                "quote": "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases.",
+                "found": true,
+                "paragraphs": [
+                  479,
+                  479
+                ]
+              }
+            ],
+            "missing": [
+              "which models count as previous models",
+              "harness and code",
+              "number of runs"
+            ]
+          }
+        ],
+        "questions": [
+          "Does 'previous models' mean earlier models from the same company only, given the table lists a 64.3% score for another model?"
+        ]
+      },
+      {
+        "quote": "a median estimated human completion time of 20 hours",
+        "paragraphs": [
+          85,
+          85
+        ],
+        "type": "other",
+        "unit": "hours",
+        "subject": "Expert-SWE",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On Expert-SWE, our internal frontier eval for long-horizon coding tasks with a median estimated human completion time of 20 hours, GPT‑5.5 also outperforms GPT‑5.4.",
+                "found": true,
+                "paragraphs": [
+                  85,
+                  85
+                ]
+              },
+              {
+                "quote": "Expert-SWE (Internal)",
+                "found": true,
+                "paragraphs": [
+                  24,
+                  24
+                ]
+              }
+            ],
+            "missing": [
+              "the tasks",
+              "who estimated completion time and how",
+              "number of tasks"
+            ]
+          }
+        ],
+        "questions": [
+          "How many tasks are in Expert-SWE, who estimated the human completion times, and will the eval be released?"
+        ]
+      },
+      {
+        "quote": "73.1%",
+        "paragraphs": [
+          25,
+          25
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Expert-SWE (Internal)",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Expert-SWE (Internal)",
+                "found": true,
+                "paragraphs": [
+                  24,
+                  24
+                ]
+              },
+              {
+                "quote": "our internal frontier eval for long-horizon coding tasks",
+                "found": true,
+                "paragraphs": [
+                  85,
+                  85
+                ]
+              }
+            ],
+            "missing": [
+              "public access to the eval",
+              "scoring method",
+              "results for models from other companies"
+            ]
+          }
+        ],
+        "questions": [
+          "What does the Expert-SWE percentage measure, and can outside parties run the eval?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 improves on GPT‑5.4’s scores while using fewer tokens",
+        "paragraphs": [
+          86,
+          86
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Across all three evals, GPT‑5.5 improves on GPT‑5.4’s scores while using fewer tokens.",
+                "found": true,
+                "paragraphs": [
+                  86,
+                  86
+                ]
+              },
+              {
+                "quote": "58.6%",
+                "found": true,
+                "paragraphs": [
+                  85,
+                  85
+                ]
+              },
+              {
+                "quote": "57.7%",
+                "found": true,
+                "paragraphs": [
+                  161,
+                  161
+                ]
+              }
+            ],
+            "missing": [
+              "token counts for either model",
+              "code and configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "How many tokens did each model use on each of the three evals?"
+        ]
+      },
+      {
+        "quote": "resolving the work in one shot in about 20 minutes",
+        "paragraphs": [
+          95,
+          95
+        ],
+        "type": "performance",
+        "unit": "minutes",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "merged a branch with hundreds of frontend and refactor changes into a main branch that had also changed substantially, resolving the work in one shot in about 20 minutes",
+                "found": true,
+                "paragraphs": [
+                  95,
+                  95
+                ]
+              }
+            ],
+            "missing": [
+              "the repository and branches",
+              "exact number of changes",
+              "how correctness of the merge was checked"
+            ]
+          }
+        ],
+        "questions": [
+          "How many changes were in the merged branch, and how was the result of the merge verified?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 was noticeably stronger than GPT‑5.4 and Claude Opus 4.7 at reasoning and autonomy",
+        "paragraphs": [
+          96,
+          96
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Senior engineers who tested the model said GPT‑5.5 was noticeably stronger than GPT‑5.4 and Claude Opus 4.7 at reasoning and autonomy",
+                "found": true,
+                "paragraphs": [
+                  96,
+                  96
+                ]
+              }
+            ],
+            "missing": [
+              "number of engineers",
+              "who employs them",
+              "tasks and method of comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "How many engineers gave this assessment, where do they work, and on what tasks were the three models compared?"
+        ]
+      },
+      {
+        "quote": "returned to a 12-diff stack that was nearly complete",
+        "paragraphs": [
+          96,
+          96
+        ],
+        "type": "performance",
+        "unit": "diffs",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "an engineer asked it to re-architect a comment system in a collaborative markdown editor and returned to a 12-diff stack that was nearly complete",
+                "found": true,
+                "paragraphs": [
+                  96,
+                  96
+                ]
+              }
+            ],
+            "missing": [
+              "the prompt and codebase",
+              "what 'nearly complete' means",
+              "elapsed time"
+            ]
+          }
+        ],
+        "questions": [
+          "What remained to be done on the 12-diff stack, and how long did the model work on it?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 is better than GPT‑5.4 at generating documents, spreadsheets, and slide presentations",
+        "paragraphs": [
+          100,
+          100
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Codex, GPT‑5.5 is better than GPT‑5.4 at generating documents, spreadsheets, and slide presentations.",
+                "found": true,
+                "paragraphs": [
+                  100,
+                  100
+                ]
+              }
+            ],
+            "missing": [
+              "the measure used",
+              "scores",
+              "test set"
+            ]
+          }
+        ],
+        "questions": [
+          "What measurement shows GPT‑5.5 is better at documents, spreadsheets and slides, and what were the scores?"
+        ]
+      },
+      {
+        "quote": "more than 85% of the company uses Codex every week",
+        "paragraphs": [
+          101,
+          101
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Codex",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Today, more than 85% of the company uses Codex every week across functions including software engineering, finance, communications, marketing, data science, and product management.",
+                "found": true,
+                "paragraphs": [
+                  101,
+                  101
+                ]
+              }
+            ],
+            "missing": [
+              "whether use of Codex is required or expected of employees",
+              "whether Codex is built into internal tools by default"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Today, more than 85% of the company uses Codex every week",
+                "found": true,
+                "paragraphs": [
+                  101,
+                  101
+                ]
+              }
+            ],
+            "missing": [
+              "headcount the percentage is taken from",
+              "what counts as using Codex",
+              "whether the figure is one week or an average"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What counts as 'using Codex' in a week, and what headcount is the 85% taken from?",
+          "Is Codex use required or built into default internal tools at the company?"
+        ]
+      },
+      {
+        "quote": "review 24,771 K-1 tax forms totaling 71,637 pages",
+        "paragraphs": [
+          101,
+          101
+        ],
+        "type": "other",
+        "unit": "K-1 tax forms",
+        "subject": "Codex",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Finance, the team used Codex to review 24,771 K-1 tax forms totaling 71,637 pages",
+                "found": true,
+                "paragraphs": [
+                  101,
+                  101
+                ]
+              }
+            ],
+            "missing": [
+              "what the review consisted of",
+              "which model was used",
+              "how review accuracy was checked"
+            ]
+          }
+        ],
+        "questions": [
+          "What did the review of the forms consist of, and how was its accuracy checked?"
+        ]
+      },
+      {
+        "quote": "helped the team accelerate the task by two weeks compared to the prior year",
+        "paragraphs": [
+          101,
+          101
+        ],
+        "type": "performance",
+        "unit": "weeks",
+        "subject": "Codex",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "using a workflow that excluded personal information and helped the team accelerate the task by two weeks compared to the prior year",
+                "found": true,
+                "paragraphs": [
+                  101,
+                  101
+                ]
+              }
+            ],
+            "missing": [
+              "how long the task took in the prior year",
+              "whether the number of forms and staff were the same in both years"
+            ]
+          }
+        ],
+        "questions": [
+          "How long did the task take in the prior year and this year, and were the volume of forms and the team size comparable?"
+        ]
+      },
+      {
+        "quote": "saving 5-10 hours a week",
+        "paragraphs": [
+          101,
+          101
+        ],
+        "type": "performance",
+        "unit": "hours a week",
+        "subject": "",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On the Go-to-Market team, an employee automated generating weekly business reports, saving 5-10 hours a week.",
+                "found": true,
+                "paragraphs": [
+                  101,
+                  101
+                ]
+              }
+            ],
+            "missing": [
+              "how the saved time was measured",
+              "which product or model was used",
+              "whether the figure is for one employee or a team"
+            ]
+          }
+        ],
+        "questions": [
+          "How were the 5-10 hours measured, and do they apply to one employee or to a team?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 scores 84.9%",
+        "paragraphs": [
+          104,
+          104
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "GDPval",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GDPval (wins or ties)",
+                "found": true,
+                "paragraphs": [
+                  31,
+                  31
+                ]
+              },
+              {
+                "quote": "which tests agents’ abilities to produce well-specified knowledge work across 44 occupations, GPT‑5.5 scores 84.9%",
+                "found": true,
+                "paragraphs": [
+                  104,
+                  104
+                ]
+              },
+              {
+                "quote": "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases.",
+                "found": true,
+                "paragraphs": [
+                  479,
+                  479
+                ]
+              }
+            ],
+            "missing": [
+              "who or what the wins or ties are against",
+              "who judged the outputs",
+              "code and task set"
+            ]
+          }
+        ],
+        "questions": [
+          "In 'wins or ties', what is the model compared against, and who judges the comparison?"
+        ]
+      },
+      {
+        "quote": "it reaches 78.7%",
+        "paragraphs": [
+          104,
+          104
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "OSWorld-Verified",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On OSWorld-Verified, which measures whether a model can operate real computer environments on its own, it reaches 78.7%.",
+                "found": true,
+                "paragraphs": [
+                  104,
+                  104
+                ]
+              },
+              {
+                "quote": "78.0%",
+                "found": true,
+                "paragraphs": [
+                  43,
+                  43
+                ]
+              },
+              {
+                "quote": "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases.",
+                "found": true,
+                "paragraphs": [
+                  479,
+                  479
+                ]
+              }
+            ],
+            "missing": [
+              "harness and code",
+              "number of runs",
+              "source of the competitor score"
+            ]
+          }
+        ],
+        "questions": [
+          "What harness produced the 78.7% score, and where does the 78.0% score for the other model come from?"
+        ]
+      },
+      {
+        "quote": "it reaches 98.0% without prompt tuning",
+        "paragraphs": [
+          104,
+          104
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Tau2-bench Telecom",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Tau2-bench Telecom was run without prompt tuning (and GPT‑4.1 as user model).",
+                "found": true,
+                "paragraphs": [
+                  105,
+                  105
+                ]
+              },
+              {
+                "quote": "*** Tau2-bench telecom: results for 5.5 and 5.4 with original prompts i.e no prompt adjustment. This omits results from other labs that were evaluated with prompt adjustments.",
+                "found": true,
+                "paragraphs": [
+                  284,
+                  284
+                ]
+              },
+              {
+                "quote": "92.8%",
+                "found": true,
+                "paragraphs": [
+                  278,
+                  278
+                ]
+              }
+            ],
+            "missing": [
+              "results from other labs",
+              "code",
+              "number of runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What do other labs' models score on Tau2-bench Telecom with the original prompts?"
+        ]
+      },
+      {
+        "quote": "60.0% on FinanceAgent, 88.5% on internal investment-banking modeling tasks, and 54.1% on OfficeQA Pro",
+        "paragraphs": [
+          104,
+          104
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "FinanceAgent v1.1",
+                "found": true,
+                "paragraphs": [
+                  196,
+                  196
+                ]
+              },
+              {
+                "quote": "64.4%",
+                "found": true,
+                "paragraphs": [
+                  201,
+                  201
+                ]
+              },
+              {
+                "quote": "Investment Banking Modeling Tasks (Internal)",
+                "found": true,
+                "paragraphs": [
+                  203,
+                  203
+                ]
+              },
+              {
+                "quote": "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases.",
+                "found": true,
+                "paragraphs": [
+                  479,
+                  479
+                ]
+              }
+            ],
+            "missing": [
+              "the internal investment-banking tasks",
+              "scoring method",
+              "code"
+            ]
+          }
+        ],
+        "questions": [
+          "What are the internal investment-banking modeling tasks and how are they scored?"
+        ]
+      },
+      {
+        "quote": "testers found GPT‑5.5 Pro’s responses significantly more comprehensive, well-structured, accurate, relevant, and useful",
+        "paragraphs": [
+          103,
+          103
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5 Pro",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Compared to GPT‑5.4 Pro, testers found GPT‑5.5 Pro’s responses significantly more comprehensive, well-structured, accurate, relevant, and useful",
+                "found": true,
+                "paragraphs": [
+                  103,
+                  103
+                ]
+              }
+            ],
+            "missing": [
+              "number of testers",
+              "rating method",
+              "scores"
+            ]
+          }
+        ],
+        "questions": [
+          "How many testers rated the responses, by what method, and what were the ratings?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 is better at persisting across that loop than other models",
+        "paragraphs": [
+          107,
+          107
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GPT‑5.5 is better at persisting across that loop than other models.",
+                "found": true,
+                "paragraphs": [
+                  107,
+                  107
+                ]
+              }
+            ],
+            "missing": [
+              "which other models",
+              "the measure of persistence"
+            ]
+          }
+        ],
+        "questions": [
+          "Which models were compared, and what measurement shows GPT‑5.5 persists better?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 shows a clear improvement over GPT‑5.4 on GeneBench",
+        "paragraphs": [
+          108,
+          108
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GeneBench",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "25.0%",
+                "found": true,
+                "paragraphs": [
+                  294,
+                  294
+                ]
+              },
+              {
+                "quote": "19.0%",
+                "found": true,
+                "paragraphs": [
+                  295,
+                  295
+                ]
+              },
+              {
+                "quote": "a new eval focusing on multi-stage scientific data analysis in genetics and quantitative biology",
+                "found": true,
+                "paragraphs": [
+                  108,
+                  108
+                ]
+              }
+            ],
+            "missing": [
+              "scores for models from other companies",
+              "configuration and code",
+              "who built the eval"
+            ]
+          }
+        ],
+        "questions": [
+          "Who built GeneBench, and how do models from other companies score on it?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 achieved leading performance among models with published scores",
+        "paragraphs": [
+          109,
+          109
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "BixBench",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "a benchmark designed around real-world bioinformatics and data analysis, GPT‑5.5 achieved leading performance among models with published scores",
+                "found": true,
+                "paragraphs": [
+                  109,
+                  109
+                ]
+              },
+              {
+                "quote": "80.5%",
+                "found": true,
+                "paragraphs": [
+                  238,
+                  238
+                ]
+              },
+              {
+                "quote": "74.0%",
+                "found": true,
+                "paragraphs": [
+                  316,
+                  316
+                ]
+              }
+            ],
+            "missing": [
+              "the published scores of other models",
+              "which models have published scores",
+              "configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Which other models have published BixBench scores, and what are they?"
+        ]
+      },
+      {
+        "quote": "a gene-expression dataset with 62 samples and nearly 28,000 genes",
+        "paragraphs": [
+          112,
+          112
+        ],
+        "type": "other",
+        "unit": "samples",
+        "subject": "GPT‑5.5 Pro",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "work he said would have taken his team months",
+                "found": true,
+                "paragraphs": [
+                  112,
+                  112
+                ]
+              }
+            ],
+            "missing": [
+              "the dataset and report",
+              "how long the model took",
+              "how the report's findings were checked"
+            ]
+          }
+        ],
+        "questions": [
+          "How long did the analysis take with GPT‑5.5 Pro, and have the report's findings been independently checked?"
+        ]
+      },
+      {
+        "quote": "build an algebraic-geometry app from a single prompt in 11 minutes",
+        "paragraphs": [
+          113,
+          113
+        ],
+        "type": "performance",
+        "unit": "minutes",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Make an app which draws two quadratic surfaces and colors in red the intersection curve. Use computational Riemann-Roch theorem to convert this into Weierstrass curve.",
+                "found": true,
+                "paragraphs": [
+                  117,
+                  117
+                ]
+              },
+              {
+                "quote": "used GPT‑5.5 in Codex to build an algebraic-geometry app from a single prompt in 11 minutes",
+                "found": true,
+                "paragraphs": [
+                  113,
+                  113
+                ]
+              }
+            ],
+            "missing": [
+              "the resulting code",
+              "Codex settings used",
+              "whether the output was correct on the first run"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the resulting app's code available, and which Codex settings were used for the 11-minute run?"
+        ]
+      },
+      {
+        "quote": "increasing token generation speeds by over 20%",
+        "paragraphs": [
+          132,
+          132
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Codex",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Before GPT‑5.5, we split requests on an accelerator into a fixed number of chunks to balance work across computing cores",
+                "found": true,
+                "paragraphs": [
+                  132,
+                  132
+                ]
+              },
+              {
+                "quote": "The effort had an outsized impact, increasing token generation speeds by over 20%.",
+                "found": true,
+                "paragraphs": [
+                  132,
+                  132
+                ]
+              }
+            ],
+            "missing": [
+              "baseline speed",
+              "which models and hardware the 20% applies to",
+              "measurement window"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Codex analyzed weeks’ worth of production traffic patterns and wrote custom heuristic algorithms to optimally partition and balance work.",
+                "found": true,
+                "paragraphs": [
+                  132,
+                  132
+                ]
+              }
+            ],
+            "missing": [
+              "the heuristics",
+              "before and after speed figures"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the token generation speeds before and after the change, and on which models and hardware?"
+        ]
+      },
+      {
+        "quote": "We are deploying industry-leading safeguards for this level of cyber capability",
+        "paragraphs": [
+          138,
+          138
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We are deploying industry-leading safeguards for this level of cyber capability.",
+                "found": true,
+                "paragraphs": [
+                  138,
+                  138
+                ]
+              }
+            ],
+            "missing": [
+              "what the safeguards were compared against",
+              "the measure used for the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "Against which other companies' safeguards was the comparison made, and on what measure?"
+        ]
+      },
+      {
+        "quote": "its cybersecurity capabilities are a step up compared to GPT‑5.4",
+        "paragraphs": [
+          141,
+          141
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Capture-the-Flags challenge tasks (Internal)****",
+                "found": true,
+                "paragraphs": [
+                  350,
+                  350
+                ]
+              },
+              {
+                "quote": "88.1%",
+                "found": true,
+                "paragraphs": [
+                  351,
+                  351
+                ]
+              },
+              {
+                "quote": "83.7%",
+                "found": true,
+                "paragraphs": [
+                  352,
+                  352
+                ]
+              },
+              {
+                "quote": "**** An expansion of the hardest CTFs used in system cards with additional hard challenges.",
+                "found": true,
+                "paragraphs": [
+                  364,
+                  364
+                ]
+              }
+            ],
+            "missing": [
+              "the internal challenge tasks",
+              "code and configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Which challenges make up the internal Capture-the-Flags set, and can outside parties run them?"
+        ]
+      },
+      {
+        "quote": "with a 400K context window",
+        "paragraphs": [
+          147,
+          147
+        ],
+        "type": "other",
+        "unit": "context window",
+        "subject": "Codex",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Codex, GPT‑5.5 is available for Plus, Pro, Business, Enterprise, Edu, and Go plans with a 400K context window.",
+                "found": true,
+                "paragraphs": [
+                  147,
+                  147
+                ]
+              },
+              {
+                "quote": "with a 1M context window",
+                "found": true,
+                "paragraphs": [
+                  148,
+                  148
+                ]
+              }
+            ],
+            "missing": [
+              "the unit behind 400K",
+              "why the Codex and API figures differ"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 400K figure in tokens, and why does it differ from the 1M figure given for the API?"
+        ]
+      },
+      {
+        "quote": "generating tokens 1.5x faster for 2.5x the cost",
+        "paragraphs": [
+          147,
+          147
+        ],
+        "type": "performance",
+        "unit": "x",
+        "subject": "Fast mode",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GPT‑5.5 is also available in Fast mode, generating tokens 1.5x faster for 2.5x the cost.",
+                "found": true,
+                "paragraphs": [
+                  147,
+                  147
+                ]
+              }
+            ],
+            "missing": [
+              "base speed the 1.5x is measured against",
+              "base cost the 2.5x is measured against",
+              "whether cost means usage allowance or money"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GPT‑5.5 is also available in Fast mode, generating tokens 1.5x faster for 2.5x the cost.",
+                "found": true,
+                "paragraphs": [
+                  147,
+                  147
+                ]
+              }
+            ],
+            "missing": [
+              "speed figures",
+              "measurement conditions"
+            ]
+          }
+        ],
+        "questions": [
+          "What speed and cost is Fast mode compared against, and is the 2.5x counted in money or in plan usage?"
+        ]
+      },
+      {
+        "quote": "$5 per 1M input tokens and $30 per 1M output tokens",
+        "paragraphs": [
+          148,
+          148
+        ],
+        "type": "financial",
+        "unit": "$ per 1M tokens",
+        "subject": "gpt-5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "For API developers, gpt-5.5 will soon be available in the Responses and Chat Completions APIs at $5 per 1M input tokens and $30 per 1M output tokens, with a 1M context window.",
+                "found": true,
+                "paragraphs": [
+                  148,
+                  148
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Does the price change with prompt length or cached input?"
+        ]
+      },
+      {
+        "quote": "Batch and Flex pricing are available at half the standard API rate, while Priority processing is available at 2.5x the standard rate",
+        "paragraphs": [
+          148,
+          148
+        ],
+        "type": "financial",
+        "unit": "x",
+        "subject": "gpt-5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Batch and Flex pricing are available at half the standard API rate, while Priority processing is available at 2.5x the standard rate.",
+                "found": true,
+                "paragraphs": [
+                  148,
+                  148
+                ]
+              },
+              {
+                "quote": "$5 per 1M input tokens and $30 per 1M output tokens",
+                "found": true,
+                "paragraphs": [
+                  148,
+                  148
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Do the Batch, Flex and Priority multipliers also apply to gpt-5.5-pro?"
+        ]
+      },
+      {
+        "quote": "priced at $30 per 1M input tokens and $180 per 1M output tokens",
+        "paragraphs": [
+          148,
+          148
+        ],
+        "type": "financial",
+        "unit": "$ per 1M tokens",
+        "subject": "gpt-5.5-pro",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We will also release gpt-5.5-pro in the API for even higher accuracy, priced at $30 per 1M input tokens and $180 per 1M output tokens.",
+                "found": true,
+                "paragraphs": [
+                  148,
+                  148
+                ]
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "When will gpt-5.5-pro be available in the API at this price?"
+        ]
+      },
+      {
+        "quote": "While GPT‑5.5 is priced higher than GPT‑5.4, it is both more intelligent and much more token efficient",
+        "paragraphs": [
+          149,
+          149
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "While GPT‑5.5 is priced higher than GPT‑5.4, it is both more intelligent and much more token efficient.",
+                "found": true,
+                "paragraphs": [
+                  149,
+                  149
+                ]
+              },
+              {
+                "quote": "$5 per 1M input tokens and $30 per 1M output tokens",
+                "found": true,
+                "paragraphs": [
+                  148,
+                  148
+                ]
+              }
+            ],
+            "missing": [
+              "GPT‑5.4 price",
+              "token counts behind 'much more token efficient'",
+              "net cost per task"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the GPT‑5.4 price, and what does a typical task cost on each model once token use is counted?"
+        ]
+      },
+      {
+        "quote": "GPT‑5.5 delivers better results with fewer tokens than GPT‑5.4 for most users",
+        "paragraphs": [
+          149,
+          149
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT‑5.5",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In Codex, we have carefully tuned the experience so GPT‑5.5 delivers better results with fewer tokens than GPT‑5.4 for most users",
+                "found": true,
+                "paragraphs": [
+                  149,
+                  149
+                ]
+              }
+            ],
+            "missing": [
+              "share of users meant by 'most'",
+              "how 'better results' was measured",
+              "token counts"
+            ]
+          }
+        ],
+        "questions": [
+          "What share of users is 'most', and how were results and token use measured?"
+        ]
+      },
+      {
+        "quote": "75.3%",
+        "paragraphs": [
+          262,
+          262
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "MCP Atlas",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "** MCP Atlas: results from Scale AI after the latest 2026 April update.",
+                "found": true,
+                "paragraphs": [
+                  283,
+                  283
+                ]
+              },
+              {
+                "quote": "79.1%",
+                "found": true,
+                "paragraphs": [
+                  266,
+                  266
+                ]
+              },
+              {
+                "quote": "78.2%",
+                "found": true,
+                "paragraphs": [
+                  267,
+                  267
+                ]
+              }
+            ],
+            "missing": [
+              "configuration used by the external party",
+              "code"
+            ]
+          }
+        ],
+        "questions": [
+          "What settings were used for each model in the externally run MCP Atlas results?"
+        ]
+      },
+      {
+        "quote": "85.0%",
+        "paragraphs": [
+          473,
+          473
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "ARC-AGI-2 (Verified)",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "ARC-AGI-2 (Verified)",
+                "found": true,
+                "paragraphs": [
+                  472,
+                  472
+                ]
+              },
+              {
+                "quote": "73.3%",
+                "found": true,
+                "paragraphs": [
+                  474,
+                  474
+                ]
+              },
+              {
+                "quote": "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases.",
+                "found": true,
+                "paragraphs": [
+                  479,
+                  479
+                ]
+              }
+            ],
+            "missing": [
+              "who verified the score",
+              "cost per task",
+              "code"
+            ]
+          }
+        ],
+        "questions": [
+          "Who verified the ARC-AGI-2 score and at what cost per task was it reached?"
+        ]
+      },
+      {
+        "quote": "35.4%",
+        "paragraphs": [
+          67,
+          67
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "FrontierMath Tier 4",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "FrontierMath Tier 4",
+                "found": true,
+                "paragraphs": [
+                  66,
+                  66
+                ]
+              },
+              {
+                "quote": "39.6%",
+                "found": true,
+                "paragraphs": [
+                  69,
+                  69
+                ]
+              },
+              {
+                "quote": "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases.",
+                "found": true,
+                "paragraphs": [
+                  479,
+                  479
+                ]
+              }
+            ],
+            "missing": [
+              "who ran the eval",
+              "number of problems",
+              "code"
+            ]
+          }
+        ],
+        "questions": [
+          "Who ran the FrontierMath evaluations for each model, and how many problems are in Tier 4?"
+        ]
+      },
+      {
+        "quote": "45.4%",
+        "paragraphs": [
+          381,
+          381
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Graphwalks BFS 1mil f1",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Graphwalks BFS 1mil f1",
+                "found": true,
+                "paragraphs": [
+                  380,
+                  380
+                ]
+              },
+              {
+                "quote": "41.2% (Opus 4.6)",
+                "found": true,
+                "paragraphs": [
+                  385,
+                  385
+                ]
+              },
+              {
+                "quote": "9.4%",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "why the comparison is an older model version than the column heading",
+              "code and configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Why is the 1mil Graphwalks comparison for a different model version than the one named in the column heading?"
+        ]
+      },
+      {
+        "quote": "41.4%",
+        "paragraphs": [
+          329,
+          329
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Humanity's Last Exam (no tools)",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Humanity's Last Exam (no tools)",
+                "found": true,
+                "paragraphs": [
+                  328,
+                  328
+                ]
+              },
+              {
+                "quote": "46.9%",
+                "found": true,
+                "paragraphs": [
+                  333,
+                  333
+                ]
+              },
+              {
+                "quote": "44.4%",
+                "found": true,
+                "paragraphs": [
+                  334,
+                  334
+                ]
+              },
+              {
+                "quote": "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases.",
+                "found": true,
+                "paragraphs": [
+                  479,
+                  479
+                ]
+              }
+            ],
+            "missing": [
+              "settings used for the other companies' models",
+              "code"
+            ]
+          }
+        ],
+        "questions": [
+          "What settings were used for the other companies' models on Humanity's Last Exam?"
+        ]
+      },
+      {
+        "quote": "83.1%",
+        "paragraphs": [
+          430,
+          430
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "OpenAI MRCR v2 8-needle 64K-128K",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "OpenAI MRCR v2 8-needle 64K-128K",
+                "found": true,
+                "paragraphs": [
+                  429,
+                  429
+                ]
+              },
+              {
+                "quote": "86.0%",
+                "found": true,
+                "paragraphs": [
+                  431,
+                  431
+                ]
+              },
+              {
+                "quote": "Evals of GPT were run with reasoning effort set to xhigh and were conducted in a research environment, which may provide slightly different output from production ChatGPT in some cases.",
+                "found": true,
+                "paragraphs": [
+                  479,
+                  479
+                ]
+              }
+            ],
+            "missing": [
+              "code",
+              "number of runs",
+              "scores for other companies' models in most length ranges"
+            ]
+          }
+        ],
+        "questions": [
+          "How many runs produced each MRCR score, and is the test code published?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 142,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:18.602Z",
+      "inputSha256": "3c5e13eb17ffde10e05828d89470e7da18e78e16c2ebbb7f8e16b5b2447587ab",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

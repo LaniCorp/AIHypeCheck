@@ -1,0 +1,13 @@
+Quillon Assist reaches 400 million monthly users
+
+Today we are sharing a milestone: Quillon Assist, our AI assistant, now reaches 400 million monthly users, making it one of the fastest-growing AI products in the world.
+
+Since March, Assist has been built into Quillon Mail and Quillon Docs and is switched on for every account. A summary panel now appears at the top of each inbox, and every time a summary is shown we count that account as an Assist user for the month. Workspace administrators cannot remove the panel at this time.
+
+Daily usage is up 5x since launch. People are asking Assist to draft replies, summarize long threads and find files, and nine out of ten users say it saves them time.
+
+Businesses are adopting Assist quickly too. More than 60,000 organizations now have Assist seats, and our largest customer has rolled it out to 85,000 employees.
+
+Assist is the new name for the features previously known as Smart Compose and Quick Summary, now brought together in one place with a new conversational panel.
+
+We are just getting started. Later this year Assist will come to Quillon Sheets and Quillon Meet.

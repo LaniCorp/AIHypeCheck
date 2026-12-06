@@ -1,0 +1,1148 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "nvidia-vera-rubin-nvl72-in-mlperf-inference-v6-1--claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "NVIDIA Vera Rubin NVL72 system debuts with leading performance",
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA Vera Rubin NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "In its first MLPerf Inference preview submission",
+              "NVIDIA submitted Vera Rubin NVL72 preview results"
+            ],
+            "missing": [
+              "what a preview submission means for availability of the system"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "NVIDIA Vera Rubin NVL72 delivers up to 3.7x better throughput than GB300 NVL72",
+              "NVIDIA platform results from the following entries: 6.1-0106 and 6.1-0074."
+            ],
+            "missing": [
+              "which systems other than GB300 NVL72 the word leading is measured against",
+              "the ranking or metric that defines leading",
+              "results from other submitters"
+            ]
+          }
+        ],
+        "questions": [
+          "Against which submitted systems, other than GB300 NVL72, is Vera Rubin NVL72 described as leading, and on which metric?"
+        ]
+      },
+      {
+        "quote": "Vera Rubin NVL72 delivers up to 3.7x higher throughput than GB300 NVL72 on Qwen3-VL",
+        "type": "performance",
+        "unit": "x",
+        "subject": "Vera Rubin NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "across offline, server and interactive scenarios, using vLLM with the NVIDIA Dynamo open source inference framework",
+              "MLPerf Inference v6.1, Closed Division.",
+              "NVIDIA platform results from the following entries: 6.1-0106 and 6.1-0074."
+            ],
+            "missing": [
+              "the throughput figures behind the ratio",
+              "which scenario gives 3.7x and what the ratio is in the other scenarios",
+              "the full system and software configuration",
+              "whether the submission code is published"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the throughput ratio in each of the offline, server and interactive scenarios, and which one is the 3.7x figure?",
+          "Where can a reader find the configuration and code for entries 6.1-0106 and 6.1-0074?"
+        ]
+      },
+      {
+        "quote": "On DeepSeek-R1, using the NVIDIA TensorRT-LLM library, throughput is up to 2.5x higher than GB300 NVL72",
+        "type": "performance",
+        "unit": "x",
+        "subject": "Vera Rubin NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "On DeepSeek-R1, using the NVIDIA TensorRT-LLM library, throughput is up to 2.5x higher than GB300 NVL72",
+              "NVIDIA platform results from the following entries: 6.1-0106 and 6.1-0074."
+            ],
+            "missing": [
+              "which scenario gives 2.5x",
+              "the throughput figures behind the ratio",
+              "the lowest ratio measured",
+              "the full system and software configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "In which scenario was the 2.5x figure measured on DeepSeek-R1, and what were the ratios in the other scenarios?"
+        ]
+      },
+      {
+        "quote": "This performance means each Vera Rubin NVL72 rack delivers significantly more tokens, serves more users and generates more revenue than a GB300 NVL72 rack, while lowering cost per token.",
+        "type": "financial",
+        "unit": "",
+        "subject": "Vera Rubin NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "This performance means each Vera Rubin NVL72 rack delivers significantly more tokens, serves more users and generates more revenue than a GB300 NVL72 rack, while lowering cost per token."
+            ],
+            "missing": [
+              "revenue figures per rack",
+              "cost per token for either rack",
+              "rack price and operating cost used",
+              "how users served is counted",
+              "the size of the difference"
+            ]
+          }
+        ],
+        "questions": [
+          "What cost per token does NVIDIA calculate for a Vera Rubin NVL72 rack and for a GB300 NVL72 rack, and what prices and operating costs go into that calculation?"
+        ]
+      },
+      {
+        "quote": "increasing throughput with minimal loss of output quality",
+        "type": "performance",
+        "unit": "",
+        "subject": "NVFP4",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "increasing throughput with minimal loss of output quality",
+              "NVFP4 precision reduces memory footprint across model weights, attention and KV cache"
+            ],
+            "missing": [
+              "the quality metric used",
+              "the measured loss of output quality",
+              "the throughput gain attributed to NVFP4",
+              "the baseline precision"
+            ]
+          }
+        ],
+        "questions": [
+          "How much did output quality change with NVFP4 precision, on which metric and against which baseline precision?"
+        ]
+      },
+      {
+        "quote": "deliver 10x higher packet rates and 3x lower latency than off-the-shelf Ethernet",
+        "type": "performance",
+        "unit": "x",
+        "subject": "NVIDIA NVLink",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "powered by sixth-generation NVIDIA NVLink and NVLink Switch to deliver 10x higher packet rates and 3x lower latency than off-the-shelf Ethernet"
+            ],
+            "missing": [
+              "which Ethernet product and speed is the baseline",
+              "the packet rate and latency figures behind the ratios",
+              "the test setup",
+              "the source of the measurement"
+            ]
+          }
+        ],
+        "questions": [
+          "Which Ethernet equipment was the baseline for the 10x packet rate and 3x latency figures, and how were they measured?"
+        ]
+      },
+      {
+        "quote": "Vera Rubin NVL72 delivered 30x better performance than GB300 NVL72 in preview testing",
+        "type": "performance",
+        "unit": "x",
+        "subject": "Vera Rubin NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "In benchmarks designed to capture this shift, such as SemiAnalysis AgentX, Vera Rubin NVL72 delivered 30x better performance than GB300 NVL72 in preview testing."
+            ],
+            "missing": [
+              "the metric that performance refers to",
+              "who ran the preview testing",
+              "the hardware and software configuration of both systems",
+              "where the results are published",
+              "whether 30x is one benchmark result or several"
+            ]
+          }
+        ],
+        "questions": [
+          "What metric is the 30x figure measured in, who ran the test, and where are the results published?",
+          "Were the two systems tested with the same software stack and model?"
+        ]
+      },
+      {
+        "quote": "NVIDIA GB300 NVL72 scales with leading efficiency",
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA GB300 NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "A 288-GPU submission across four GB300 NVL72 racks achieved 99% scaling efficiency",
+              "NVIDIA platform results from the following entries: 6.1-0073 and 6.1-0074."
+            ],
+            "missing": [
+              "the scaling efficiency of the other systems it is ranked against",
+              "the ranking that defines leading"
+            ]
+          }
+        ],
+        "questions": [
+          "Which other multi-rack submissions is the 99% figure compared with to call it leading?"
+        ]
+      },
+      {
+        "quote": "achieving 99% scaling efficiency in the offline scenario",
+        "type": "performance",
+        "unit": "%",
+        "subject": "GB300 NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "scaled from a single GB300 NVL72 rack (72 GPUs) to four racks (288 GPUs), achieving 99% scaling efficiency in the offline scenario",
+              "NVIDIA platform results from the following entries: 6.1-0073 and 6.1-0074."
+            ],
+            "missing": [
+              "the formula for scaling efficiency",
+              "the throughput figures for one rack and four racks",
+              "scaling efficiency in the server and interactive scenarios",
+              "the networking configuration between racks"
+            ]
+          }
+        ],
+        "questions": [
+          "How is scaling efficiency calculated, and what were the one-rack and four-rack throughput figures?",
+          "What was the scaling efficiency in the server and interactive scenarios?"
+        ]
+      },
+      {
+        "quote": "reaching 0.65 720p videos per second at 5.7 seconds per video",
+        "type": "performance",
+        "unit": "720p videos per second",
+        "subject": "GB300 NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "GB300 NVL72 also demonstrated rack-scale efficiency on the WAN 2.2 text-to-video benchmark",
+              "reaching 0.65 720p videos per second at 5.7 seconds per video"
+            ],
+            "missing": [
+              "the entry number for this result",
+              "video length and settings",
+              "the software configuration",
+              "the scenario measured"
+            ]
+          }
+        ],
+        "questions": [
+          "Which entry holds the WAN 2.2 result, and what video length and settings were used?"
+        ]
+      },
+      {
+        "quote": "9x higher throughput and 7.5x lower latency than a single node",
+        "type": "performance",
+        "unit": "x",
+        "subject": "GB300 NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "9x higher throughput and 7.5x lower latency than a single node"
+            ],
+            "missing": [
+              "what hardware a single node is",
+              "how many nodes or GPUs the rack-scale result used",
+              "the single-node throughput and latency figures",
+              "the entry numbers for both results"
+            ]
+          }
+        ],
+        "questions": [
+          "What hardware is the single node in this comparison, and how many nodes did the rack-scale result use?"
+        ]
+      },
+      {
+        "quote": "GB300 NVL72 performance on Qwen3-VL improved up to 1.6x over v6.0 results",
+        "type": "performance",
+        "unit": "x",
+        "subject": "GB300 NVL72",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "In v6.1, GB300 NVL72 performance on Qwen3-VL improved up to 1.6x over v6.0 results.",
+              "The gains came through lower KV cache precision, additional kernel fusion, better kernels and disaggregated serving with vLLM and NVIDIA Dynamo."
+            ],
+            "missing": [
+              "the entry numbers for the v6.0 and v6.1 results",
+              "which scenario gives 1.6x",
+              "the lowest improvement measured",
+              "whether the hardware configuration was the same in both rounds",
+              "the output quality effect of lower KV cache precision"
+            ]
+          }
+        ],
+        "questions": [
+          "Which v6.0 and v6.1 entries are being compared, and was the hardware identical in both?",
+          "In which scenario was the 1.6x figure measured, and what was the smallest improvement?"
+        ]
+      },
+      {
+        "quote": "Post-submission results, not yet verified by MLCommons, on GPT-OSS-120B and DLRMv3 show further performance gains.",
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT-OSS-120B",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Post-submission results, not yet verified by MLCommons, on GPT-OSS-120B and DLRMv3 show further performance gains."
+            ],
+            "missing": [
+              "the size of the gains",
+              "the system the results were measured on",
+              "the baseline the gains are measured against",
+              "the software configuration",
+              "where the results are published"
+            ]
+          }
+        ],
+        "questions": [
+          "How large are the post-submission gains on GPT-OSS-120B and DLRMv3, on which system, and against which baseline?"
+        ]
+      },
+      {
+        "quote": "two of the most demanding benchmarks in the MLPerf Inference v6.1 suite",
+        "type": "other",
+        "unit": "",
+        "subject": "MLPerf Inference v6.1",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "the measure by which the benchmarks are ranked as most demanding"
+            ]
+          }
+        ],
+        "questions": [
+          "By what measure are DeepSeek-R1 and Qwen3-VL among the most demanding benchmarks in the suite?"
+        ]
+      },
+      {
+        "quote": "19 partners",
+        "type": "other",
+        "unit": "partners",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "The NVIDIA partner ecosystem participated broadly, with 19 partners",
+              "eight of them on multi-node Blackwell NVL72 systems",
+              "demonstrating excellent performance"
+            ],
+            "missing": [
+              "what counts as participating",
+              "which eight partners used multi-node Blackwell NVL72 systems",
+              "the results behind excellent performance"
+            ]
+          }
+        ],
+        "questions": [
+          "Did all 19 partners submit their own MLPerf Inference v6.1 results, and which eight used multi-node Blackwell NVL72 systems?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "NVIDIA",
+      "product": "Vera Rubin NVL72",
+      "kind": "Blog post",
+      "publishedAt": "2026-09-16",
+      "paragraphCount": 33,
+      "title": "NVIDIA Vera Rubin NVL72 in MLPerf Inference v6.1",
+      "url": "https://blogs.nvidia.com/blog/vera-rubin-nvl72-mlperf-inference/",
+      "capturedAt": "2026-12-05",
+      "sha256": "29cb1a554e1b3a274c83d33e7e1ac8d5b0f89ebf0ab0c9221f11c8f24b67303e",
+      "chars": 7514
+    },
+    "claims": [
+      {
+        "quote": "NVIDIA Vera Rubin NVL72 system debuts with leading performance",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA Vera Rubin NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In its first MLPerf Inference preview submission",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              },
+              {
+                "quote": "NVIDIA submitted Vera Rubin NVL72 preview results",
+                "found": true,
+                "paragraphs": [
+                  10,
+                  10
+                ]
+              }
+            ],
+            "missing": [
+              "what a preview submission means for availability of the system"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "NVIDIA Vera Rubin NVL72 delivers up to 3.7x better throughput than GB300 NVL72",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              },
+              {
+                "quote": "NVIDIA platform results from the following entries: 6.1-0106 and 6.1-0074.",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              }
+            ],
+            "missing": [
+              "which systems other than GB300 NVL72 the word leading is measured against",
+              "the ranking or metric that defines leading",
+              "results from other submitters"
+            ]
+          }
+        ],
+        "questions": [
+          "Against which submitted systems, other than GB300 NVL72, is Vera Rubin NVL72 described as leading, and on which metric?"
+        ]
+      },
+      {
+        "quote": "Vera Rubin NVL72 delivers up to 3.7x higher throughput than GB300 NVL72 on Qwen3-VL",
+        "paragraphs": [
+          11,
+          11
+        ],
+        "type": "performance",
+        "unit": "x",
+        "subject": "Vera Rubin NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "across offline, server and interactive scenarios, using vLLM with the NVIDIA Dynamo open source inference framework",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              },
+              {
+                "quote": "MLPerf Inference v6.1, Closed Division.",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              },
+              {
+                "quote": "NVIDIA platform results from the following entries: 6.1-0106 and 6.1-0074.",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              }
+            ],
+            "missing": [
+              "the throughput figures behind the ratio",
+              "which scenario gives 3.7x and what the ratio is in the other scenarios",
+              "the full system and software configuration",
+              "whether the submission code is published"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the throughput ratio in each of the offline, server and interactive scenarios, and which one is the 3.7x figure?",
+          "Where can a reader find the configuration and code for entries 6.1-0106 and 6.1-0074?"
+        ]
+      },
+      {
+        "quote": "On DeepSeek-R1, using the NVIDIA TensorRT-LLM library, throughput is up to 2.5x higher than GB300 NVL72",
+        "paragraphs": [
+          11,
+          11
+        ],
+        "type": "performance",
+        "unit": "x",
+        "subject": "Vera Rubin NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On DeepSeek-R1, using the NVIDIA TensorRT-LLM library, throughput is up to 2.5x higher than GB300 NVL72",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              },
+              {
+                "quote": "NVIDIA platform results from the following entries: 6.1-0106 and 6.1-0074.",
+                "found": true,
+                "paragraphs": [
+                  12,
+                  12
+                ]
+              }
+            ],
+            "missing": [
+              "which scenario gives 2.5x",
+              "the throughput figures behind the ratio",
+              "the lowest ratio measured",
+              "the full system and software configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "In which scenario was the 2.5x figure measured on DeepSeek-R1, and what were the ratios in the other scenarios?"
+        ]
+      },
+      {
+        "quote": "This performance means each Vera Rubin NVL72 rack delivers significantly more tokens, serves more users and generates more revenue than a GB300 NVL72 rack, while lowering cost per token.",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "Vera Rubin NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "This performance means each Vera Rubin NVL72 rack delivers significantly more tokens, serves more users and generates more revenue than a GB300 NVL72 rack, while lowering cost per token.",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              }
+            ],
+            "missing": [
+              "revenue figures per rack",
+              "cost per token for either rack",
+              "rack price and operating cost used",
+              "how users served is counted",
+              "the size of the difference"
+            ]
+          }
+        ],
+        "questions": [
+          "What cost per token does NVIDIA calculate for a Vera Rubin NVL72 rack and for a GB300 NVL72 rack, and what prices and operating costs go into that calculation?"
+        ]
+      },
+      {
+        "quote": "increasing throughput with minimal loss of output quality",
+        "paragraphs": [
+          14,
+          14
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "NVFP4",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "increasing throughput with minimal loss of output quality",
+                "found": true,
+                "paragraphs": [
+                  14,
+                  14
+                ]
+              },
+              {
+                "quote": "NVFP4 precision reduces memory footprint across model weights, attention and KV cache",
+                "found": true,
+                "paragraphs": [
+                  14,
+                  14
+                ]
+              }
+            ],
+            "missing": [
+              "the quality metric used",
+              "the measured loss of output quality",
+              "the throughput gain attributed to NVFP4",
+              "the baseline precision"
+            ]
+          }
+        ],
+        "questions": [
+          "How much did output quality change with NVFP4 precision, on which metric and against which baseline precision?"
+        ]
+      },
+      {
+        "quote": "deliver 10x higher packet rates and 3x lower latency than off-the-shelf Ethernet",
+        "paragraphs": [
+          16,
+          16
+        ],
+        "type": "performance",
+        "unit": "x",
+        "subject": "NVIDIA NVLink",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "powered by sixth-generation NVIDIA NVLink and NVLink Switch to deliver 10x higher packet rates and 3x lower latency than off-the-shelf Ethernet",
+                "found": true,
+                "paragraphs": [
+                  16,
+                  16
+                ]
+              }
+            ],
+            "missing": [
+              "which Ethernet product and speed is the baseline",
+              "the packet rate and latency figures behind the ratios",
+              "the test setup",
+              "the source of the measurement"
+            ]
+          }
+        ],
+        "questions": [
+          "Which Ethernet equipment was the baseline for the 10x packet rate and 3x latency figures, and how were they measured?"
+        ]
+      },
+      {
+        "quote": "Vera Rubin NVL72 delivered 30x better performance than GB300 NVL72 in preview testing",
+        "paragraphs": [
+          18,
+          18
+        ],
+        "type": "performance",
+        "unit": "x",
+        "subject": "Vera Rubin NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In benchmarks designed to capture this shift, such as SemiAnalysis AgentX, Vera Rubin NVL72 delivered 30x better performance than GB300 NVL72 in preview testing.",
+                "found": true,
+                "paragraphs": [
+                  18,
+                  18
+                ]
+              }
+            ],
+            "missing": [
+              "the metric that performance refers to",
+              "who ran the preview testing",
+              "the hardware and software configuration of both systems",
+              "where the results are published",
+              "whether 30x is one benchmark result or several"
+            ]
+          }
+        ],
+        "questions": [
+          "What metric is the 30x figure measured in, who ran the test, and where are the results published?",
+          "Were the two systems tested with the same software stack and model?"
+        ]
+      },
+      {
+        "quote": "NVIDIA GB300 NVL72 scales with leading efficiency",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "NVIDIA GB300 NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "A 288-GPU submission across four GB300 NVL72 racks achieved 99% scaling efficiency",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              },
+              {
+                "quote": "NVIDIA platform results from the following entries: 6.1-0073 and 6.1-0074.",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "the scaling efficiency of the other systems it is ranked against",
+              "the ranking that defines leading"
+            ]
+          }
+        ],
+        "questions": [
+          "Which other multi-rack submissions is the 99% figure compared with to call it leading?"
+        ]
+      },
+      {
+        "quote": "achieving 99% scaling efficiency in the offline scenario",
+        "paragraphs": [
+          21,
+          21
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "GB300 NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "scaled from a single GB300 NVL72 rack (72 GPUs) to four racks (288 GPUs), achieving 99% scaling efficiency in the offline scenario",
+                "found": true,
+                "paragraphs": [
+                  21,
+                  21
+                ]
+              },
+              {
+                "quote": "NVIDIA platform results from the following entries: 6.1-0073 and 6.1-0074.",
+                "found": true,
+                "paragraphs": [
+                  22,
+                  22
+                ]
+              }
+            ],
+            "missing": [
+              "the formula for scaling efficiency",
+              "the throughput figures for one rack and four racks",
+              "scaling efficiency in the server and interactive scenarios",
+              "the networking configuration between racks"
+            ]
+          }
+        ],
+        "questions": [
+          "How is scaling efficiency calculated, and what were the one-rack and four-rack throughput figures?",
+          "What was the scaling efficiency in the server and interactive scenarios?"
+        ]
+      },
+      {
+        "quote": "reaching 0.65 720p videos per second at 5.7 seconds per video",
+        "paragraphs": [
+          24,
+          24
+        ],
+        "type": "performance",
+        "unit": "720p videos per second",
+        "subject": "GB300 NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "GB300 NVL72 also demonstrated rack-scale efficiency on the WAN 2.2 text-to-video benchmark",
+                "found": true,
+                "paragraphs": [
+                  24,
+                  24
+                ]
+              },
+              {
+                "quote": "reaching 0.65 720p videos per second at 5.7 seconds per video",
+                "found": true,
+                "paragraphs": [
+                  24,
+                  24
+                ]
+              }
+            ],
+            "missing": [
+              "the entry number for this result",
+              "video length and settings",
+              "the software configuration",
+              "the scenario measured"
+            ]
+          }
+        ],
+        "questions": [
+          "Which entry holds the WAN 2.2 result, and what video length and settings were used?"
+        ]
+      },
+      {
+        "quote": "9x higher throughput and 7.5x lower latency than a single node",
+        "paragraphs": [
+          24,
+          24
+        ],
+        "type": "performance",
+        "unit": "x",
+        "subject": "GB300 NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "9x higher throughput and 7.5x lower latency than a single node",
+                "found": true,
+                "paragraphs": [
+                  24,
+                  24
+                ]
+              }
+            ],
+            "missing": [
+              "what hardware a single node is",
+              "how many nodes or GPUs the rack-scale result used",
+              "the single-node throughput and latency figures",
+              "the entry numbers for both results"
+            ]
+          }
+        ],
+        "questions": [
+          "What hardware is the single node in this comparison, and how many nodes did the rack-scale result use?"
+        ]
+      },
+      {
+        "quote": "GB300 NVL72 performance on Qwen3-VL improved up to 1.6x over v6.0 results",
+        "paragraphs": [
+          27,
+          27
+        ],
+        "type": "performance",
+        "unit": "x",
+        "subject": "GB300 NVL72",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "In v6.1, GB300 NVL72 performance on Qwen3-VL improved up to 1.6x over v6.0 results.",
+                "found": true,
+                "paragraphs": [
+                  27,
+                  27
+                ]
+              },
+              {
+                "quote": "The gains came through lower KV cache precision, additional kernel fusion, better kernels and disaggregated serving with vLLM and NVIDIA Dynamo.",
+                "found": true,
+                "paragraphs": [
+                  27,
+                  27
+                ]
+              }
+            ],
+            "missing": [
+              "the entry numbers for the v6.0 and v6.1 results",
+              "which scenario gives 1.6x",
+              "the lowest improvement measured",
+              "whether the hardware configuration was the same in both rounds",
+              "the output quality effect of lower KV cache precision"
+            ]
+          }
+        ],
+        "questions": [
+          "Which v6.0 and v6.1 entries are being compared, and was the hardware identical in both?",
+          "In which scenario was the 1.6x figure measured, and what was the smallest improvement?"
+        ]
+      },
+      {
+        "quote": "Post-submission results, not yet verified by MLCommons, on GPT-OSS-120B and DLRMv3 show further performance gains.",
+        "paragraphs": [
+          28,
+          28
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "GPT-OSS-120B",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Post-submission results, not yet verified by MLCommons, on GPT-OSS-120B and DLRMv3 show further performance gains.",
+                "found": true,
+                "paragraphs": [
+                  28,
+                  28
+                ]
+              }
+            ],
+            "missing": [
+              "the size of the gains",
+              "the system the results were measured on",
+              "the baseline the gains are measured against",
+              "the software configuration",
+              "where the results are published"
+            ]
+          }
+        ],
+        "questions": [
+          "How large are the post-submission gains on GPT-OSS-120B and DLRMv3, on which system, and against which baseline?"
+        ]
+      },
+      {
+        "quote": "two of the most demanding benchmarks in the MLPerf Inference v6.1 suite",
+        "paragraphs": [
+          10,
+          10
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "MLPerf Inference v6.1",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "the measure by which the benchmarks are ranked as most demanding"
+            ]
+          }
+        ],
+        "questions": [
+          "By what measure are DeepSeek-R1 and Qwen3-VL among the most demanding benchmarks in the suite?"
+        ]
+      },
+      {
+        "quote": "19 partners",
+        "paragraphs": [
+          31,
+          31
+        ],
+        "type": "other",
+        "unit": "partners",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The NVIDIA partner ecosystem participated broadly, with 19 partners",
+                "found": true,
+                "paragraphs": [
+                  31,
+                  31
+                ]
+              },
+              {
+                "quote": "eight of them on multi-node Blackwell NVL72 systems",
+                "found": true,
+                "paragraphs": [
+                  31,
+                  31
+                ]
+              },
+              {
+                "quote": "demonstrating excellent performance",
+                "found": true,
+                "paragraphs": [
+                  31,
+                  31
+                ]
+              }
+            ],
+            "missing": [
+              "what counts as participating",
+              "which eight partners used multi-node Blackwell NVL72 systems",
+              "the results behind excellent performance"
+            ]
+          }
+        ],
+        "questions": [
+          "Did all 19 partners submit their own MLPerf Inference v6.1 results, and which eight used multi-node Blackwell NVL72 systems?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 42,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:16.591Z",
+      "inputSha256": "29cb1a554e1b3a274c83d33e7e1ac8d5b0f89ebf0ab0c9221f11c8f24b67303e",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

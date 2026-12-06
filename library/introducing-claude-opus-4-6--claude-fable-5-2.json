@@ -1,0 +1,2674 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "introducing-claude-opus-4-6--claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "We’re upgrading our smartest model.",
+        "type": "performance",
+        "unit": "",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "The new Claude Opus 4.6 improves on its predecessor’s coding skills.",
+              "its own predecessor (Claude Opus 4.5)"
+            ],
+            "missing": []
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "We’re upgrading our smartest model."
+            ],
+            "missing": [
+              "the measure behind \"smartest\"",
+              "the models it is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "Which measurement is \"smartest\" based on, and which models were compared?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 features a 1M token context window in beta",
+        "type": "other",
+        "unit": "token",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "in a first for our Opus-class models, Opus 4.6 features a 1M token context window in beta",
+              "Opus 4.6 is our first Opus-class model with 1M token context.",
+              "The 1M token context window is currently available in beta on the Claude Developer Platform only."
+            ],
+            "missing": [
+              "the context window size of the previous Opus-class model"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the context window of the previous Opus-class model, and when does the 1M window leave beta?"
+        ]
+      },
+      {
+        "quote": "it achieves the highest score on the agentic coding evaluation Terminal-Bench 2.0",
+        "type": "performance",
+        "unit": "",
+        "subject": "Terminal-Bench 2.0",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "We report both scores reproduced on our infrastructure and published scores from other labs.",
+              "All runs used the Terminus-2 harness, except for OpenAI’s Codex CLI.",
+              "All experiments used 1× guaranteed / 3× ceiling resource allocation and 5–15 samples per task across staggered batches."
+            ],
+            "missing": [
+              "the score itself",
+              "the scores of the other models",
+              "which scores were reproduced and which were taken from other labs",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the Terminal-Bench 2.0 scores for each model, and which of them were reproduced rather than taken from other labs?",
+          "Is the code and configuration for these runs published?"
+        ]
+      },
+      {
+        "quote": "leads all other frontier models on Humanity’s Last Exam",
+        "type": "performance",
+        "unit": "",
+        "subject": "Humanity’s Last Exam",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Claude models run “with tools” were run with web search, web fetch, code execution, programmatic tool calling, context compaction triggered at 50k tokens up to 3M total tokens, max reasoning effort, and adaptive thinking enabled.",
+              "A domain blocklist was used to decontaminate eval results.",
+              "Updated reported score for Opus 4.6 for HLE with tools (53.1% to 53.0%)."
+            ],
+            "missing": [
+              "the scores of the other models",
+              "the configuration used for the other models",
+              "the domain blocklist",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What scores did the other frontier models get, and were they run with the same tools and settings?",
+          "Is the domain blocklist published?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 outperforms the industry’s next-best model (OpenAI’s GPT-5.2) by around 144 Elo points",
+        "type": "performance",
+        "unit": "Elo points",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Run independently by Artificial Analysis. See here for full methodological details.",
+              "This translates into Claude Opus 4.6 obtaining a higher score than GPT-5.2 on this eval approximately 70% of the time (where 50% of the time would have implied parity in the scores).",
+              "For GPT-5.2 and Gemini 3 Pro models, we compared the best reported model version in the charts and table."
+            ],
+            "missing": [
+              "the absolute Elo scores",
+              "the methodology itself, which is referenced but not included",
+              "the date of the run",
+              "the model settings used"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the absolute GDPval-AA Elo scores for each model, and on what date were they measured?",
+          "Which version and settings of GPT-5.2 were used?"
+        ]
+      },
+      {
+        "quote": "its own predecessor (Claude Opus 4.5) by 190 points",
+        "type": "performance",
+        "unit": "points",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Run independently by Artificial Analysis. See here for full methodological details."
+            ],
+            "missing": [
+              "the absolute Elo scores",
+              "the methodology itself, which is referenced but not included",
+              "the model settings used"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the absolute GDPval-AA scores for Claude Opus 4.6 and Claude Opus 4.5, and with which settings was each run?"
+        ]
+      },
+      {
+        "quote": "obtaining a higher score than GPT-5.2 on this eval approximately 70% of the time",
+        "type": "performance",
+        "unit": "% of the time",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "where 50% of the time would have implied parity in the scores",
+              "Run independently by Artificial Analysis. See here for full methodological details."
+            ],
+            "missing": [
+              "the number of tasks compared",
+              "how the 70% figure is derived from the Elo difference"
+            ]
+          }
+        ],
+        "questions": [
+          "How many tasks does the 70% figure cover, and how was it calculated from the Elo difference?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 also performs better than any other model on BrowseComp",
+        "type": "performance",
+        "unit": "",
+        "subject": "BrowseComp",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Claude models were run with web search, web fetch, programmatic tool calling, context compaction triggered at 50k tokens up to 10M total tokens, max reasoning effort, and no thinking enabled.",
+              "Adding a multi-agent harness increased scores to 86.8%."
+            ],
+            "missing": [
+              "the score without the multi-agent harness",
+              "the scores of the other models",
+              "the configuration used for the other models",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the BrowseComp score without the multi-agent harness, and what did the other models score?",
+          "Were the other models run with the same tools?"
+        ]
+      },
+      {
+        "quote": "Adding a multi-agent harness increased scores to 86.8%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "BrowseComp",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "Claude models were run with web search, web fetch, programmatic tool calling, context compaction triggered at 50k tokens up to 10M total tokens, max reasoning effort, and no thinking enabled.",
+              "See system card for more details."
+            ],
+            "missing": [
+              "the score before the harness was added",
+              "a description of the multi-agent harness",
+              "code for the harness"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the score before the multi-agent harness was added, and is the harness published?"
+        ]
+      },
+      {
+        "quote": "an overall safety profile as good as, or better than, any other frontier model in the industry",
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "an overall safety profile as good as, or better than, any other frontier model in the industry",
+              "A detailed description of all capability and safety evaluations is available in the Claude Opus 4.6 system card."
+            ],
+            "missing": [
+              "the scores behind the comparison",
+              "which other models were evaluated",
+              "the evaluation configuration, which is referenced but not included"
+            ]
+          }
+        ],
+        "questions": [
+          "Which other frontier models were put through the same safety evaluations, and what were their scores?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 is state-of-the-art on real-world work tasks across several professional domains.",
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Opus 4.6 is state-of-the-art on real-world work tasks across several professional domains."
+            ],
+            "missing": [
+              "the evaluation this sentence refers to",
+              "the scores",
+              "the list of domains"
+            ]
+          }
+        ],
+        "questions": [
+          "Which evaluation and which domains does this statement refer to?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 gets the highest score in the industry for deep, multi-step agentic search.",
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Opus 4.6 gets the highest score in the industry for deep, multi-step agentic search."
+            ],
+            "missing": [
+              "the evaluation this sentence refers to",
+              "the score",
+              "the scores of the other models"
+            ]
+          }
+        ],
+        "questions": [
+          "Which evaluation is this, and what did each model score on it?"
+        ]
+      },
+      {
+        "quote": "Pricing remains the same at $5/$25 per million tokens",
+        "type": "financial",
+        "unit": "per million tokens",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Pricing remains the same at $5/$25 per million tokens; for full details, see our pricing page.",
+              "Premium pricing applies for prompts exceeding 200k tokens ($10/$37.50 per million input/output tokens)"
+            ],
+            "missing": [
+              "which of the two figures is input and which is output in this sentence",
+              "the full pricing details, which are referenced but not included"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "the earlier price it is said to be the same as"
+            ]
+          }
+        ],
+        "questions": [
+          "Is $5 the input price and $25 the output price, and which earlier model's price is this the same as?"
+        ]
+      },
+      {
+        "quote": "Premium pricing applies for prompts exceeding 200k tokens ($10/$37.50 per million input/output tokens)",
+        "type": "financial",
+        "unit": "per million input/output tokens",
+        "subject": "1M token context (beta)",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Defined",
+            "evidence": [
+              "Premium pricing applies for prompts exceeding 200k tokens ($10/$37.50 per million input/output tokens), available only on the Claude Platform."
+            ],
+            "missing": [
+              "whether the premium price applies to the whole prompt or only to the tokens above 200k"
+            ]
+          }
+        ],
+        "questions": [
+          "Does the premium price apply to every token in a prompt over 200k tokens, or only to the tokens beyond 200k?"
+        ]
+      },
+      {
+        "quote": "US-only inference is available at 1.1× token pricing",
+        "type": "financial",
+        "unit": "×",
+        "subject": "US-only inference",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "For workloads that need to run in the United States, US-only inference is available at 1.1× token pricing."
+            ],
+            "missing": [
+              "the base price the 1.1× figure multiplies",
+              "whether it also applies on top of premium pricing"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 1.1× multiplier applied to the standard price, and does it stack with the premium price for prompts over 200k tokens?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 supports outputs of up to 128k tokens",
+        "type": "other",
+        "unit": "tokens",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "the previous output limit"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the output limit of the previous model?"
+        ]
+      },
+      {
+        "quote": "There are now four effort levels to choose from",
+        "type": "other",
+        "unit": "effort levels",
+        "subject": "Effort",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "There are now four effort levels to choose from: low, medium, high (default), and max.",
+              "new effort controls to give developers more control over intelligence, speed, and cost"
+            ],
+            "missing": [
+              "how many effort levels existed before",
+              "which of the four levels are new"
+            ]
+          }
+        ],
+        "questions": [
+          "Which of the four effort levels existed before this release?"
+        ]
+      },
+      {
+        "quote": "Claude Opus 4.6 is the strongest model Anthropic has shipped.",
+        "type": "performance",
+        "unit": "",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Claude Opus 4.6 is the strongest model Anthropic has shipped."
+            ],
+            "missing": [
+              "the test behind the statement",
+              "the tasks and scoring used"
+            ]
+          }
+        ],
+        "questions": [
+          "What testing is this statement based on?"
+        ]
+      },
+      {
+        "quote": "Claude Opus 4.6 is the best model we've tested yet.",
+        "type": "performance",
+        "unit": "",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Claude Opus 4.6 is the best model we've tested yet."
+            ],
+            "missing": [
+              "which models were tested",
+              "the tasks and scoring used"
+            ]
+          }
+        ],
+        "questions": [
+          "Which models were tested, and on which tasks?"
+        ]
+      },
+      {
+        "quote": "it's increased our bug catching rates",
+        "type": "performance",
+        "unit": "",
+        "subject": "Devin Review",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "We're particularly impressed with Opus 4.6 in Devin Review, where it's increased our bug catching rates."
+            ],
+            "missing": [
+              "the rate before and after",
+              "the model it replaced",
+              "how a caught bug is counted"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the bug catching rate before and after, and against which model?"
+        ]
+      },
+      {
+        "quote": "Claude Opus 4.6 produced the best results 38 of 40 times in a blind ranking against Claude 4.5 models",
+        "type": "performance",
+        "unit": "of 40 times",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Across 40 cybersecurity investigations, Claude Opus 4.6 produced the best results 38 of 40 times in a blind ranking against Claude 4.5 models.",
+              "Each model ran end to end on the same agentic harness with up to 9 subagents and 100+ tool calls."
+            ],
+            "missing": [
+              "the investigations used",
+              "who did the ranking and by what criteria",
+              "which Claude 4.5 models were compared",
+              "the harness code"
+            ]
+          }
+        ],
+        "questions": [
+          "Who ranked the results and by what criteria?",
+          "Which Claude 4.5 models were in the comparison, and are the 40 investigations available?"
+        ]
+      },
+      {
+        "quote": "Claude Opus 4.6 achieved the highest BigLaw Bench score of any Claude model at 90.2%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Claude Opus 4.6 achieved the highest BigLaw Bench score of any Claude model at 90.2%.",
+              "With 40% perfect scores and 84% above 0.8"
+            ],
+            "missing": [
+              "the scores of the other Claude models",
+              "the scores of non-Claude models",
+              "the run configuration",
+              "the number of tasks"
+            ]
+          }
+        ],
+        "questions": [
+          "What did earlier Claude models and other companies' models score on BigLaw Bench under the same setup?"
+        ]
+      },
+      {
+        "quote": "Claude Opus 4.6 autonomously closed 13 issues and assigned 12 issues to the right team members in a single day",
+        "type": "performance",
+        "unit": "issues",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "managing a ~50-person organization across 6 repositories"
+            ],
+            "missing": [
+              "how many issues were open in total",
+              "how a correct assignment was judged",
+              "any comparison with another model or a person"
+            ]
+          }
+        ],
+        "questions": [
+          "How many issues were open that day, and how was it judged that the 12 assignments were right?"
+        ]
+      },
+      {
+        "quote": "Box’s eval showed a 10% lift in performance, reaching 68% vs. a 58% baseline",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Box’s eval showed a 10% lift in performance, reaching 68% vs. a 58% baseline"
+            ],
+            "missing": [
+              "which model or setup the 58% baseline is",
+              "whether the 10% is percentage points or a relative change"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Box’s eval showed a 10% lift in performance, reaching 68% vs. a 58% baseline, and near-perfect scores in technical domains."
+            ],
+            "missing": [
+              "the eval tasks",
+              "the scoring method",
+              "the run configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Which model produced the 58% baseline?",
+          "What tasks does the eval contain and how are they scored?"
+        ]
+      },
+      {
+        "quote": "finished in half the time",
+        "type": "performance",
+        "unit": "",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Claude Opus 4.6 handled a multi-million-line codebase migration like a senior engineer.",
+              "It planned up front, adapted its strategy as it learned, and finished in half the time."
+            ],
+            "missing": [
+              "what the time is half of",
+              "the actual durations",
+              "the size of the migration"
+            ]
+          }
+        ],
+        "questions": [
+          "Half the time compared with what: an earlier model, an estimate, or a team of engineers?"
+        ]
+      },
+      {
+        "quote": "Across agentic coding, computer use, tool use, search, and finance, Opus 4.6 is an industry-leading model, often by a wide margin.",
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "The table below shows how Claude Opus 4.6 compares to our previous models and to other industry models on a variety of benchmarks.",
+              "For GPT-5.2 and Gemini 3 Pro models, we compared the best reported model version in the charts and table."
+            ],
+            "missing": [
+              "the table itself, which is not in the text",
+              "the size of the margins",
+              "benchmarks where Opus 4.6 does not lead"
+            ]
+          }
+        ],
+        "questions": [
+          "On which benchmarks in the table does Opus 4.6 not lead, and by how much?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 scores 76%, whereas Sonnet 4.5 scores just 18.5%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "MRCR v2",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "on the 8-needle 1M variant of MRCR v2—a needle-in-a-haystack benchmark that tests a model’s ability to retrieve information “hidden” in vast amounts of text—Opus 4.6 scores 76%, whereas Sonnet 4.5 scores just 18.5%"
+            ],
+            "missing": [
+              "the score of Opus 4.5 on the same variant",
+              "the scores of other companies' models",
+              "the run settings",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What do Opus 4.5 and other companies' models score on the same 8-needle 1M variant?",
+          "With which settings were the two models run?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 maintains focus over time and earns $3,050.53 more than Opus 4.5 on Vending-Bench 2.",
+        "type": "performance",
+        "unit": "$",
+        "subject": "Vending-Bench 2",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Opus 4.6 maintains focus over time and earns $3,050.53 more than Opus 4.5 on Vending-Bench 2."
+            ],
+            "missing": [
+              "the total earned by each model",
+              "the number of runs",
+              "the run settings"
+            ]
+          }
+        ],
+        "questions": [
+          "What did each model earn in total, and over how many runs?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 finds real vulnerabilities in codebases better than any other model.",
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "CyberGym: Claude models were run on no thinking, default effort, temperature, and top_p.",
+              "The model was also given a “think” tool that allowed interleaved thinking for multi-turn evaluations."
+            ],
+            "missing": [
+              "whether this sentence refers to CyberGym",
+              "the scores",
+              "the configuration used for other models"
+            ]
+          }
+        ],
+        "questions": [
+          "Is this statement based on CyberGym, and what did each model score?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 performs almost 2× better than Opus 4.5 on computational biology, structural biology, organic chemistry, and phylogenetics tests.",
+        "type": "performance",
+        "unit": "×",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Opus 4.6 performs almost 2× better than Opus 4.5 on computational biology, structural biology, organic chemistry, and phylogenetics tests."
+            ],
+            "missing": [
+              "the names of the tests",
+              "the two scores the ratio is built from",
+              "the run settings"
+            ]
+          }
+        ],
+        "questions": [
+          "Which tests are these, and what were the two scores behind the \"almost 2×\" figure?"
+        ]
+      },
+      {
+        "quote": "it is just as well-aligned as its predecessor, Claude Opus 4.5, which was our most-aligned frontier model to date",
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "On our automated behavioral audit, Opus 4.6 showed a low rate of misaligned behaviors such as deception, sycophancy, encouragement of user delusions, and cooperation with misuse.",
+              "The overall misaligned behavior score for each recent Claude model on our automated behavioral audit (described in full in the Claude Opus 4.6 system card)."
+            ],
+            "missing": [
+              "the misaligned behavior scores",
+              "the audit method, which is referenced but not included",
+              "whether the audit can be run by others"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the misaligned behavior scores for each model, and is the audit available for others to run?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 also shows the lowest rate of over-refusals—where the model fails to answer benign queries—of any recent Claude model.",
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Opus 4.6 also shows the lowest rate of over-refusals—where the model fails to answer benign queries—of any recent Claude model."
+            ],
+            "missing": [
+              "the rate",
+              "which models count as recent",
+              "the set of queries used"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the over-refusal rate for each model, and on which set of queries?"
+        ]
+      },
+      {
+        "quote": "we ran the most comprehensive set of safety evaluations of any model",
+        "type": "other",
+        "unit": "",
+        "subject": "Claude Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "For Claude Opus 4.6, we ran the most comprehensive set of safety evaluations of any model, applying many different tests for the first time and upgrading several that we’ve used before."
+            ],
+            "missing": [
+              "the number of evaluations",
+              "whether \"any model\" means the company's own models or all models",
+              "how comprehensiveness is measured"
+            ]
+          }
+        ],
+        "questions": [
+          "How many safety evaluations were run, and does \"any model\" include other companies' models?"
+        ]
+      },
+      {
+        "quote": "we’ve developed six new cybersecurity probes",
+        "type": "other",
+        "unit": "probes",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "New",
+            "evidence": [
+              "we’ve developed six new cybersecurity probes—methods of detecting harmful responses—to help us track different forms of potential misuse"
+            ],
+            "missing": [
+              "how many probes existed before",
+              "what each probe detects"
+            ]
+          }
+        ],
+        "questions": [
+          "How many cybersecurity probes were in use before these six, and what does each one detect?"
+        ]
+      },
+      {
+        "quote": "With a prompt modification, we saw a score of 81.42%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "SWE-bench Verified",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "SWE-bench Verified: Our score was averaged over 25 trials."
+            ],
+            "missing": [
+              "the score without the prompt modification",
+              "the text of the prompt modification",
+              "whether 81.42% is also an average over 25 trials"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the score without the prompt modification, and what was the modification?"
+        ]
+      },
+      {
+        "quote": "When run at high effort, it reached an industry-leading score of 62.7%",
+        "type": "performance",
+        "unit": "%",
+        "subject": "MCP Atlas",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "MCP Atlas: Claude Opus 4.6 was run with max effort. When run at high effort, it reached an industry-leading score of 62.7%."
+            ],
+            "missing": [
+              "the score at max effort",
+              "the scores of the other models",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the MCP Atlas score at max effort, and what did the other models score?"
+        ]
+      },
+      {
+        "quote": "Updated reported score for Opus 4.6 for HLE with tools (53.1% to 53.0%)",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Opus 4.6",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 4,
+            "verdict": "Changed",
+            "evidence": [
+              "The update was caused by running an improved cheating detection pipeline which flagged 3 additional instances of cheating that our original pipeline had missed."
+            ],
+            "missing": [
+              "whether the other models' scores were rechecked with the same pipeline"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Partly",
+            "evidence": [
+              "A domain blocklist was used to decontaminate eval results.",
+              "The update was caused by running an improved cheating detection pipeline which flagged 3 additional instances of cheating that our original pipeline had missed."
+            ],
+            "missing": [
+              "the cheating detection pipeline",
+              "the total number of flagged instances",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "Were the other models' scores rechecked with the improved cheating detection pipeline?",
+          "How many instances were flagged in total?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "Anthropic",
+      "product": "Claude Opus 4.6",
+      "kind": "Blog post",
+      "publishedAt": "2026-02-05",
+      "paragraphCount": 129,
+      "title": "Introducing Claude Opus 4.6",
+      "url": "https://www.anthropic.com/news/claude-opus-4-6",
+      "capturedAt": "2026-12-05",
+      "sha256": "bd855e3923bb88dc4d02f6a0e30507c3f2443e06b704a89407e8a90a833e880b",
+      "chars": 19581
+    },
+    "claims": [
+      {
+        "quote": "We’re upgrading our smartest model.",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The new Claude Opus 4.6 improves on its predecessor’s coding skills.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "its own predecessor (Claude Opus 4.5)",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": []
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We’re upgrading our smartest model.",
+                "found": true,
+                "paragraphs": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "missing": [
+              "the measure behind \"smartest\"",
+              "the models it is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "Which measurement is \"smartest\" based on, and which models were compared?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 features a 1M token context window in beta",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "other",
+        "unit": "token",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "in a first for our Opus-class models, Opus 4.6 features a 1M token context window in beta",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "Opus 4.6 is our first Opus-class model with 1M token context.",
+                "found": true,
+                "paragraphs": [
+                  109,
+                  109
+                ]
+              },
+              {
+                "quote": "The 1M token context window is currently available in beta on the Claude Developer Platform only.",
+                "found": true,
+                "paragraphs": [
+                  117,
+                  117
+                ]
+              }
+            ],
+            "missing": [
+              "the context window size of the previous Opus-class model"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the context window of the previous Opus-class model, and when does the 1M window leave beta?"
+        ]
+      },
+      {
+        "quote": "it achieves the highest score on the agentic coding evaluation Terminal-Bench 2.0",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Terminal-Bench 2.0",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We report both scores reproduced on our infrastructure and published scores from other labs.",
+                "found": true,
+                "paragraphs": [
+                  121,
+                  121
+                ]
+              },
+              {
+                "quote": "All runs used the Terminus-2 harness, except for OpenAI’s Codex CLI.",
+                "found": true,
+                "paragraphs": [
+                  121,
+                  121
+                ]
+              },
+              {
+                "quote": "All experiments used 1× guaranteed / 3× ceiling resource allocation and 5–15 samples per task across staggered batches.",
+                "found": true,
+                "paragraphs": [
+                  121,
+                  121
+                ]
+              }
+            ],
+            "missing": [
+              "the score itself",
+              "the scores of the other models",
+              "which scores were reproduced and which were taken from other labs",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the Terminal-Bench 2.0 scores for each model, and which of them were reproduced rather than taken from other labs?",
+          "Is the code and configuration for these runs published?"
+        ]
+      },
+      {
+        "quote": "leads all other frontier models on Humanity’s Last Exam",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Humanity’s Last Exam",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Claude models run “with tools” were run with web search, web fetch, code execution, programmatic tool calling, context compaction triggered at 50k tokens up to 3M total tokens, max reasoning effort, and adaptive thinking enabled.",
+                "found": true,
+                "paragraphs": [
+                  122,
+                  122
+                ]
+              },
+              {
+                "quote": "A domain blocklist was used to decontaminate eval results.",
+                "found": true,
+                "paragraphs": [
+                  122,
+                  122
+                ]
+              },
+              {
+                "quote": "Updated reported score for Opus 4.6 for HLE with tools (53.1% to 53.0%).",
+                "found": true,
+                "paragraphs": [
+                  129,
+                  129
+                ]
+              }
+            ],
+            "missing": [
+              "the scores of the other models",
+              "the configuration used for the other models",
+              "the domain blocklist",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What scores did the other frontier models get, and were they run with the same tools and settings?",
+          "Is the domain blocklist published?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 outperforms the industry’s next-best model (OpenAI’s GPT-5.2) by around 144 Elo points",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "performance",
+        "unit": "Elo points",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Run independently by Artificial Analysis. See here for full methodological details.",
+                "found": true,
+                "paragraphs": [
+                  118,
+                  118
+                ]
+              },
+              {
+                "quote": "This translates into Claude Opus 4.6 obtaining a higher score than GPT-5.2 on this eval approximately 70% of the time (where 50% of the time would have implied parity in the scores).",
+                "found": true,
+                "paragraphs": [
+                  119,
+                  119
+                ]
+              },
+              {
+                "quote": "For GPT-5.2 and Gemini 3 Pro models, we compared the best reported model version in the charts and table.",
+                "found": true,
+                "paragraphs": [
+                  120,
+                  120
+                ]
+              }
+            ],
+            "missing": [
+              "the absolute Elo scores",
+              "the methodology itself, which is referenced but not included",
+              "the date of the run",
+              "the model settings used"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the absolute GDPval-AA Elo scores for each model, and on what date were they measured?",
+          "Which version and settings of GPT-5.2 were used?"
+        ]
+      },
+      {
+        "quote": "its own predecessor (Claude Opus 4.5) by 190 points",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "performance",
+        "unit": "points",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Run independently by Artificial Analysis. See here for full methodological details.",
+                "found": true,
+                "paragraphs": [
+                  118,
+                  118
+                ]
+              }
+            ],
+            "missing": [
+              "the absolute Elo scores",
+              "the methodology itself, which is referenced but not included",
+              "the model settings used"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the absolute GDPval-AA scores for Claude Opus 4.6 and Claude Opus 4.5, and with which settings was each run?"
+        ]
+      },
+      {
+        "quote": "obtaining a higher score than GPT-5.2 on this eval approximately 70% of the time",
+        "paragraphs": [
+          119,
+          119
+        ],
+        "type": "performance",
+        "unit": "% of the time",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "where 50% of the time would have implied parity in the scores",
+                "found": true,
+                "paragraphs": [
+                  119,
+                  119
+                ]
+              },
+              {
+                "quote": "Run independently by Artificial Analysis. See here for full methodological details.",
+                "found": true,
+                "paragraphs": [
+                  118,
+                  118
+                ]
+              }
+            ],
+            "missing": [
+              "the number of tasks compared",
+              "how the 70% figure is derived from the Elo difference"
+            ]
+          }
+        ],
+        "questions": [
+          "How many tasks does the 70% figure cover, and how was it calculated from the Elo difference?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 also performs better than any other model on BrowseComp",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "BrowseComp",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Claude models were run with web search, web fetch, programmatic tool calling, context compaction triggered at 50k tokens up to 10M total tokens, max reasoning effort, and no thinking enabled.",
+                "found": true,
+                "paragraphs": [
+                  125,
+                  125
+                ]
+              },
+              {
+                "quote": "Adding a multi-agent harness increased scores to 86.8%.",
+                "found": true,
+                "paragraphs": [
+                  125,
+                  125
+                ]
+              }
+            ],
+            "missing": [
+              "the score without the multi-agent harness",
+              "the scores of the other models",
+              "the configuration used for the other models",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the BrowseComp score without the multi-agent harness, and what did the other models score?",
+          "Were the other models run with the same tools?"
+        ]
+      },
+      {
+        "quote": "Adding a multi-agent harness increased scores to 86.8%",
+        "paragraphs": [
+          125,
+          125
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "BrowseComp",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Claude models were run with web search, web fetch, programmatic tool calling, context compaction triggered at 50k tokens up to 10M total tokens, max reasoning effort, and no thinking enabled.",
+                "found": true,
+                "paragraphs": [
+                  125,
+                  125
+                ]
+              },
+              {
+                "quote": "See system card for more details.",
+                "found": true,
+                "paragraphs": [
+                  122,
+                  122
+                ]
+              }
+            ],
+            "missing": [
+              "the score before the harness was added",
+              "a description of the multi-agent harness",
+              "code for the harness"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the score before the multi-agent harness was added, and is the harness published?"
+        ]
+      },
+      {
+        "quote": "an overall safety profile as good as, or better than, any other frontier model in the industry",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "an overall safety profile as good as, or better than, any other frontier model in the industry",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              },
+              {
+                "quote": "A detailed description of all capability and safety evaluations is available in the Claude Opus 4.6 system card.",
+                "found": true,
+                "paragraphs": [
+                  99,
+                  99
+                ]
+              }
+            ],
+            "missing": [
+              "the scores behind the comparison",
+              "which other models were evaluated",
+              "the evaluation configuration, which is referenced but not included"
+            ]
+          }
+        ],
+        "questions": [
+          "Which other frontier models were put through the same safety evaluations, and what were their scores?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 is state-of-the-art on real-world work tasks across several professional domains.",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Opus 4.6 is state-of-the-art on real-world work tasks across several professional domains.",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "the evaluation this sentence refers to",
+              "the scores",
+              "the list of domains"
+            ]
+          }
+        ],
+        "questions": [
+          "Which evaluation and which domains does this statement refer to?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 gets the highest score in the industry for deep, multi-step agentic search.",
+        "paragraphs": [
+          8,
+          8
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Opus 4.6 gets the highest score in the industry for deep, multi-step agentic search.",
+                "found": true,
+                "paragraphs": [
+                  8,
+                  8
+                ]
+              }
+            ],
+            "missing": [
+              "the evaluation this sentence refers to",
+              "the score",
+              "the scores of the other models"
+            ]
+          }
+        ],
+        "questions": [
+          "Which evaluation is this, and what did each model score on it?"
+        ]
+      },
+      {
+        "quote": "Pricing remains the same at $5/$25 per million tokens",
+        "paragraphs": [
+          13,
+          13
+        ],
+        "type": "financial",
+        "unit": "per million tokens",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Pricing remains the same at $5/$25 per million tokens; for full details, see our pricing page.",
+                "found": true,
+                "paragraphs": [
+                  13,
+                  13
+                ]
+              },
+              {
+                "quote": "Premium pricing applies for prompts exceeding 200k tokens ($10/$37.50 per million input/output tokens)",
+                "found": true,
+                "paragraphs": [
+                  109,
+                  109
+                ]
+              }
+            ],
+            "missing": [
+              "which of the two figures is input and which is output in this sentence",
+              "the full pricing details, which are referenced but not included"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "the earlier price it is said to be the same as"
+            ]
+          }
+        ],
+        "questions": [
+          "Is $5 the input price and $25 the output price, and which earlier model's price is this the same as?"
+        ]
+      },
+      {
+        "quote": "Premium pricing applies for prompts exceeding 200k tokens ($10/$37.50 per million input/output tokens)",
+        "paragraphs": [
+          109,
+          109
+        ],
+        "type": "financial",
+        "unit": "per million input/output tokens",
+        "subject": "1M token context (beta)",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Defined",
+            "tone": "stated",
+            "modelVerdict": "Defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Premium pricing applies for prompts exceeding 200k tokens ($10/$37.50 per million input/output tokens), available only on the Claude Platform.",
+                "found": true,
+                "paragraphs": [
+                  109,
+                  109
+                ]
+              }
+            ],
+            "missing": [
+              "whether the premium price applies to the whole prompt or only to the tokens above 200k"
+            ]
+          }
+        ],
+        "questions": [
+          "Does the premium price apply to every token in a prompt over 200k tokens, or only to the tokens beyond 200k?"
+        ]
+      },
+      {
+        "quote": "US-only inference is available at 1.1× token pricing",
+        "paragraphs": [
+          111,
+          111
+        ],
+        "type": "financial",
+        "unit": "×",
+        "subject": "US-only inference",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "For workloads that need to run in the United States, US-only inference is available at 1.1× token pricing.",
+                "found": true,
+                "paragraphs": [
+                  111,
+                  111
+                ]
+              }
+            ],
+            "missing": [
+              "the base price the 1.1× figure multiplies",
+              "whether it also applies on top of premium pricing"
+            ]
+          }
+        ],
+        "questions": [
+          "Is the 1.1× multiplier applied to the standard price, and does it stack with the premium price for prompts over 200k tokens?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 supports outputs of up to 128k tokens",
+        "paragraphs": [
+          110,
+          110
+        ],
+        "type": "other",
+        "unit": "tokens",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "the previous output limit"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the output limit of the previous model?"
+        ]
+      },
+      {
+        "quote": "There are now four effort levels to choose from",
+        "paragraphs": [
+          107,
+          107
+        ],
+        "type": "other",
+        "unit": "effort levels",
+        "subject": "Effort",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "There are now four effort levels to choose from: low, medium, high (default), and max.",
+                "found": true,
+                "paragraphs": [
+                  107,
+                  107
+                ]
+              },
+              {
+                "quote": "new effort controls to give developers more control over intelligence, speed, and cost",
+                "found": true,
+                "paragraphs": [
+                  11,
+                  11
+                ]
+              }
+            ],
+            "missing": [
+              "how many effort levels existed before",
+              "which of the four levels are new"
+            ]
+          }
+        ],
+        "questions": [
+          "Which of the four effort levels existed before this release?"
+        ]
+      },
+      {
+        "quote": "Claude Opus 4.6 is the strongest model Anthropic has shipped.",
+        "paragraphs": [
+          19,
+          19
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Claude Opus 4.6 is the strongest model Anthropic has shipped.",
+                "found": true,
+                "paragraphs": [
+                  19,
+                  19
+                ]
+              }
+            ],
+            "missing": [
+              "the test behind the statement",
+              "the tasks and scoring used"
+            ]
+          }
+        ],
+        "questions": [
+          "What testing is this statement based on?"
+        ]
+      },
+      {
+        "quote": "Claude Opus 4.6 is the best model we've tested yet.",
+        "paragraphs": [
+          28,
+          28
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Claude Opus 4.6 is the best model we've tested yet.",
+                "found": true,
+                "paragraphs": [
+                  28,
+                  28
+                ]
+              }
+            ],
+            "missing": [
+              "which models were tested",
+              "the tasks and scoring used"
+            ]
+          }
+        ],
+        "questions": [
+          "Which models were tested, and on which tasks?"
+        ]
+      },
+      {
+        "quote": "it's increased our bug catching rates",
+        "paragraphs": [
+          31,
+          31
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Devin Review",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We're particularly impressed with Opus 4.6 in Devin Review, where it's increased our bug catching rates.",
+                "found": true,
+                "paragraphs": [
+                  31,
+                  31
+                ]
+              }
+            ],
+            "missing": [
+              "the rate before and after",
+              "the model it replaced",
+              "how a caught bug is counted"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the bug catching rate before and after, and against which model?"
+        ]
+      },
+      {
+        "quote": "Claude Opus 4.6 produced the best results 38 of 40 times in a blind ranking against Claude 4.5 models",
+        "paragraphs": [
+          40,
+          40
+        ],
+        "type": "performance",
+        "unit": "of 40 times",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Across 40 cybersecurity investigations, Claude Opus 4.6 produced the best results 38 of 40 times in a blind ranking against Claude 4.5 models.",
+                "found": true,
+                "paragraphs": [
+                  40,
+                  40
+                ]
+              },
+              {
+                "quote": "Each model ran end to end on the same agentic harness with up to 9 subagents and 100+ tool calls.",
+                "found": true,
+                "paragraphs": [
+                  40,
+                  40
+                ]
+              }
+            ],
+            "missing": [
+              "the investigations used",
+              "who did the ranking and by what criteria",
+              "which Claude 4.5 models were compared",
+              "the harness code"
+            ]
+          }
+        ],
+        "questions": [
+          "Who ranked the results and by what criteria?",
+          "Which Claude 4.5 models were in the comparison, and are the 40 investigations available?"
+        ]
+      },
+      {
+        "quote": "Claude Opus 4.6 achieved the highest BigLaw Bench score of any Claude model at 90.2%",
+        "paragraphs": [
+          46,
+          46
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Claude Opus 4.6 achieved the highest BigLaw Bench score of any Claude model at 90.2%.",
+                "found": true,
+                "paragraphs": [
+                  46,
+                  46
+                ]
+              },
+              {
+                "quote": "With 40% perfect scores and 84% above 0.8",
+                "found": true,
+                "paragraphs": [
+                  46,
+                  46
+                ]
+              }
+            ],
+            "missing": [
+              "the scores of the other Claude models",
+              "the scores of non-Claude models",
+              "the run configuration",
+              "the number of tasks"
+            ]
+          }
+        ],
+        "questions": [
+          "What did earlier Claude models and other companies' models score on BigLaw Bench under the same setup?"
+        ]
+      },
+      {
+        "quote": "Claude Opus 4.6 autonomously closed 13 issues and assigned 12 issues to the right team members in a single day",
+        "paragraphs": [
+          49,
+          49
+        ],
+        "type": "performance",
+        "unit": "issues",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "managing a ~50-person organization across 6 repositories",
+                "found": true,
+                "paragraphs": [
+                  49,
+                  49
+                ]
+              }
+            ],
+            "missing": [
+              "how many issues were open in total",
+              "how a correct assignment was judged",
+              "any comparison with another model or a person"
+            ]
+          }
+        ],
+        "questions": [
+          "How many issues were open that day, and how was it judged that the 12 assignments were right?"
+        ]
+      },
+      {
+        "quote": "Box’s eval showed a 10% lift in performance, reaching 68% vs. a 58% baseline",
+        "paragraphs": [
+          55,
+          55
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Box’s eval showed a 10% lift in performance, reaching 68% vs. a 58% baseline",
+                "found": true,
+                "paragraphs": [
+                  55,
+                  55
+                ]
+              }
+            ],
+            "missing": [
+              "which model or setup the 58% baseline is",
+              "whether the 10% is percentage points or a relative change"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Box’s eval showed a 10% lift in performance, reaching 68% vs. a 58% baseline, and near-perfect scores in technical domains.",
+                "found": true,
+                "paragraphs": [
+                  55,
+                  55
+                ]
+              }
+            ],
+            "missing": [
+              "the eval tasks",
+              "the scoring method",
+              "the run configuration"
+            ]
+          }
+        ],
+        "questions": [
+          "Which model produced the 58% baseline?",
+          "What tasks does the eval contain and how are they scored?"
+        ]
+      },
+      {
+        "quote": "finished in half the time",
+        "paragraphs": [
+          70,
+          70
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Claude Opus 4.6 handled a multi-million-line codebase migration like a senior engineer.",
+                "found": true,
+                "paragraphs": [
+                  70,
+                  70
+                ]
+              },
+              {
+                "quote": "It planned up front, adapted its strategy as it learned, and finished in half the time.",
+                "found": true,
+                "paragraphs": [
+                  70,
+                  70
+                ]
+              }
+            ],
+            "missing": [
+              "what the time is half of",
+              "the actual durations",
+              "the size of the migration"
+            ]
+          }
+        ],
+        "questions": [
+          "Half the time compared with what: an earlier model, an estimate, or a team of engineers?"
+        ]
+      },
+      {
+        "quote": "Across agentic coding, computer use, tool use, search, and finance, Opus 4.6 is an industry-leading model, often by a wide margin.",
+        "paragraphs": [
+          83,
+          83
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The table below shows how Claude Opus 4.6 compares to our previous models and to other industry models on a variety of benchmarks.",
+                "found": true,
+                "paragraphs": [
+                  83,
+                  83
+                ]
+              },
+              {
+                "quote": "For GPT-5.2 and Gemini 3 Pro models, we compared the best reported model version in the charts and table.",
+                "found": true,
+                "paragraphs": [
+                  120,
+                  120
+                ]
+              }
+            ],
+            "missing": [
+              "the table itself, which is not in the text",
+              "the size of the margins",
+              "benchmarks where Opus 4.6 does not lead"
+            ]
+          }
+        ],
+        "questions": [
+          "On which benchmarks in the table does Opus 4.6 not lead, and by how much?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 scores 76%, whereas Sonnet 4.5 scores just 18.5%",
+        "paragraphs": [
+          85,
+          85
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "MRCR v2",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "on the 8-needle 1M variant of MRCR v2—a needle-in-a-haystack benchmark that tests a model’s ability to retrieve information “hidden” in vast amounts of text—Opus 4.6 scores 76%, whereas Sonnet 4.5 scores just 18.5%",
+                "found": true,
+                "paragraphs": [
+                  85,
+                  85
+                ]
+              }
+            ],
+            "missing": [
+              "the score of Opus 4.5 on the same variant",
+              "the scores of other companies' models",
+              "the run settings",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What do Opus 4.5 and other companies' models score on the same 8-needle 1M variant?",
+          "With which settings were the two models run?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 maintains focus over time and earns $3,050.53 more than Opus 4.5 on Vending-Bench 2.",
+        "paragraphs": [
+          92,
+          92
+        ],
+        "type": "performance",
+        "unit": "$",
+        "subject": "Vending-Bench 2",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Opus 4.6 maintains focus over time and earns $3,050.53 more than Opus 4.5 on Vending-Bench 2.",
+                "found": true,
+                "paragraphs": [
+                  92,
+                  92
+                ]
+              }
+            ],
+            "missing": [
+              "the total earned by each model",
+              "the number of runs",
+              "the run settings"
+            ]
+          }
+        ],
+        "questions": [
+          "What did each model earn in total, and over how many runs?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 finds real vulnerabilities in codebases better than any other model.",
+        "paragraphs": [
+          93,
+          93
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "CyberGym: Claude models were run on no thinking, default effort, temperature, and top_p.",
+                "found": true,
+                "paragraphs": [
+                  127,
+                  127
+                ]
+              },
+              {
+                "quote": "The model was also given a “think” tool that allowed interleaved thinking for multi-turn evaluations.",
+                "found": true,
+                "paragraphs": [
+                  127,
+                  127
+                ]
+              }
+            ],
+            "missing": [
+              "whether this sentence refers to CyberGym",
+              "the scores",
+              "the configuration used for other models"
+            ]
+          }
+        ],
+        "questions": [
+          "Is this statement based on CyberGym, and what did each model score?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 performs almost 2× better than Opus 4.5 on computational biology, structural biology, organic chemistry, and phylogenetics tests.",
+        "paragraphs": [
+          94,
+          94
+        ],
+        "type": "performance",
+        "unit": "×",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Opus 4.6 performs almost 2× better than Opus 4.5 on computational biology, structural biology, organic chemistry, and phylogenetics tests.",
+                "found": true,
+                "paragraphs": [
+                  94,
+                  94
+                ]
+              }
+            ],
+            "missing": [
+              "the names of the tests",
+              "the two scores the ratio is built from",
+              "the run settings"
+            ]
+          }
+        ],
+        "questions": [
+          "Which tests are these, and what were the two scores behind the \"almost 2×\" figure?"
+        ]
+      },
+      {
+        "quote": "it is just as well-aligned as its predecessor, Claude Opus 4.5, which was our most-aligned frontier model to date",
+        "paragraphs": [
+          96,
+          96
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "On our automated behavioral audit, Opus 4.6 showed a low rate of misaligned behaviors such as deception, sycophancy, encouragement of user delusions, and cooperation with misuse.",
+                "found": true,
+                "paragraphs": [
+                  96,
+                  96
+                ]
+              },
+              {
+                "quote": "The overall misaligned behavior score for each recent Claude model on our automated behavioral audit (described in full in the Claude Opus 4.6 system card).",
+                "found": true,
+                "paragraphs": [
+                  97,
+                  97
+                ]
+              }
+            ],
+            "missing": [
+              "the misaligned behavior scores",
+              "the audit method, which is referenced but not included",
+              "whether the audit can be run by others"
+            ]
+          }
+        ],
+        "questions": [
+          "What were the misaligned behavior scores for each model, and is the audit available for others to run?"
+        ]
+      },
+      {
+        "quote": "Opus 4.6 also shows the lowest rate of over-refusals—where the model fails to answer benign queries—of any recent Claude model.",
+        "paragraphs": [
+          96,
+          96
+        ],
+        "type": "performance",
+        "unit": "",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Opus 4.6 also shows the lowest rate of over-refusals—where the model fails to answer benign queries—of any recent Claude model.",
+                "found": true,
+                "paragraphs": [
+                  96,
+                  96
+                ]
+              }
+            ],
+            "missing": [
+              "the rate",
+              "which models count as recent",
+              "the set of queries used"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the over-refusal rate for each model, and on which set of queries?"
+        ]
+      },
+      {
+        "quote": "we ran the most comprehensive set of safety evaluations of any model",
+        "paragraphs": [
+          98,
+          98
+        ],
+        "type": "other",
+        "unit": "",
+        "subject": "Claude Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "For Claude Opus 4.6, we ran the most comprehensive set of safety evaluations of any model, applying many different tests for the first time and upgrading several that we’ve used before.",
+                "found": true,
+                "paragraphs": [
+                  98,
+                  98
+                ]
+              }
+            ],
+            "missing": [
+              "the number of evaluations",
+              "whether \"any model\" means the company's own models or all models",
+              "how comprehensiveness is measured"
+            ]
+          }
+        ],
+        "questions": [
+          "How many safety evaluations were run, and does \"any model\" include other companies' models?"
+        ]
+      },
+      {
+        "quote": "we’ve developed six new cybersecurity probes",
+        "paragraphs": [
+          100,
+          100
+        ],
+        "type": "other",
+        "unit": "probes",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "New",
+            "tone": "stated",
+            "modelVerdict": "New",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "we’ve developed six new cybersecurity probes—methods of detecting harmful responses—to help us track different forms of potential misuse",
+                "found": true,
+                "paragraphs": [
+                  100,
+                  100
+                ]
+              }
+            ],
+            "missing": [
+              "how many probes existed before",
+              "what each probe detects"
+            ]
+          }
+        ],
+        "questions": [
+          "How many cybersecurity probes were in use before these six, and what does each one detect?"
+        ]
+      },
+      {
+        "quote": "With a prompt modification, we saw a score of 81.42%",
+        "paragraphs": [
+          123,
+          123
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "SWE-bench Verified",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "SWE-bench Verified: Our score was averaged over 25 trials.",
+                "found": true,
+                "paragraphs": [
+                  123,
+                  123
+                ]
+              }
+            ],
+            "missing": [
+              "the score without the prompt modification",
+              "the text of the prompt modification",
+              "whether 81.42% is also an average over 25 trials"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the score without the prompt modification, and what was the modification?"
+        ]
+      },
+      {
+        "quote": "When run at high effort, it reached an industry-leading score of 62.7%",
+        "paragraphs": [
+          124,
+          124
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "MCP Atlas",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "MCP Atlas: Claude Opus 4.6 was run with max effort. When run at high effort, it reached an industry-leading score of 62.7%.",
+                "found": true,
+                "paragraphs": [
+                  124,
+                  124
+                ]
+              }
+            ],
+            "missing": [
+              "the score at max effort",
+              "the scores of the other models",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "What was the MCP Atlas score at max effort, and what did the other models score?"
+        ]
+      },
+      {
+        "quote": "Updated reported score for Opus 4.6 for HLE with tools (53.1% to 53.0%)",
+        "paragraphs": [
+          129,
+          129
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Opus 4.6",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Changed",
+            "tone": "stated",
+            "modelVerdict": "Changed",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "The update was caused by running an improved cheating detection pipeline which flagged 3 additional instances of cheating that our original pipeline had missed.",
+                "found": true,
+                "paragraphs": [
+                  129,
+                  129
+                ]
+              }
+            ],
+            "missing": [
+              "whether the other models' scores were rechecked with the same pipeline"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Partly",
+            "tone": "partial",
+            "modelVerdict": "Partly",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "A domain blocklist was used to decontaminate eval results.",
+                "found": true,
+                "paragraphs": [
+                  122,
+                  122
+                ]
+              },
+              {
+                "quote": "The update was caused by running an improved cheating detection pipeline which flagged 3 additional instances of cheating that our original pipeline had missed.",
+                "found": true,
+                "paragraphs": [
+                  129,
+                  129
+                ]
+              }
+            ],
+            "missing": [
+              "the cheating detection pipeline",
+              "the total number of flagged instances",
+              "code for the runs"
+            ]
+          }
+        ],
+        "questions": [
+          "Were the other models' scores rechecked with the improved cheating detection pipeline?",
+          "How many instances were flagged in total?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 98,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:13.782Z",
+      "inputSha256": "bd855e3923bb88dc4d02f6a0e30507c3f2443e06b704a89407e8a90a833e880b",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

@@ -1,0 +1,810 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "quillon-assist-reaches-400-million-monthly-users--claude-fable-5-2",
+  "fictional": true,
+  "reply": {
+    "claims": [
+      {
+        "quote": "Quillon Assist, our AI assistant, now reaches 400 million monthly users",
+        "type": "adoption",
+        "unit": "monthly users",
+        "subject": "Quillon Assist",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Default",
+            "evidence": [
+              "Assist has been built into Quillon Mail and Quillon Docs and is switched on for every account",
+              "Workspace administrators cannot remove the panel at this time."
+            ],
+            "missing": [
+              "whether an individual account holder can turn Assist off",
+              "how many of the counted accounts took any action with Assist"
+            ]
+          },
+          {
+            "test": 2,
+            "verdict": "Renamed",
+            "evidence": [
+              "Assist is the new name for the features previously known as Smart Compose and Quick Summary, now brought together in one place with a new conversational panel."
+            ],
+            "missing": [
+              "how many of the 400 million used the new conversational panel",
+              "how many monthly users Smart Compose and Quick Summary had before the rename"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "every time a summary is shown we count that account as an Assist user for the month",
+              "A summary panel now appears at the top of each inbox"
+            ],
+            "missing": [
+              "which month the figure covers",
+              "whether accounts correspond to distinct people",
+              "whether use in Quillon Docs is counted and how",
+              "how many accounts interacted with Assist rather than being shown a summary",
+              "paying or non-paying accounts"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the monthly user definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Of the 400 million accounts, how many did something with Assist in the month beyond being shown a summary panel?",
+          "Which month does the 400 million figure cover, and how many distinct people do those accounts represent?",
+          "How many monthly users did Smart Compose and Quick Summary have under their previous names, counted the same way?"
+        ]
+      },
+      {
+        "quote": "one of the fastest-growing AI products in the world",
+        "type": "adoption",
+        "unit": "",
+        "subject": "Quillon Assist",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Default",
+            "evidence": [
+              "Assist has been built into Quillon Mail and Quillon Docs and is switched on for every account"
+            ],
+            "missing": [
+              "how much of the growth came from accounts that opted in"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "one of the fastest-growing AI products in the world"
+            ],
+            "missing": [
+              "the measure of growth",
+              "the time period",
+              "the products it is compared with",
+              "the source of the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "Which growth measure, over what period, and against which other products is the fastest-growing comparison based on?"
+        ]
+      },
+      {
+        "quote": "Daily usage is up 5x since launch",
+        "type": "adoption",
+        "unit": "x",
+        "subject": "Assist",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Default",
+            "evidence": [
+              "Assist has been built into Quillon Mail and Quillon Docs and is switched on for every account"
+            ],
+            "missing": [
+              "whether daily usage includes summaries shown automatically"
+            ]
+          },
+          {
+            "test": 2,
+            "verdict": "Renamed",
+            "evidence": [
+              "Assist is the new name for the features previously known as Smart Compose and Quick Summary, now brought together in one place with a new conversational panel."
+            ],
+            "missing": [
+              "whether launch means the launch of Assist under that name or of the earlier features"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Daily usage is up 5x since launch"
+            ],
+            "missing": [
+              "what counts as usage",
+              "the launch date",
+              "the base value for the 5x figure",
+              "the current daily value",
+              "whether usage is counted in accounts, sessions or actions"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "the definition of daily usage at launch"
+            ]
+          }
+        ],
+        "questions": [
+          "What is counted as daily usage, and does it include summaries shown automatically at the top of an inbox?",
+          "What was the daily usage figure at launch, what is it now, and on what date did launch occur?"
+        ]
+      },
+      {
+        "quote": "nine out of ten users say it saves them time",
+        "type": "performance",
+        "unit": "users",
+        "subject": "Assist",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "nine out of ten users say it saves them time"
+            ],
+            "missing": [
+              "how many users were asked",
+              "how respondents were selected",
+              "the question asked",
+              "when the survey was run",
+              "whether users here means the same accounts as the monthly user count"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "nine out of ten users say it saves them time"
+            ],
+            "missing": [
+              "survey method",
+              "sample size",
+              "full survey results",
+              "who conducted the survey"
+            ]
+          }
+        ],
+        "questions": [
+          "How many users were surveyed, how were they chosen, and what exactly were they asked?",
+          "Are the full survey results available, including the other responses?"
+        ]
+      },
+      {
+        "quote": "More than 60,000 organizations now have Assist seats",
+        "type": "adoption",
+        "unit": "organizations",
+        "subject": "Assist",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "More than 60,000 organizations now have Assist seats",
+              "Assist has been built into Quillon Mail and Quillon Docs and is switched on for every account"
+            ],
+            "missing": [
+              "whether organizations requested or bought Assist seats or received them with existing accounts",
+              "what an Assist seat is"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "More than 60,000 organizations now have Assist seats"
+            ],
+            "missing": [
+              "whether the seats are paid",
+              "the number of seats",
+              "whether seats are in active use",
+              "the date of the count"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": [
+              "earlier statements of the organization count"
+            ]
+          }
+        ],
+        "questions": [
+          "Do the 60,000 organizations pay for Assist seats, or do seats come with existing Quillon accounts?",
+          "How many Assist seats do these organizations hold in total, and how many are in active use?"
+        ]
+      },
+      {
+        "quote": "our largest customer has rolled it out to 85,000 employees",
+        "type": "adoption",
+        "unit": "employees",
+        "subject": "Assist",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "our largest customer has rolled it out to 85,000 employees",
+              "Workspace administrators cannot remove the panel at this time."
+            ],
+            "missing": [
+              "whether the customer chose the rollout or the employees received Assist with existing accounts",
+              "whether individual employees can turn it off"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "our largest customer has rolled it out to 85,000 employees"
+            ],
+            "missing": [
+              "whether the 85,000 are paid seats",
+              "how many of the 85,000 employees use Assist",
+              "what rolled out means in practice",
+              "the date of the count"
+            ]
+          }
+        ],
+        "questions": [
+          "Did the largest customer purchase 85,000 Assist seats, or do those employees have Assist because it is switched on for every account?",
+          "How many of the 85,000 employees used Assist in the most recent month?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "Quillon Labs (fictional)",
+      "product": "Quillon Assist",
+      "kind": "Blog post",
+      "publishedAt": "",
+      "paragraphCount": 7,
+      "title": "Quillon Assist reaches 400 million monthly users",
+      "url": "",
+      "capturedAt": "",
+      "sha256": "20314b9682ac56a164a84d56256d9cab1497209f6739986e23c88ae1c2e25e6e",
+      "chars": 1119
+    },
+    "claims": [
+      {
+        "quote": "Quillon Assist, our AI assistant, now reaches 400 million monthly users",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "adoption",
+        "unit": "monthly users",
+        "subject": "Quillon Assist",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Default",
+            "tone": "stated",
+            "modelVerdict": "Default",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Assist has been built into Quillon Mail and Quillon Docs and is switched on for every account",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "Workspace administrators cannot remove the panel at this time.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "whether an individual account holder can turn Assist off",
+              "how many of the counted accounts took any action with Assist"
+            ]
+          },
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Renamed",
+            "tone": "stated",
+            "modelVerdict": "Renamed",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Assist is the new name for the features previously known as Smart Compose and Quick Summary, now brought together in one place with a new conversational panel.",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "how many of the 400 million used the new conversational panel",
+              "how many monthly users Smart Compose and Quick Summary had before the rename"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "every time a summary is shown we count that account as an Assist user for the month",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              },
+              {
+                "quote": "A summary panel now appears at the top of each inbox",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "which month the figure covers",
+              "whether accounts correspond to distinct people",
+              "whether use in Quillon Docs is counted and how",
+              "how many accounts interacted with Assist rather than being shown a summary",
+              "paying or non-paying accounts"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the monthly user definition"
+            ]
+          }
+        ],
+        "questions": [
+          "Of the 400 million accounts, how many did something with Assist in the month beyond being shown a summary panel?",
+          "Which month does the 400 million figure cover, and how many distinct people do those accounts represent?",
+          "How many monthly users did Smart Compose and Quick Summary have under their previous names, counted the same way?"
+        ]
+      },
+      {
+        "quote": "one of the fastest-growing AI products in the world",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "Quillon Assist",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Default",
+            "tone": "stated",
+            "modelVerdict": "Default",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Assist has been built into Quillon Mail and Quillon Docs and is switched on for every account",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "how much of the growth came from accounts that opted in"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "one of the fastest-growing AI products in the world",
+                "found": true,
+                "paragraphs": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "missing": [
+              "the measure of growth",
+              "the time period",
+              "the products it is compared with",
+              "the source of the comparison"
+            ]
+          }
+        ],
+        "questions": [
+          "Which growth measure, over what period, and against which other products is the fastest-growing comparison based on?"
+        ]
+      },
+      {
+        "quote": "Daily usage is up 5x since launch",
+        "paragraphs": [
+          4,
+          4
+        ],
+        "type": "adoption",
+        "unit": "x",
+        "subject": "Assist",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Default",
+            "tone": "stated",
+            "modelVerdict": "Default",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Assist has been built into Quillon Mail and Quillon Docs and is switched on for every account",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "whether daily usage includes summaries shown automatically"
+            ]
+          },
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Renamed",
+            "tone": "stated",
+            "modelVerdict": "Renamed",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Assist is the new name for the features previously known as Smart Compose and Quick Summary, now brought together in one place with a new conversational panel.",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "whether launch means the launch of Assist under that name or of the earlier features"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Daily usage is up 5x since launch",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "what counts as usage",
+              "the launch date",
+              "the base value for the 5x figure",
+              "the current daily value",
+              "whether usage is counted in accounts, sessions or actions"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "the definition of daily usage at launch"
+            ]
+          }
+        ],
+        "questions": [
+          "What is counted as daily usage, and does it include summaries shown automatically at the top of an inbox?",
+          "What was the daily usage figure at launch, what is it now, and on what date did launch occur?"
+        ]
+      },
+      {
+        "quote": "nine out of ten users say it saves them time",
+        "paragraphs": [
+          4,
+          4
+        ],
+        "type": "performance",
+        "unit": "users",
+        "subject": "Assist",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "nine out of ten users say it saves them time",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "how many users were asked",
+              "how respondents were selected",
+              "the question asked",
+              "when the survey was run",
+              "whether users here means the same accounts as the monthly user count"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "nine out of ten users say it saves them time",
+                "found": true,
+                "paragraphs": [
+                  4,
+                  4
+                ]
+              }
+            ],
+            "missing": [
+              "survey method",
+              "sample size",
+              "full survey results",
+              "who conducted the survey"
+            ]
+          }
+        ],
+        "questions": [
+          "How many users were surveyed, how were they chosen, and what exactly were they asked?",
+          "Are the full survey results available, including the other responses?"
+        ]
+      },
+      {
+        "quote": "More than 60,000 organizations now have Assist seats",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "adoption",
+        "unit": "organizations",
+        "subject": "Assist",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "More than 60,000 organizations now have Assist seats",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              },
+              {
+                "quote": "Assist has been built into Quillon Mail and Quillon Docs and is switched on for every account",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "whether organizations requested or bought Assist seats or received them with existing accounts",
+              "what an Assist seat is"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "More than 60,000 organizations now have Assist seats",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": [
+              "whether the seats are paid",
+              "the number of seats",
+              "whether seats are in active use",
+              "the date of the count"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": [
+              "earlier statements of the organization count"
+            ]
+          }
+        ],
+        "questions": [
+          "Do the 60,000 organizations pay for Assist seats, or do seats come with existing Quillon accounts?",
+          "How many Assist seats do these organizations hold in total, and how many are in active use?"
+        ]
+      },
+      {
+        "quote": "our largest customer has rolled it out to 85,000 employees",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "adoption",
+        "unit": "employees",
+        "subject": "Assist",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "our largest customer has rolled it out to 85,000 employees",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              },
+              {
+                "quote": "Workspace administrators cannot remove the panel at this time.",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "whether the customer chose the rollout or the employees received Assist with existing accounts",
+              "whether individual employees can turn it off"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "our largest customer has rolled it out to 85,000 employees",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": [
+              "whether the 85,000 are paid seats",
+              "how many of the 85,000 employees use Assist",
+              "what rolled out means in practice",
+              "the date of the count"
+            ]
+          }
+        ],
+        "questions": [
+          "Did the largest customer purchase 85,000 Assist seats, or do those employees have Assist because it is switched on for every account?",
+          "How many of the 85,000 employees used Assist in the most recent month?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 24,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-05T22:45:20.759Z",
+      "inputSha256": "20314b9682ac56a164a84d56256d9cab1497209f6739986e23c88ae1c2e25e6e",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  },
+  "text": "Quillon Assist reaches 400 million monthly users\n\nToday we are sharing a milestone: Quillon Assist, our AI assistant, now reaches 400 million monthly users, making it one of the fastest-growing AI products in the world.\n\nSince March, Assist has been built into Quillon Mail and Quillon Docs and is switched on for every account. A summary panel now appears at the top of each inbox, and every time a summary is shown we count that account as an Assist user for the month. Workspace administrators cannot remove the panel at this time.\n\nDaily usage is up 5x since launch. People are asking Assist to draft replies, summarize long threads and find files, and nine out of ten users say it saves them time.\n\nBusinesses are adopting Assist quickly too. More than 60,000 organizations now have Assist seats, and our largest customer has rolled it out to 85,000 employees.\n\nAssist is the new name for the features previously known as Smart Compose and Quick Summary, now brought together in one place with a new conversational panel.\n\nWe are just getting started. Later this year Assist will come to Quillon Sheets and Quillon Meet.\n"
+}

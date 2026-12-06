@@ -608,25 +608,43 @@ const FILING_URL =
 /** One invented claim, shown as announced and as it would read if defined. */
 function buildExample(): HTMLElement {
   const name = (i: number): string => rubric.tests[i]?.name ?? "";
-  const side = (
-    title: string,
-    quote: string,
-    verdicts: [string, string, "stated" | "absent" | "unverified"][],
-  ): HTMLElement =>
+  const chip = (verdict: string, tone: "stated" | "absent" | "unverified"): HTMLElement =>
+    h("span", { class: `chip tone-${tone}` }, verdict);
+  const row = (test: string, before: HTMLElement, after: HTMLElement): HTMLElement =>
+    h("tr", null, h("th", { scope: "row" }, test), h("td", null, before), h("td", null, after));
+  const table = h(
+    "table",
+    { class: "example-table" },
     h(
-      "div",
-      { class: "example-side" },
-      h("p", { class: "label" }, title),
-      h("p", { class: "example-quote" }, `"${quote}"`),
-      ...verdicts.map(([test, verdict, tone]) =>
+      "thead",
+      null,
+      h(
+        "tr",
+        null,
+        h("td", null),
+        h("th", { scope: "col" }, "As announced"),
+        h("th", { scope: "col" }, "As it should be"),
+      ),
+    ),
+    h(
+      "tbody",
+      null,
+      h(
+        "tr",
+        { class: "example-claim" },
+        h("th", { scope: "row" }, "The claim"),
+        h("td", null, "\"2.4 billion AI uses per day\""),
         h(
-          "div",
-          { class: "test-head" },
-          h("span", { class: "test-name" }, test),
-          h("span", { class: `chip tone-${tone}` }, verdict),
+          "td",
+          null,
+          "\"310 million people chose to use the assistant at least once in the week of March 3. It is off unless the account holder turns it on. Automatic runs on incoming email are not counted. Same definition as last quarter, when it was 240 million.\"",
         ),
       ),
-    );
+      row(name(0), chip("Unclear", "absent"), chip("Chosen", "stated")),
+      row(name(2), chip("Undefined", "absent"), chip("Defined", "stated")),
+      row(name(3), chip(rubric.cannotVerify, "unverified"), chip("Same", "stated")),
+    ),
+  );
   return h(
     "section",
     { class: "example" },
@@ -636,24 +654,7 @@ function buildExample(): HTMLElement {
       { class: "hint" },
       "A big number can come from a feature nobody chose. If an assistant runs on every incoming email whether or not the account holder wants it, \"uses per day\" counts the email, not the interest. Here is one claim written both ways. The company and the numbers are invented.",
     ),
-    h(
-      "div",
-      { class: "example-grid" },
-      side("As announced", "2.4 billion AI uses per day", [
-        [name(0), "Unclear", "absent"],
-        [name(2), "Undefined", "absent"],
-        [name(3), rubric.cannotVerify, "unverified"],
-      ]),
-      side(
-        "As it should be",
-        "310 million people chose to use the assistant at least once in the week of March 3. It is off unless the account holder turns it on. Automatic runs on incoming email are not counted. Same definition as last quarter, when it was 240 million.",
-        [
-          [name(0), "Chosen", "stated"],
-          [name(2), "Defined", "stated"],
-          [name(3), "Same", "stated"],
-        ],
-      ),
-    ),
+    table,
     h(
       "p",
       { class: "hint" },

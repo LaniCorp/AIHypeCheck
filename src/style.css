@@ -745,34 +745,49 @@ body > footer {
   margin: 0 0 0.3rem;
 }
 
-.example-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-  margin: 0.8rem 0 0.6rem;
+.example-table {
+  width: 100%;
+  margin: 0.8rem 0 0.7rem;
+  border-collapse: collapse;
+  table-layout: fixed;
 }
 
-.example-side {
-  min-width: 0;
+.example-table th,
+.example-table td {
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
 }
 
-.example-side .label {
-  margin: 0;
+.example-table thead td {
+  width: 24%;
+  border: 0;
 }
 
-.example-quote {
-  margin: 0.3rem 0 0.7rem;
+.example-table thead th:first-of-type {
+  width: 26%;
+}
+
+.example-table thead th {
+  font-weight: 700;
+}
+
+.example-table tbody th {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.example-claim td {
   font-weight: 600;
   line-height: 1.4;
 }
 
-.example-side .test-head {
-  margin-top: 0.3rem;
-}
-
 @media (max-width: 40rem) {
-  .example-grid {
-    grid-template-columns: 1fr;
+  .example-table th,
+  .example-table td {
+    padding: 0.4rem;
+    font-size: 0.85rem;
   }
 }
 

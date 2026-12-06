@@ -1,5 +1,13 @@
 # AI Hype Check
 
+### [Use it now: lanicorp.github.io/AIHypeCheck](https://lanicorp.github.io/AIHypeCheck/)
+
+Nothing to install and no account. It runs in your browser.
+
+[![AI Hype Check: the AI Claim Rating chart, one row per announcement. Click to open the live page.](docs/screenshot.png)](https://lanicorp.github.io/AIHypeCheck/)
+
+**[Open the live page](https://lanicorp.github.io/AIHypeCheck/)** to browse the reviews or run your own.
+
 Paste an AI announcement, run it through your own AI chat, and get a claim review:
 which numbers are defined, which aren't, and which can't be checked.
 

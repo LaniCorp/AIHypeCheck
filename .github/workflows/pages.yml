@@ -3,10 +3,11 @@ name: Deploy to GitHub Pages
 # Builds the static site and publishes it. Needs Pages enabled in the
 # repository settings with "GitHub Actions" as the source.
 #
-# Runs only when started by hand, so nothing is published by a push. To
-# publish on every push to main, add a `push` trigger for that branch.
+# Runs on every push to main, and can also be started by hand.
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

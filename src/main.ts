@@ -574,6 +574,8 @@ function buildGlance(
 
 // ---------- page ----------
 
+const REPO_URL = "https://github.com/LaniCorp/AIHypeCheck";
+
 function start(root: HTMLElement): void {
   const tabLib = h("button", { type: "button", class: "tab active" }, `Library (${groups.length})`);
   const tabCheck = h("button", { type: "button", class: "tab" }, "Run your own");
@@ -588,7 +590,14 @@ function start(root: HTMLElement): void {
         (made > 0 ? ` and ${made} made-up ${made === 1 ? "example" : "examples"}` : "") +
         ` through ${models.join(" and ")}, using the prompt this page generates. ` +
         "We look only at AI claims: the numbers and comparisons about AI products, usage, performance and money. Below you can see each result, along with the prompt tool so you can run your own. " +
-        "We encourage you to do that and share what you get: send a pull request and your run is added to the library.";
+        "We encourage you to do that and share what you get: ";
+  const invite =
+    groups.length === 0
+      ? []
+      : [
+          h("a", { href: `${REPO_URL}/blob/main/CONTRIBUTING.md`, target: "_blank", rel: "noopener noreferrer" }, "send a pull request"),
+          " and your run is added to the library.",
+        ];
 
   const checker = buildChecker();
   const select = (which: "check" | "library"): void => {
@@ -614,7 +623,7 @@ function start(root: HTMLElement): void {
       { class: "lede" },
       "Which numbers in an AI announcement are defined, which aren't, and which can't be checked. Yes, an AI writes these reviews. That is why code in this page checks every quote against the announcement's text before anything is shown.",
     ),
-    h("p", { class: "intro" }, intro),
+    h("p", { class: "intro" }, intro, ...invite),
     h(
       "details",
       { class: "tests" },

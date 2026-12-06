@@ -19,14 +19,14 @@ number means, and it shows the exact words it relied on.
 It is a companion to [InversionGap](https://github.com/LaniCorp/InversionGap)
 and follows the same idea: anyone can rerun it.
 
-## What a defined number looks like
+## As announced vs. as it should be
 
 A big number can come from a feature nobody chose. If an assistant runs on
 every incoming email whether or not the account holder wants it, "uses per day"
 counts the email, not the interest. One claim, written both ways (the company
 and the numbers are invented):
 
-| | As announced | With its definitions |
+| | As announced | As it should be |
 |---|---|---|
 | Claim | "2.4 billion AI uses per day" | "310 million people chose to use the assistant at least once in the week of March 3. It is off unless the account holder turns it on. Automatic runs on incoming email are not counted. Same definition as last quarter, when it was 240 million." |
 | Chosen or default? | Unclear | Chosen |

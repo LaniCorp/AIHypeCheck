@@ -630,7 +630,7 @@ function buildExample(): HTMLElement {
   return h(
     "section",
     { class: "example" },
-    h("h2", null, "What a defined number looks like"),
+    h("h2", null, "As announced vs. as it should be"),
     h(
       "p",
       { class: "hint" },
@@ -645,7 +645,7 @@ function buildExample(): HTMLElement {
         [name(3), rubric.cannotVerify, "unverified"],
       ]),
       side(
-        "With its definitions",
+        "As it should be",
         "310 million people chose to use the assistant at least once in the week of March 3. It is off unless the account holder turns it on. Automatic runs on incoming email are not counted. Same definition as last quarter, when it was 240 million.",
         [
           [name(0), "Chosen", "stated"],

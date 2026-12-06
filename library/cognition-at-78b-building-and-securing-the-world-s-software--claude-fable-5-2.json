@@ -1,0 +1,1205 @@
+{
+  "format": "ai-hype-check-library/1",
+  "id": "cognition-at-78b-building-and-securing-the-world-s-software--claude-fable-5-2",
+  "fictional": false,
+  "reply": {
+    "claims": [
+      {
+        "quote": "Cognition has raised over $3 billion",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Cognition",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Cognition has raised over $3 billion at a $78 billion valuation"
+            ],
+            "missing": [
+              "exact amount raised",
+              "whether the amount is new shares, existing shares sold, or both",
+              "closing date of the round"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What is the exact amount raised, and how much of it is new capital to the company rather than sales of existing shares?"
+        ]
+      },
+      {
+        "quote": "at a $78 billion valuation",
+        "type": "financial",
+        "unit": "$",
+        "subject": "Cognition",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Cognition has raised over $3 billion at a $78 billion valuation"
+            ],
+            "missing": [
+              "whether the valuation is before or after the new money",
+              "date of the valuation"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Is the $78 billion valuation counted before or after the money raised in this round?"
+        ]
+      },
+      {
+        "quote": "daily merged Devin PRs have gone up 95%",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Devin",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Since our last round in September, daily merged Devin PRs have gone up 95%"
+            ],
+            "missing": [
+              "base number of daily merged PRs",
+              "end date of the comparison",
+              "whether the daily figure is an average, a peak or a single day",
+              "what counts as a merged Devin PR"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How many Devin PRs were merged per day in September and how many are merged per day now?",
+          "Is the daily figure an average over a period, and which period?"
+        ]
+      },
+      {
+        "quote": "our revenue run-rate has grown from nearly $900M to over $1.4B",
+        "type": "financial",
+        "unit": "$",
+        "subject": "",
+        "about_ai": false,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Since our last round in September, daily merged Devin PRs have gone up 95%, and our revenue run-rate has grown from nearly $900M to over $1.4B"
+            ],
+            "missing": [
+              "how the run-rate is calculated",
+              "which period is annualized",
+              "which revenue is included",
+              "end date of the comparison"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How is the revenue run-rate calculated: which period is multiplied up, and which kinds of revenue are included?",
+          "Was the run-rate calculated the same way in September as it is now?"
+        ]
+      },
+      {
+        "quote": "Devin Bots, our fastest-growing product yet",
+        "type": "adoption",
+        "unit": "",
+        "subject": "Devin Bots",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 2,
+            "verdict": "Unclear",
+            "evidence": [
+              "We launched both Devin Bots, our fastest-growing product yet"
+            ],
+            "missing": [
+              "whether Devin Bots is a new capability or a new form of an existing product"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "Devin Bots, our fastest-growing product yet"
+            ],
+            "missing": [
+              "the metric that growth is measured in",
+              "time window",
+              "which products it is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "Fastest-growing by which measure, over what period, and compared with which other products?"
+        ]
+      },
+      {
+        "quote": "making all Devin sessions up to 40% more cost-efficient",
+        "type": "performance",
+        "unit": "%",
+        "subject": "Devin",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "making all Devin sessions up to 40% more cost-efficient"
+            ],
+            "missing": [
+              "what cost-efficient measures",
+              "the baseline",
+              "the typical figure, since 40% is stated as an upper bound",
+              "whose cost is reduced"
+            ]
+          },
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "making all Devin sessions up to 40% more cost-efficient"
+            ],
+            "missing": [
+              "measurement method",
+              "test configuration",
+              "results for sessions below the upper bound"
+            ]
+          }
+        ],
+        "questions": [
+          "What does cost-efficient measure here, and is the saving in the price customers pay?",
+          "What is the average improvement across sessions, given that 40% is the upper bound?"
+        ]
+      },
+      {
+        "quote": "maintaining P99 latency under 150 milliseconds",
+        "type": "performance",
+        "unit": "milliseconds",
+        "subject": "Bots",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "Today, Bots are already keeping Android apps at parity with iOS, turning every bug report into a shipped fix, and maintaining P99 latency under 150 milliseconds"
+            ],
+            "missing": [
+              "which system or customer the latency belongs to",
+              "time period",
+              "how latency was measured",
+              "the latency before Bots were used"
+            ]
+          }
+        ],
+        "questions": [
+          "Which system's P99 latency is this, over what period, and what was it before Bots were used?"
+        ]
+      },
+      {
+        "quote": "Approximately 20% of Devin sessions now involve security work",
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Devin",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Approximately 20% of Devin sessions now involve security work"
+            ],
+            "missing": [
+              "what counts as involving security work",
+              "time window",
+              "total number of sessions",
+              "whether security work is started by users or runs automatically"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What qualifies a session as involving security work, and over what period was the 20% measured?",
+          "Are these sessions started by users or do security checks run automatically?"
+        ]
+      },
+      {
+        "quote": "Devin Security scans have grown 5x in the past two months",
+        "type": "adoption",
+        "unit": "x",
+        "subject": "Devin Security",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Devin Security scans have grown 5x in the past two months"
+            ],
+            "missing": [
+              "base for the 5x figure",
+              "what counts as a scan",
+              "whether scans are started by users or run automatically",
+              "whether the count is per day, per month or cumulative"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How many Devin Security scans ran two months ago and how many run now?",
+          "Are scans started by users, or do they run automatically?"
+        ]
+      },
+      {
+        "quote": "Gap has recovered millions in sales that would have been lost to downtime",
+        "type": "financial",
+        "unit": "",
+        "subject": "Devin",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Since rolling out Devin less than three months ago, Gap has recovered millions in sales that would have been lost to downtime"
+            ],
+            "missing": [
+              "exact amount",
+              "currency",
+              "how the sales that would have been lost were estimated",
+              "who made the estimate"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the amount, and how was the figure for sales that would have been lost estimated?"
+        ]
+      },
+      {
+        "quote": "Citi has deployed Devin across 14,000 engineers",
+        "type": "adoption",
+        "unit": "engineers",
+        "subject": "Devin",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 1,
+            "verdict": "Unclear",
+            "evidence": [
+              "Citi has deployed Devin across 14,000 engineers"
+            ],
+            "missing": [
+              "whether engineers chose to use it or were given access",
+              "how many of the engineers use it"
+            ]
+          },
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "Citi has deployed Devin across 14,000 engineers"
+            ],
+            "missing": [
+              "whether 14,000 counts people with access or people using it",
+              "how often they use it",
+              "date of the count"
+            ]
+          },
+          {
+            "test": 4,
+            "verdict": "Can't verify",
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Of the 14,000 engineers, how many use Devin in a given week or month?"
+        ]
+      },
+      {
+        "quote": "driving 30% savings in tech vendor spend",
+        "type": "financial",
+        "unit": "%",
+        "subject": "Devin",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Partly defined",
+            "evidence": [
+              "driving 30% savings in tech vendor spend"
+            ],
+            "missing": [
+              "base amount of spend",
+              "time period",
+              "which vendor spend is included",
+              "how the savings were attributed to Devin"
+            ]
+          }
+        ],
+        "questions": [
+          "30% of which spend, over what period, and how was the saving attributed to Devin?"
+        ]
+      },
+      {
+        "quote": "an ROI of more than 20x",
+        "type": "financial",
+        "unit": "x",
+        "subject": "Devin",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 3,
+            "verdict": "Undefined",
+            "evidence": [
+              "an ROI of more than 20x"
+            ],
+            "missing": [
+              "which costs are in the calculation",
+              "which returns are in the calculation",
+              "time period",
+              "who calculated it"
+            ]
+          }
+        ],
+        "questions": [
+          "Which costs and which returns go into the 20x figure, and over what period?"
+        ]
+      },
+      {
+        "quote": "10 to 15 times is a lower bound",
+        "type": "performance",
+        "unit": "times",
+        "subject": "Devin",
+        "about_ai": true,
+        "tests": [
+          {
+            "test": 5,
+            "verdict": "Not reproducible",
+            "evidence": [
+              "an engineer at Mercor recently described their use of Devin",
+              "10 to 15 times is a lower bound"
+            ],
+            "missing": [
+              "how productivity was measured",
+              "the baseline",
+              "the tasks involved",
+              "results from other engineers"
+            ]
+          }
+        ],
+        "questions": [
+          "Was the 10 to 15 times figure measured, and if so on which tasks and against what baseline?"
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "format": "ai-hype-check/1",
+    "source": {
+      "publisher": "Cognition",
+      "product": "Devin",
+      "kind": "Blog post",
+      "publishedAt": "2026-12-03",
+      "paragraphCount": 8,
+      "title": "Cognition at $78B: Building and Securing the World's Software",
+      "url": "https://cognition.com/blog/cognition-at-78b",
+      "capturedAt": "2026-12-06",
+      "sha256": "1730daabd5f67b1d2afb96637b75f0e57ae09117a09538d264dce652d509411f",
+      "chars": 2257
+    },
+    "claims": [
+      {
+        "quote": "Cognition has raised over $3 billion",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Cognition",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Cognition has raised over $3 billion at a $78 billion valuation",
+                "found": true,
+                "paragraphs": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "missing": [
+              "exact amount raised",
+              "whether the amount is new shares, existing shares sold, or both",
+              "closing date of the round"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What is the exact amount raised, and how much of it is new capital to the company rather than sales of existing shares?"
+        ]
+      },
+      {
+        "quote": "at a $78 billion valuation",
+        "paragraphs": [
+          2,
+          2
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "Cognition",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Cognition has raised over $3 billion at a $78 billion valuation",
+                "found": true,
+                "paragraphs": [
+                  2,
+                  2
+                ]
+              }
+            ],
+            "missing": [
+              "whether the valuation is before or after the new money",
+              "date of the valuation"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Is the $78 billion valuation counted before or after the money raised in this round?"
+        ]
+      },
+      {
+        "quote": "daily merged Devin PRs have gone up 95%",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Devin",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Since our last round in September, daily merged Devin PRs have gone up 95%",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "base number of daily merged PRs",
+              "end date of the comparison",
+              "whether the daily figure is an average, a peak or a single day",
+              "what counts as a merged Devin PR"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How many Devin PRs were merged per day in September and how many are merged per day now?",
+          "Is the daily figure an average over a period, and which period?"
+        ]
+      },
+      {
+        "quote": "our revenue run-rate has grown from nearly $900M to over $1.4B",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "financial",
+        "unit": "$",
+        "subject": "",
+        "aboutAi": false,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Since our last round in September, daily merged Devin PRs have gone up 95%, and our revenue run-rate has grown from nearly $900M to over $1.4B",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "how the run-rate is calculated",
+              "which period is annualized",
+              "which revenue is included",
+              "end date of the comparison"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How is the revenue run-rate calculated: which period is multiplied up, and which kinds of revenue are included?",
+          "Was the run-rate calculated the same way in September as it is now?"
+        ]
+      },
+      {
+        "quote": "Devin Bots, our fastest-growing product yet",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "adoption",
+        "unit": "",
+        "subject": "Devin Bots",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 2,
+            "name": "New, or a new name?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "We launched both Devin Bots, our fastest-growing product yet",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "whether Devin Bots is a new capability or a new form of an existing product"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Devin Bots, our fastest-growing product yet",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "the metric that growth is measured in",
+              "time window",
+              "which products it is compared with"
+            ]
+          }
+        ],
+        "questions": [
+          "Fastest-growing by which measure, over what period, and compared with which other products?"
+        ]
+      },
+      {
+        "quote": "making all Devin sessions up to 40% more cost-efficient",
+        "paragraphs": [
+          3,
+          3
+        ],
+        "type": "performance",
+        "unit": "%",
+        "subject": "Devin",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "making all Devin sessions up to 40% more cost-efficient",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "what cost-efficient measures",
+              "the baseline",
+              "the typical figure, since 40% is stated as an upper bound",
+              "whose cost is reduced"
+            ]
+          },
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "making all Devin sessions up to 40% more cost-efficient",
+                "found": true,
+                "paragraphs": [
+                  3,
+                  3
+                ]
+              }
+            ],
+            "missing": [
+              "measurement method",
+              "test configuration",
+              "results for sessions below the upper bound"
+            ]
+          }
+        ],
+        "questions": [
+          "What does cost-efficient measure here, and is the saving in the price customers pay?",
+          "What is the average improvement across sessions, given that 40% is the upper bound?"
+        ]
+      },
+      {
+        "quote": "maintaining P99 latency under 150 milliseconds",
+        "paragraphs": [
+          5,
+          5
+        ],
+        "type": "performance",
+        "unit": "milliseconds",
+        "subject": "Bots",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Today, Bots are already keeping Android apps at parity with iOS, turning every bug report into a shipped fix, and maintaining P99 latency under 150 milliseconds",
+                "found": true,
+                "paragraphs": [
+                  5,
+                  5
+                ]
+              }
+            ],
+            "missing": [
+              "which system or customer the latency belongs to",
+              "time period",
+              "how latency was measured",
+              "the latency before Bots were used"
+            ]
+          }
+        ],
+        "questions": [
+          "Which system's P99 latency is this, over what period, and what was it before Bots were used?"
+        ]
+      },
+      {
+        "quote": "Approximately 20% of Devin sessions now involve security work",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "adoption",
+        "unit": "%",
+        "subject": "Devin",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Approximately 20% of Devin sessions now involve security work",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "what counts as involving security work",
+              "time window",
+              "total number of sessions",
+              "whether security work is started by users or runs automatically"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "What qualifies a session as involving security work, and over what period was the 20% measured?",
+          "Are these sessions started by users or do security checks run automatically?"
+        ]
+      },
+      {
+        "quote": "Devin Security scans have grown 5x in the past two months",
+        "paragraphs": [
+          6,
+          6
+        ],
+        "type": "adoption",
+        "unit": "x",
+        "subject": "Devin Security",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Devin Security scans have grown 5x in the past two months",
+                "found": true,
+                "paragraphs": [
+                  6,
+                  6
+                ]
+              }
+            ],
+            "missing": [
+              "base for the 5x figure",
+              "what counts as a scan",
+              "whether scans are started by users or run automatically",
+              "whether the count is per day, per month or cumulative"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "How many Devin Security scans ran two months ago and how many run now?",
+          "Are scans started by users, or do they run automatically?"
+        ]
+      },
+      {
+        "quote": "Gap has recovered millions in sales that would have been lost to downtime",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "",
+        "subject": "Devin",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Since rolling out Devin less than three months ago, Gap has recovered millions in sales that would have been lost to downtime",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "exact amount",
+              "currency",
+              "how the sales that would have been lost were estimated",
+              "who made the estimate"
+            ]
+          }
+        ],
+        "questions": [
+          "What is the amount, and how was the figure for sales that would have been lost estimated?"
+        ]
+      },
+      {
+        "quote": "Citi has deployed Devin across 14,000 engineers",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "adoption",
+        "unit": "engineers",
+        "subject": "Devin",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 1,
+            "name": "Chosen or default?",
+            "verdict": "Unclear",
+            "tone": "partial",
+            "modelVerdict": "Unclear",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Citi has deployed Devin across 14,000 engineers",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "whether engineers chose to use it or were given access",
+              "how many of the engineers use it"
+            ]
+          },
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "Citi has deployed Devin across 14,000 engineers",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "whether 14,000 counts people with access or people using it",
+              "how often they use it",
+              "date of the count"
+            ]
+          },
+          {
+            "test": 4,
+            "name": "Same definition as before?",
+            "verdict": "Can't verify",
+            "tone": "unverified",
+            "modelVerdict": "Can't verify",
+            "downgraded": false,
+            "evidence": [],
+            "missing": []
+          }
+        ],
+        "questions": [
+          "Of the 14,000 engineers, how many use Devin in a given week or month?"
+        ]
+      },
+      {
+        "quote": "driving 30% savings in tech vendor spend",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "%",
+        "subject": "Devin",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Partly defined",
+            "tone": "partial",
+            "modelVerdict": "Partly defined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "driving 30% savings in tech vendor spend",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "base amount of spend",
+              "time period",
+              "which vendor spend is included",
+              "how the savings were attributed to Devin"
+            ]
+          }
+        ],
+        "questions": [
+          "30% of which spend, over what period, and how was the saving attributed to Devin?"
+        ]
+      },
+      {
+        "quote": "an ROI of more than 20x",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "financial",
+        "unit": "x",
+        "subject": "Devin",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 3,
+            "name": "What's counted?",
+            "verdict": "Undefined",
+            "tone": "absent",
+            "modelVerdict": "Undefined",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "an ROI of more than 20x",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "which costs are in the calculation",
+              "which returns are in the calculation",
+              "time period",
+              "who calculated it"
+            ]
+          }
+        ],
+        "questions": [
+          "Which costs and which returns go into the 20x figure, and over what period?"
+        ]
+      },
+      {
+        "quote": "10 to 15 times is a lower bound",
+        "paragraphs": [
+          7,
+          7
+        ],
+        "type": "performance",
+        "unit": "times",
+        "subject": "Devin",
+        "aboutAi": true,
+        "tests": [
+          {
+            "test": 5,
+            "name": "Can it be rerun?",
+            "verdict": "Not reproducible",
+            "tone": "absent",
+            "modelVerdict": "Not reproducible",
+            "downgraded": false,
+            "evidence": [
+              {
+                "quote": "an engineer at Mercor recently described their use of Devin",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              },
+              {
+                "quote": "10 to 15 times is a lower bound",
+                "found": true,
+                "paragraphs": [
+                  7,
+                  7
+                ]
+              }
+            ],
+            "missing": [
+              "how productivity was measured",
+              "the baseline",
+              "the tasks involved",
+              "results from other engineers"
+            ]
+          }
+        ],
+        "questions": [
+          "Was the 10 to 15 times figure measured, and if so on which tasks and against what baseline?"
+        ]
+      }
+    ],
+    "checks": {
+      "quotesChecked": 32,
+      "quotesNotFound": 0,
+      "verdictsDowngraded": 0,
+      "claimsDiscarded": 0,
+      "wordingReplaced": 0
+    },
+    "stamp": {
+      "model": "Claude Fable 5.2",
+      "modelSelfReported": true,
+      "via": "Claude Code subagent",
+      "rubricVersion": "1",
+      "promptVersion": "2",
+      "createdAt": "2026-12-06T16:25:59.587Z",
+      "inputSha256": "1730daabd5f67b1d2afb96637b75f0e57ae09117a09538d264dce652d509411f",
+      "tool": "ai-hype-check 0.1.0"
+    }
+  }
+}

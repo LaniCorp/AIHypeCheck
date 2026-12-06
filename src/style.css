@@ -815,3 +815,21 @@ body > footer {
   font-weight: 600;
   color: var(--ink);
 }
+
+/* "Scoring high is easy", under the reference row. */
+.easy {
+  margin: 0.6rem 0 0.4rem;
+  padding: 0.7rem 0.9rem;
+  border-left: 3px solid var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.easy p {
+  margin: 0;
+}
+
+.easy ul {
+  margin: 0.4rem 0 0.5rem;
+  padding-left: 1.2rem;
+}

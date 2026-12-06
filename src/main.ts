@@ -585,7 +585,30 @@ function buildGlance(
       h(
         "p",
         { class: "hint" },
-        "This announcement is from a company that does not exist. We wrote it so that every number comes with its definition, then ran it through the same prompt and checks as the rest. It is here to show the top of the scale is reachable.",
+        "This announcement is from a company that does not exist. We wrote it so that every number comes with its definition, then ran it through the same prompt and checks as the rest.",
+      ),
+      h(
+        "div",
+        { class: "easy" },
+        h(
+          "p",
+          null,
+          h("strong", null, "Scoring high is easy. "),
+          `Our example reached ${refs[0]!.rating.score ?? "a high score"} by adding a sentence or two to each number. Companies already write definitions like these where a regulator requires it, as the Meta example above shows. So why not in the announcement? We can't see anyone's reasons, but the incentives are not hard to list:`,
+        ),
+        h(
+          "ul",
+          null,
+          h("li", null, "A bigger, looser number makes a better headline."),
+          h("li", null, "A defined number can be compared with last quarter and with competitors."),
+          h("li", null, "A defined number is a commitment that can later be checked."),
+          h("li", null, "No rule requires definitions in a press release, and few others provide them."),
+        ),
+        h(
+          "p",
+          null,
+          "One fair caveat: writing the definition is easy, measuring is not always. A company may not have a clean count of who chose a feature. Saying so would also be a definition.",
+        ),
       ),
       h("p", { class: "glance-label" }, "Recent announcements"),
     );

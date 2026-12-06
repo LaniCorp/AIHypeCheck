@@ -55,6 +55,21 @@ It went through the same prompt and checks as the real ones and sits at the top
 of the chart as a reference row, labelled as made up. It is there to show that
 the top of the scale is reachable.
 
+**Scoring high is easy.** Our example reached 93 by adding a sentence or two
+to each number. Companies already write definitions like these where a
+regulator requires it, as the Meta example shows. So why not in the
+announcement? We can't see anyone's reasons, but the incentives are not hard
+to list:
+
+- A bigger, looser number makes a better headline.
+- A defined number can be compared with last quarter and with competitors.
+- A defined number is a commitment that can later be checked.
+- No rule requires definitions in a press release, and few others provide them.
+
+One fair caveat: writing the definition is easy, measuring is not always. A
+company may not have a clean count of who chose a feature. Saying so would
+also be a definition.
+
 Each chart row also carries one question a reader could put to the company. It
 comes from the AI claim with the most left undefined, picked by code.
 
